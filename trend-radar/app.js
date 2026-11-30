@@ -1,7 +1,10 @@
 const state={data:null,category:"Все",priority:"all",selected:null,view:"current"};
 const colors={"Недвижимость":"#2b6cb0","ВНЖ и миграция":"#805ad5","Туризм":"#2f855a","Регулирование":"#b7791f","Инвестиции":"#c05621"};
-const pLabel={high:"Высокий",medium:"Средний",low:"Низкий"};
-const sLabel={growing:"Растет",stable:"Стабилен",weakening:"Ослабевает"};
+const pLabel={urgent:"Срочный",high:"Высокий",medium:"Средний",low:"Низкий"};
+const sLabel={growing:"Растет",stable:"Стабилен",weakening:"Ослабевает",covered:"Опубликовано",hold_verify:"HOLD · проверить источник",watch:"Наблюдать",draft_ready:"Черновик готов",update_candidate:"Кандидат на обновление",new_candidate:"Новый кандидат",update_existing:"Обновить статью",draft_updated:"Черновик обновлён",superseded:"Заменён"};
+const scored=t=>[t.editorialPotential,t.trendStrength,t.seoPotential].every(Number.isFinite);
+const score=v=>Number.isFinite(v)?v:"—";
+const actionable=t=>!["covered","hold_verify","superseded","watch"].includes(t.status)&&["urgent","high"].includes(t.priority);
 
 async function init(){
   const r=await fetch("./data/trends.json",{cache:"no-store"});
@@ -12,7 +15,7 @@ async function init(){
   document.querySelector("#updatedAt").textContent="Обновлено: "+d.meta.updatedAt;
   document.querySelector("#footerUpdate").textContent="Обновлено: "+d.meta.updatedAt;
   document.querySelector("#trendCount").textContent=d.trends.length;
-  document.querySelector("#highCount").textContent=d.trends.filter(function(x){return x.priority==="high"}).length;
+  document.querySelector("#highCount").textContent=d.trends.filter(actionable).length;
   document.querySelector("#clusterCount").textContent=d.seoClusters.length;
   document.querySelector("#reportLink").href=d.meta.reportUrl;
   document.querySelectorAll(".view-tab").forEach(function(btn){btn.addEventListener("click",function(){switchView(btn.dataset.view)})});
@@ -95,7 +98,7 @@ function renderRadar(items){
   const xl=svg("text",{x:m.l+iw/2,y:H-10,"text-anchor":"middle",class:"axis-label"});xl.textContent="Редакционный потенциал →";s.appendChild(xl);
   const yl=svg("text",{x:18,y:m.t+ih/2,transform:"rotate(-90 18 "+(m.t+ih/2)+")","text-anchor":"middle",class:"axis-label"});yl.textContent="Сила тренда →";s.appendChild(yl);
 
-  items.forEach(function(t,i){
+  items.filter(scored).forEach(function(t,i){
     const g=svg("g",{tabindex:"0","aria-label":t.title});
     const c=svg("circle",{cx:x(t.editorialPotential),cy:y(t.trendStrength),r:rr(t.seoPotential),fill:colors[t.category]||"#555",class:"bubble"});
     c.onclick=function(){selectTrend(t)};
@@ -110,7 +113,7 @@ function selectTrend(t){
   const d=document.querySelector("#trendDetail");
   const src=(t.sources||[]).map(function(s){return '<li><a href="'+s.url+'" target="_blank" rel="noreferrer">'+esc(s.label)+' ↗</a></li>'}).join("");
   const social=(t.socialIdeas||[]).map(function(x){return esc(x)}).join("<br>");
-  d.innerHTML='<div class="badges"><span class="badge '+t.priority+'">'+pLabel[t.priority]+' приоритет</span><span class="badge '+t.status+'">'+sLabel[t.status]+'</span><span class="badge">'+esc(t.category)+'</span></div><h3>'+esc(t.title)+'</h3><p>'+esc(t.signal)+'</p><div class="detail-grid"><div class="detail-block"><span>Почему важно</span>'+esc(t.why)+'</div><div class="detail-block"><span>Редакционный угол</span>'+esc(t.editorialAngle)+'</div><div class="detail-block"><span>SEO</span>'+esc(t.seoAngle)+'</div><div class="detail-block"><span>Соцсети</span>'+social+'</div></div><p class="muted">Trend '+t.trendStrength+'/100 · Editorial '+t.editorialPotential+'/100 · SEO '+t.seoPotential+'/100</p>'+(src?'<ul class="source-list">'+src+'</ul>':'');
+  d.innerHTML='<div class="badges"><span class="badge '+t.priority+'">'+esc(pLabel[t.priority]||t.priority||'—')+' приоритет</span><span class="badge '+t.status+'">'+esc(sLabel[t.status]||t.status||'—')+'</span><span class="badge">'+esc(t.category)+'</span></div><h3>'+esc(t.title)+'</h3><p>'+esc(t.signal)+'</p><div class="detail-grid"><div class="detail-block"><span>Почему важно</span>'+esc(t.why)+'</div><div class="detail-block"><span>Редакционный угол</span>'+esc(t.editorialAngle)+'</div><div class="detail-block"><span>SEO</span>'+esc(t.seoAngle)+'</div><div class="detail-block"><span>Соцсети</span>'+social+'</div></div><p class="muted">Trend '+score(t.trendStrength)+'/100 · Editorial '+score(t.editorialPotential)+'/100 · SEO '+score(t.seoPotential)+'/100</p>'+(src?'<ul class="source-list">'+src+'</ul>':'');
   d.scrollIntoView({behavior:"smooth",block:"nearest"});
 }
 
@@ -121,7 +124,7 @@ function renderCards(items){
     const b=document.createElement("button");
     b.type="button";
     b.className="trend-card";
-    b.innerHTML='<div class="badges"><span class="badge '+t.priority+'">'+pLabel[t.priority]+'</span><span class="badge '+t.status+'">'+sLabel[t.status]+'</span><span class="badge">'+esc(t.category)+'</span></div><h3>'+esc(t.title)+'</h3><p>'+esc(t.signal)+'</p><div class="card-meta"><span>Trend '+t.trendStrength+'</span><span>Editorial '+t.editorialPotential+'</span><span>SEO '+t.seoPotential+'</span></div>';
+    b.innerHTML='<div class="badges"><span class="badge '+t.priority+'">'+esc(pLabel[t.priority]||t.priority||'—')+'</span><span class="badge '+t.status+'">'+esc(sLabel[t.status]||t.status||'—')+'</span><span class="badge">'+esc(t.category)+'</span></div><h3>'+esc(t.title)+'</h3><p>'+esc(t.signal)+'</p><div class="card-meta"><span>Trend '+score(t.trendStrength)+'</span><span>Editorial '+score(t.editorialPotential)+'</span><span>SEO '+score(t.seoPotential)+'</span></div>';
     b.onclick=function(){selectTrend(t)};
     w.appendChild(b);
   });
@@ -131,12 +134,12 @@ function renderCards(items){
 function renderWork(items){
   const w=document.querySelector("#workNowGrid");
   w.innerHTML="";
-  const current=items.filter(function(t){return t.priority==="high"}).sort(function(a,b){return (b.editorialPotential+b.trendStrength)-(a.editorialPotential+a.trendStrength)}).slice(0,6);
+  const current=items.filter(actionable).sort(function(a,b){return (b.priority==="urgent")-(a.priority==="urgent")||((b.editorialPotential||0)+(b.trendStrength||0))-((a.editorialPotential||0)+(a.trendStrength||0))}).slice(0,6);
   current.forEach(function(t){
     const b=document.createElement("button");
     b.type="button";
     b.className="work-item";
-    b.innerHTML='<small class="muted">'+esc(t.category)+' · '+sLabel[t.status]+'</small><h3>'+esc(t.title)+'</h3><p class="muted">'+esc(t.editorialAngle)+'</p>';
+    b.innerHTML='<small class="muted">'+esc(t.category)+' · '+esc(sLabel[t.status]||t.status||'—')+'</small><h3>'+esc(t.title)+'</h3><p class="muted">'+esc(t.editorialAngle)+'</p>';
     b.onclick=function(){selectTrend(t)};
     w.appendChild(b);
   });
