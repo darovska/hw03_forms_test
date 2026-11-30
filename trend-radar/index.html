@@ -49,7 +49,7 @@
 
       <section class="stats" aria-label="Сводка">
         <article><span>Трендов</span><strong id="trendCount">—</strong></article>
-        <article><span>Высокий приоритет</span><strong id="highCount">—</strong></article>
+        <article><span>Срочно / высокий, в работе</span><strong id="highCount">—</strong></article>
         <article><span>SEO-кластеров</span><strong id="clusterCount">—</strong></article>
       </section>
 
@@ -62,6 +62,7 @@
           <span>Приоритет</span>
           <select id="priorityFilter">
             <option value="all">Все</option>
+            <option value="urgent">Срочный</option>
             <option value="high">Высокий</option>
             <option value="medium">Средний</option>
             <option value="low">Низкий</option>
@@ -81,6 +82,7 @@
           </div>
         </div>
         <div class="radar-wrap">
+          <p class="muted">На графике только темы с числовыми оценками. Остальные темы доступны в карточках; «—» означает, что оценка не выставлена.</p>
           <svg id="radar" viewBox="0 0 1000 620" role="img" aria-label="Радар трендов"></svg>
         </div>
         <aside id="trendDetail" class="trend-detail" aria-live="polite">
@@ -173,6 +175,6 @@
       <span id="footerUpdate">—</span>
     </footer>
   </main>
-  <script src="./app.js" defer></script>
+  <script src="./app.js?v=20261130" defer></script>
 </body>
 </html>
