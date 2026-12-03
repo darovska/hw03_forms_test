@@ -13241,6 +13241,505 @@
       ],
       "auditBasis": "Датированная индексированная страница самого International Investment с полным текстом, заголовком и canonical URL; сверено 30.11.2026. Не проверка CMS или первичной статистики.",
       "verifiedAt": "2026-11-30"
+    },
+    {
+      "id": "9224",
+      "date": "2026-11-30",
+      "title": "Жильё в Финляндии подешевело на 1,9% в октябре",
+      "url": "https://internationalinvestment.biz/real-estate/9224-zhile-v-finljandii-podeshevelo-na-19-v-oktjabre.html",
+      "lang": "ru",
+      "countries": [
+        "Финляндия"
+      ],
+      "scope": "country",
+      "themes": [
+        "Недвижимость",
+        "Инвестиции"
+      ],
+      "excerptCategories": "Недвижимость / Инвестиции",
+      "auditCorrection": "Датированная индексированная страница International Investment с содержанием статьи и canonical URL; сверка 03.12.2026. Подтверждает публикацию, не независимый фактчек источника.",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "id": "9224",
+      "date": "2026-11-30",
+      "title": "Finnish Existing-Home Prices Fall 1.9% in October",
+      "url": "https://internationalinvestment.biz/en/real-estate/9224-finnish-existing-home-prices-fall-19-in-october.html",
+      "lang": "en",
+      "countries": [
+        "Финляндия"
+      ],
+      "scope": "country",
+      "themes": [
+        "Недвижимость",
+        "Инвестиции"
+      ],
+      "excerptCategories": "Недвижимость / Инвестиции",
+      "auditCorrection": "Датированная индексированная страница International Investment с содержанием статьи и canonical URL; сверка 03.12.2026. Подтверждает публикацию, не независимый фактчек источника.",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "id": "9218",
+      "date": "2026-11-30",
+      "title": "Portugal Earns €24.3 Billion From Tourism in Nine Months",
+      "url": "https://internationalinvestment.biz/en/tourism/9218-portugal-earns-243-billion-from-tourism-in-nine-months.html",
+      "lang": "en",
+      "countries": [
+        "Португалия"
+      ],
+      "scope": "country",
+      "themes": [
+        "Туризм",
+        "Отели и гостиничный бизнес"
+      ],
+      "excerptCategories": "Туризм / Отели и гостиничный бизнес",
+      "auditCorrection": "Датированная индексированная страница International Investment с содержанием статьи и canonical URL; сверка 03.12.2026. Подтверждает публикацию, не независимый фактчек источника.",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "id": "9226",
+      "date": "2026-12-01",
+      "title": "На Мальте одобрили на 37% меньше новых домов и квартир",
+      "url": "https://internationalinvestment.biz/real-estate/9226-na-malte-odobrili-na-37-menshe-novyh-domov-i-kvartir.html",
+      "lang": "ru",
+      "countries": [
+        "Мальта"
+      ],
+      "scope": "country",
+      "themes": [
+        "Недвижимость",
+        "Инвестиции"
+      ],
+      "excerptCategories": "Недвижимость / Инвестиции",
+      "auditCorrection": "Датированная индексированная страница International Investment с содержанием статьи и canonical URL; сверка 03.12.2026. Подтверждает публикацию, не независимый фактчек источника.",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "id": "9226",
+      "date": "2026-12-01",
+      "title": "Malta Approves 37% Fewer New Homes in Third Quarter",
+      "url": "https://internationalinvestment.biz/en/real-estate/9226-malta-approves-37-fewer-new-homes-in-third-quarter.html",
+      "lang": "en",
+      "countries": [
+        "Мальта"
+      ],
+      "scope": "country",
+      "themes": [
+        "Недвижимость",
+        "Инвестиции"
+      ],
+      "excerptCategories": "Недвижимость / Инвестиции",
+      "auditCorrection": "Датированная индексированная страница International Investment с содержанием статьи и canonical URL; сверка 03.12.2026. Подтверждает публикацию, не независимый фактчек источника.",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "id": "9245",
+      "date": "2026-12-02",
+      "title": "Cyprus Tourist Arrivals Fall 5.6% in First Ten Months",
+      "url": "https://internationalinvestment.biz/en/tourism/9245-cyprus-tourist-arrivals-fall-56-in-first-ten-months.html",
+      "lang": "en",
+      "countries": [
+        "Кипр"
+      ],
+      "scope": "country",
+      "themes": [
+        "Туризм"
+      ],
+      "excerptCategories": "Туризм",
+      "auditCorrection": "Датированная индексированная страница International Investment с содержанием статьи и canonical URL; сверка 03.12.2026. Подтверждает публикацию, не независимый фактчек источника.",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "id": "9246",
+      "date": "2026-12-02",
+      "title": "Словакия установила рекорд по числу гостей",
+      "url": "https://internationalinvestment.biz/tourism/9246-slovakija-ustanovila-rekord-po-chislu-gostej.html",
+      "lang": "ru",
+      "countries": [
+        "Словакия"
+      ],
+      "scope": "country",
+      "themes": [
+        "Туризм",
+        "Отели и гостиничный бизнес"
+      ],
+      "excerptCategories": "Туризм / Отели и гостиничный бизнес",
+      "auditCorrection": "Датированная индексированная страница International Investment с содержанием статьи и canonical URL; сверка 03.12.2026. Подтверждает публикацию, не независимый фактчек источника.",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "id": "9246",
+      "date": "2026-12-02",
+      "title": "Slovakia's Accommodation Sector Sets September Guest Record",
+      "url": "https://internationalinvestment.biz/en/tourism/9246-slovakias-accommodation-sector-sets-september-guest-record.html",
+      "lang": "en",
+      "countries": [
+        "Словакия"
+      ],
+      "scope": "country",
+      "themes": [
+        "Туризм",
+        "Отели и гостиничный бизнес"
+      ],
+      "excerptCategories": "Туризм / Отели и гостиничный бизнес",
+      "auditCorrection": "Датированная индексированная страница International Investment с содержанием статьи и canonical URL; сверка 03.12.2026. Подтверждает публикацию, не независимый фактчек источника.",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "id": "9220",
+      "date": "2026-12-02",
+      "title": "Portugal Approves an End to Its 10% Rental Tax Relief",
+      "url": "https://internationalinvestment.biz/en/real-estate/9220-portugal-approves-an-end-to-its-10-rental-tax-relief.html",
+      "lang": "en",
+      "countries": [
+        "Португалия"
+      ],
+      "scope": "country",
+      "themes": [
+        "Недвижимость",
+        "Налоги для инвесторов"
+      ],
+      "excerptCategories": "Недвижимость / Налоги для инвесторов",
+      "auditCorrection": "Датированная индексированная страница International Investment с содержанием статьи и canonical URL; сверка 03.12.2026. Подтверждает публикацию, не независимый фактчек источника.",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "id": "9233",
+      "date": "2026-11-30",
+      "title": "Icelandic Home Sales Fall by 20%",
+      "url": "https://internationalinvestment.biz/en/real-estate/9233-icelandic-home-sales-fall-by-20.html",
+      "lang": "en",
+      "countries": [
+        "Исландия"
+      ],
+      "scope": "country",
+      "themes": [
+        "Недвижимость",
+        "Инвестиции"
+      ],
+      "excerptCategories": "Недвижимость / Инвестиции",
+      "auditCorrection": "Датированная индексированная страница International Investment с содержанием статьи и canonical URL; сверка 03.12.2026. Подтверждает публикацию, не независимый фактчек источника.",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "id": "9231",
+      "date": "2026-11-30",
+      "title": "Romania May Abolish Citizenship by Descent",
+      "url": "https://internationalinvestment.biz/en/migration/9231-romania-may-abolish-citizenship-by-descent.html",
+      "lang": "en",
+      "countries": [
+        "Румыния"
+      ],
+      "scope": "country",
+      "themes": [
+        "ВНЖ и миграция"
+      ],
+      "excerptCategories": "ВНЖ и миграция",
+      "auditCorrection": "Датированная индексированная страница International Investment с содержанием статьи и canonical URL; сверка 03.12.2026. Подтверждает публикацию, не независимый фактчек источника.",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "id": "9235",
+      "date": "2026-11-30",
+      "title": "Hotel Spending in Adjara Surges by 59% While Restaurant Outlays Drop 13%: TBC Capital Report",
+      "url": "https://internationalinvestment.biz/en/business/9235-adjara-tourist-hotel-spending-surges-restaurant-decline.html",
+      "lang": "en",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country",
+      "themes": [
+        "Туризм",
+        "Отели и гостиничный бизнес"
+      ],
+      "excerptCategories": "Туризм / Отели и гостиничный бизнес",
+      "auditCorrection": "Датированная индексированная страница International Investment с содержанием статьи и canonical URL; сверка 03.12.2026. Подтверждает публикацию, не независимый фактчек источника.",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "id": "9236",
+      "date": "2026-11-30",
+      "title": "Construction of New Terminal Begins at Telavi Airport: Project Value Exceeds 13.7 Million GEL",
+      "url": "https://internationalinvestment.biz/en/business/9236-telavi-airport-new-terminal-construction.html",
+      "lang": "en",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country",
+      "themes": [
+        "Туризм",
+        "Инвестиции"
+      ],
+      "excerptCategories": "Туризм / Инвестиции",
+      "auditCorrection": "Датированная индексированная страница International Investment с содержанием статьи и canonical URL; сверка 03.12.2026. Подтверждает публикацию, не независимый фактчек источника.",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "id": "9222",
+      "date": "2026-11-30",
+      "title": "Tbilisi Residential Real Estate Market Continues Upward Trend in October",
+      "url": "https://internationalinvestment.biz/en/real-estate/9222-tbilisi-residential-real-estate-market-october-growth.html",
+      "lang": "en",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country",
+      "themes": [
+        "Недвижимость",
+        "Инвестиции"
+      ],
+      "excerptCategories": "Недвижимость / Инвестиции",
+      "auditCorrection": "Датированная индексированная страница International Investment с содержанием статьи и canonical URL; сверка 03.12.2026. Подтверждает публикацию, не независимый фактчек источника.",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "id": "9221",
+      "date": "2026-12-01",
+      "title": "Расходы на внутренний туризм в Грузии выросли на 11,5%",
+      "url": "https://internationalinvestment.biz/tourism/9221-4454.html",
+      "lang": "ru",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country",
+      "themes": [
+        "Туризм"
+      ],
+      "excerptCategories": "Туризм",
+      "auditCorrection": "Датированная индексированная страница International Investment с содержанием статьи и canonical URL; сверка 03.12.2026. Подтверждает публикацию, не независимый фактчек источника.",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "id": "9221",
+      "date": "2026-12-01",
+      "title": "Domestic Tourism Spending on the Rise: Georgia Spends 445.4M GEL Monthly in Q3",
+      "url": "https://internationalinvestment.biz/en/tourism/9221-domestic-tourism-spending-growth-georgia-q3.html",
+      "lang": "en",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country",
+      "themes": [
+        "Туризм"
+      ],
+      "excerptCategories": "Туризм",
+      "auditCorrection": "Датированная индексированная страница International Investment с содержанием статьи и canonical URL; сверка 03.12.2026. Подтверждает публикацию, не независимый фактчек источника.",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "id": "9249",
+      "date": "2026-12-02",
+      "title": "Foreign investment in Kazakhstan declines",
+      "url": "https://internationalinvestment.biz/en/investments/9249-foreign-investment-in-kazakhstan-declines.html",
+      "lang": "en",
+      "countries": [
+        "Казахстан"
+      ],
+      "scope": "country",
+      "themes": [
+        "Инвестиции"
+      ],
+      "excerptCategories": "Инвестиции",
+      "auditCorrection": "Датированная индексированная страница International Investment с содержанием статьи и canonical URL; сверка 03.12.2026. Подтверждает публикацию, не независимый фактчек источника.",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "id": "9238",
+      "date": "2026-12-02",
+      "title": "Вьетнам меняет правила посуточной аренды квартир",
+      "url": "https://internationalinvestment.biz/real-estate/9238-vetnam-menjaet-pravila-posutochnoj-arendy-kvartir.html",
+      "lang": "ru",
+      "countries": [
+        "Вьетнам"
+      ],
+      "scope": "country",
+      "themes": [
+        "Недвижимость",
+        "Инвестиции",
+        "Туризм",
+        "Регулирование и правила для иностранных покупателей"
+      ],
+      "excerptCategories": "Недвижимость / Инвестиции / Туризм / Регулирование и правила для иностранных покупателей",
+      "auditCorrection": "Датированная индексированная страница International Investment с содержанием статьи и canonical URL; сверка 03.12.2026. Подтверждает публикацию, не независимый фактчек источника.",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "id": "9238",
+      "date": "2026-12-02",
+      "title": "Vietnam Changes Short-Term Apartment Rental Rules",
+      "url": "https://internationalinvestment.biz/en/real-estate/9238-vietnam-changes-short-term-apartment-rental-rules.html",
+      "lang": "en",
+      "countries": [
+        "Вьетнам"
+      ],
+      "scope": "country",
+      "themes": [
+        "Недвижимость",
+        "Инвестиции",
+        "Туризм",
+        "Регулирование и правила для иностранных покупателей"
+      ],
+      "excerptCategories": "Недвижимость / Инвестиции / Туризм / Регулирование и правила для иностранных покупателей",
+      "auditCorrection": "Датированная индексированная страница International Investment с содержанием статьи и canonical URL; сверка 03.12.2026. Подтверждает публикацию, не независимый фактчек источника.",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "id": "9244",
+      "date": "2026-12-02",
+      "title": "Вторичное жилье подешевело в 99 из 100 городов Китая",
+      "url": "https://internationalinvestment.biz/real-estate/9244-vtorichnoe-zhile-podeshevelo-v-99-iz-100-gorodov-kitaja.html",
+      "lang": "ru",
+      "countries": [
+        "Китай"
+      ],
+      "scope": "country",
+      "themes": [
+        "Недвижимость",
+        "Инвестиции"
+      ],
+      "excerptCategories": "Недвижимость / Инвестиции",
+      "auditCorrection": "Датированная индексированная страница International Investment с содержанием статьи и canonical URL; сверка 03.12.2026. Подтверждает публикацию, не независимый фактчек источника.",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "id": "9240",
+      "date": "2026-12-01",
+      "title": "Kyiv new-build home sales fall by 90%",
+      "url": "https://internationalinvestment.biz/en/real-estate/9240-kyiv-new-build-home-sales-fall-by-90.html",
+      "lang": "en",
+      "countries": [
+        "Украина"
+      ],
+      "scope": "country",
+      "themes": [
+        "Недвижимость",
+        "Инвестиции"
+      ],
+      "excerptCategories": "Недвижимость / Инвестиции",
+      "auditCorrection": "Датированная индексированная страница International Investment с содержанием статьи и canonical URL; сверка 03.12.2026. Подтверждает публикацию, не независимый фактчек источника.",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "id": "9241",
+      "date": "2026-12-01",
+      "title": "Dubai’s Real Estate Market: From Boom to Stabilisation",
+      "url": "https://internationalinvestment.biz/en/real-estate/9241-dubais-real-estate-market-from-boom-to-stabilisation.html",
+      "lang": "en",
+      "countries": [
+        "ОАЭ"
+      ],
+      "scope": "country",
+      "themes": [
+        "Недвижимость",
+        "Инвестиции"
+      ],
+      "excerptCategories": "Недвижимость / Инвестиции",
+      "auditCorrection": "Датированная индексированная страница International Investment с содержанием статьи и canonical URL; сверка 03.12.2026. Подтверждает публикацию, не независимый фактчек источника.",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "id": "9239",
+      "date": "2026-12-01",
+      "title": "Эстония закрыла границу с Россией",
+      "url": "https://internationalinvestment.biz/news/9239-jestonija-zakryla-granicu-s-rossiej.html",
+      "lang": "ru",
+      "countries": [
+        "Эстония"
+      ],
+      "scope": "country",
+      "themes": [
+        "Туризм",
+        "ВНЖ и миграция"
+      ],
+      "excerptCategories": "Туризм / ВНЖ и миграция",
+      "auditCorrection": "Датированная индексированная страница International Investment с содержанием статьи и canonical URL; сверка 03.12.2026. Подтверждает публикацию, не независимый фактчек источника.",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "id": "9239",
+      "date": "2026-12-01",
+      "title": "Estonia closes its border with Russia",
+      "url": "https://internationalinvestment.biz/en/news/9239-estonia-closes-its-border-with-russia.html",
+      "lang": "en",
+      "countries": [
+        "Эстония"
+      ],
+      "scope": "country",
+      "themes": [
+        "Туризм",
+        "ВНЖ и миграция"
+      ],
+      "excerptCategories": "Туризм / ВНЖ и миграция",
+      "auditCorrection": "Датированная индексированная страница International Investment с содержанием статьи и canonical URL; сверка 03.12.2026. Подтверждает публикацию, не независимый фактчек источника.",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "id": "9242",
+      "date": "2026-12-01",
+      "title": "Грузия упростит лицензирование иностранных банков",
+      "url": "https://internationalinvestment.biz/business/9242-gruziya-uproshchaet-licenzirovanie-inostrannyh-bankov.html",
+      "lang": "ru",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country",
+      "themes": [
+        "Инвестиции"
+      ],
+      "excerptCategories": "Инвестиции",
+      "auditCorrection": "Датированная индексированная страница International Investment с содержанием статьи и canonical URL; сверка 03.12.2026. Подтверждает публикацию, не независимый фактчек источника.",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "id": "9243",
+      "date": "2026-12-01",
+      "title": "Tbilisi Transport Infrastructure Plans: New Bridges, Roads, and a Third Metro Line",
+      "url": "https://internationalinvestment.biz/en/investments/9243-tbilisi-transport-infrastructure-bridges-roads-metro.html",
+      "lang": "en",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country",
+      "themes": [
+        "Инвестиции"
+      ],
+      "excerptCategories": "Инвестиции",
+      "auditCorrection": "Датированная индексированная страница International Investment с содержанием статьи и canonical URL; сверка 03.12.2026. Подтверждает публикацию, не независимый фактчек источника.",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "id": "9253",
+      "date": "2026-12-03",
+      "title": "Foreigners Account for 87% of Hotel Spending in Georgia, While Locals Drive Restaurant Market Growth — TBC Capital",
+      "url": "https://internationalinvestment.biz/en/business/9253-foreigners-hotel-spending-georgia-restaurant-growth.html",
+      "lang": "en",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country",
+      "themes": [
+        "Отели и гостиничный бизнес",
+        "Туризм"
+      ],
+      "excerptCategories": "Отели и гостиничный бизнес / Туризм",
+      "auditCorrection": "Датированная индексированная страница International Investment с содержанием статьи и canonical URL; сверка 03.12.2026. Подтверждает публикацию, не независимый фактчек источника.",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "id": "9232",
+      "date": "2026-12-01",
+      "title": "Brands Increase Residential Property Values by 44%",
+      "url": "https://internationalinvestment.biz/en/real-estate/9232-brands-increase-residential-property-values-by-44.html",
+      "lang": "en",
+      "countries": [],
+      "scope": "multi-country",
+      "themes": [
+        "Недвижимость",
+        "Инвестиции"
+      ],
+      "excerptCategories": "Недвижимость / Инвестиции",
+      "auditCorrection": "Датированная индексированная страница International Investment с содержанием статьи и canonical URL; сверка 03.12.2026. Подтверждает публикацию, не независимый фактчек источника.",
+      "verifiedAt": "2026-12-03"
     }
   ],
   "errors": [
@@ -13332,7 +13831,7 @@
       }
     }
   ],
-  "limitations": "90+ day baseline retained from dated archive scans; 15–16 Nov increment verified directly in EN/RU. Absence from indexed search alone is not treated as proof of no historical coverage. | 25 Nov: cross-language ID and archived headline corrections #9048, #9070, #8997, #8965, #8949; no new dated archive pages verified. | 26 Nov: targeted indexed article verification through 25.11; full archive baseline remains 17.11. | 30 Nov: dated indexed site reconciliation through 29.11; complete archive baseline remains 17.11.",
+  "limitations": "90+ day baseline retained from dated archive scans; 15–16 Nov increment verified directly in EN/RU. Absence from indexed search alone is not treated as proof of no historical coverage. | 25 Nov: cross-language ID and archived headline corrections #9048, #9070, #8997, #8965, #8949; no new dated archive pages verified. | 26 Nov: targeted indexed article verification through 25.11; full archive baseline remains 17.11. | 30 Nov: dated indexed site reconciliation through 29.11; complete archive baseline remains 17.11. | 03.12.2026: Адресная инкрементальная сверка 30.11–03.12; прямые дневные архивы 01–02.12 недоступны. Сохранён полный исторический baseline 10.08–17.11 и предыдущие сверки; текущий аудит НЕ полный повторный 90-дневный обход. KA/HE не обновлялись. Последняя дата публикации подтверждена в индексированном тексте; черновики не считаются публикациями.",
   "archiveYears": [
     "2026"
   ],
@@ -13352,337 +13851,308 @@
   ],
   "kaHeThrough": "2026-11-08",
   "targetedReconciliation": {
-    "checkedAt": "2026-11-30",
-    "window": "2026-11-18/2026-11-30",
+    "checkedAt": "2026-12-03",
+    "window": "2026-11-30/2026-12-03",
     "archiveBaselineThrough": "2026-11-17",
-    "latestConfirmedDate": "2026-11-29",
+    "latestConfirmedDate": "2026-12-03",
     "articleIds": [
-      "9149",
-      "9164",
-      "9168",
-      "9166",
-      "9183",
-      "9191",
-      "9178",
-      "9180",
-      "9181",
-      "9200",
-      "9201",
-      "9202",
-      "9179",
-      "9205",
-      "9207",
-      "9209",
-      "9210",
-      "9212",
-      "9214",
-      "9215",
-      "9216",
-      "9217",
-      "9219",
-      "9223",
-      "9227",
-      "9228",
-      "9229"
+      "9224",
+      "9218",
+      "9226",
+      "9245",
+      "9246",
+      "9220",
+      "9233",
+      "9231",
+      "9235",
+      "9236",
+      "9222",
+      "9221",
+      "9249",
+      "9238",
+      "9244",
+      "9240",
+      "9241",
+      "9239",
+      "9242",
+      "9243",
+      "9253",
+      "9232"
     ],
-    "articleCount": 27,
-    "newVariants": 30,
-    "cellsChanged": 39,
+    "articleCount": 22,
+    "newVariants": 28,
+    "cellsChanged": 37,
     "changedCells": [
       {
         "country": "Финляндия",
-        "topic": "ВНЖ и миграция",
-        "from": "2026-08-14",
-        "to": "2026-11-18",
-        "id": "9149"
+        "topic": "Недвижимость",
+        "from": "2026-10-13",
+        "to": "2026-11-30",
+        "id": "9224"
       },
       {
         "country": "Финляндия",
-        "topic": "Регулирование и правила для иностранных покупателей",
-        "from": null,
-        "to": "2026-11-18",
-        "id": "9149"
-      },
-      {
-        "country": "Греция",
-        "topic": "Недвижимость",
-        "from": "2026-11-16",
-        "to": "2026-11-19",
-        "id": "9164"
-      },
-      {
-        "country": "Греция",
         "topic": "Инвестиции",
-        "from": "2026-11-16",
-        "to": "2026-11-19",
-        "id": "9164"
+        "from": "2026-10-13",
+        "to": "2026-11-30",
+        "id": "9224"
       },
       {
-        "country": "Греция",
+        "country": "Португалия",
+        "topic": "Туризм",
+        "from": "2026-10-21",
+        "to": "2026-11-30",
+        "id": "9218"
+      },
+      {
+        "country": "Португалия",
+        "topic": "Отели и гостиничный бизнес",
+        "from": null,
+        "to": "2026-11-30",
+        "id": "9218"
+      },
+      {
+        "country": "Мальта",
+        "topic": "Недвижимость",
+        "from": null,
+        "to": "2026-12-01",
+        "id": "9226"
+      },
+      {
+        "country": "Мальта",
+        "topic": "Инвестиции",
+        "from": null,
+        "to": "2026-12-01",
+        "id": "9226"
+      },
+      {
+        "country": "Кипр",
+        "topic": "Туризм",
+        "from": null,
+        "to": "2026-12-02",
+        "id": "9245"
+      },
+      {
+        "country": "Словакия",
+        "topic": "Туризм",
+        "from": null,
+        "to": "2026-12-02",
+        "id": "9246"
+      },
+      {
+        "country": "Словакия",
+        "topic": "Отели и гостиничный бизнес",
+        "from": null,
+        "to": "2026-12-02",
+        "id": "9246"
+      },
+      {
+        "country": "Португалия",
+        "topic": "Недвижимость",
+        "from": "2026-11-23",
+        "to": "2026-12-02",
+        "id": "9220"
+      },
+      {
+        "country": "Португалия",
         "topic": "Налоги для инвесторов",
-        "from": "2026-10-03",
-        "to": "2026-11-19",
-        "id": "9164"
+        "from": "2026-11-23",
+        "to": "2026-12-02",
+        "id": "9220"
       },
       {
-        "country": "Греция",
-        "topic": "Регулирование и правила для иностранных покупателей",
-        "from": "2026-09-25",
-        "to": "2026-11-19",
-        "id": "9164"
-      },
-      {
-        "country": "Испания",
-        "topic": "Инвестиции",
-        "from": "2026-11-09",
-        "to": "2026-11-20",
-        "id": "9168"
-      },
-      {
-        "country": "Испания",
+        "country": "Исландия",
         "topic": "Недвижимость",
-        "from": "2026-11-24",
-        "to": "2026-11-25",
-        "id": "9200"
+        "from": "2026-08-24",
+        "to": "2026-11-30",
+        "id": "9233"
       },
       {
-        "country": "Испания",
-        "topic": "Регулирование и правила для иностранных покупателей",
-        "from": null,
-        "to": "2026-11-25",
-        "id": "9200"
-      },
-      {
-        "country": "Грузия",
+        "country": "Исландия",
         "topic": "Инвестиции",
-        "from": "2026-11-24",
-        "to": "2026-11-25",
-        "id": "9201"
+        "from": "2026-08-17",
+        "to": "2026-11-30",
+        "id": "9233"
       },
       {
-        "country": "Грузия",
-        "topic": "Туризм",
-        "from": "2026-11-24",
-        "to": "2026-11-25",
-        "id": "9201"
-      },
-      {
-        "country": "Грузия",
-        "topic": "Туризм",
-        "from": "2026-11-25",
-        "to": "2026-11-25",
-        "id": "9202"
-      },
-      {
-        "country": "Франция",
-        "topic": "Недвижимость",
-        "from": "2026-11-05",
-        "to": "2026-11-26",
-        "id": "9205"
-      },
-      {
-        "country": "Франция",
-        "topic": "Инвестиции",
-        "from": "2026-11-05",
-        "to": "2026-11-26",
-        "id": "9205"
-      },
-      {
-        "country": "Великобритания",
-        "topic": "Недвижимость",
-        "from": "2026-11-07",
-        "to": "2026-11-26",
-        "id": "9207"
-      },
-      {
-        "country": "Великобритания",
-        "topic": "Регулирование и правила для иностранных покупателей",
-        "from": null,
-        "to": "2026-11-26",
-        "id": "9207"
-      },
-      {
-        "country": "Грузия",
-        "topic": "Недвижимость",
-        "from": "2026-11-24",
-        "to": "2026-11-27",
-        "id": "9210"
-      },
-      {
-        "country": "Грузия",
-        "topic": "Инвестиции",
-        "from": "2026-11-25",
-        "to": "2026-11-27",
-        "id": "9210"
-      },
-      {
-        "country": "Греция",
-        "topic": "Туризм",
-        "from": "2026-11-16",
-        "to": "2026-11-27",
-        "id": "9212"
-      },
-      {
-        "country": "Дания",
+        "country": "Румыния",
         "topic": "ВНЖ и миграция",
-        "from": "2026-08-25",
-        "to": "2026-11-27",
-        "id": "9214"
+        "from": null,
+        "to": "2026-11-30",
+        "id": "9231"
       },
       {
-        "country": "Ирландия",
-        "topic": "Недвижимость",
-        "from": "2026-11-07",
-        "to": "2026-11-27",
-        "id": "9215"
+        "country": "Грузия",
+        "topic": "Туризм",
+        "from": "2026-11-29",
+        "to": "2026-11-30",
+        "id": "9235"
       },
       {
-        "country": "Ирландия",
-        "topic": "Инвестиции",
-        "from": "2026-11-07",
-        "to": "2026-11-27",
-        "id": "9215"
+        "country": "Грузия",
+        "topic": "Отели и гостиничный бизнес",
+        "from": "2026-11-13",
+        "to": "2026-11-30",
+        "id": "9235"
       },
       {
-        "country": "Ирландия",
-        "topic": "Налоги для инвесторов",
-        "from": "2026-08-20",
-        "to": "2026-11-27",
-        "id": "9215"
+        "country": "Грузия",
+        "topic": "Туризм",
+        "from": "2026-11-30",
+        "to": "2026-11-30",
+        "id": "9236"
       },
       {
         "country": "Грузия",
         "topic": "Инвестиции",
-        "from": "2026-11-27",
-        "to": "2026-11-27",
-        "id": "9216"
+        "from": "2026-11-29",
+        "to": "2026-11-30",
+        "id": "9236"
       },
       {
-        "country": "Египет",
+        "country": "Грузия",
+        "topic": "Недвижимость",
+        "from": "2026-11-29",
+        "to": "2026-11-30",
+        "id": "9222"
+      },
+      {
+        "country": "Грузия",
+        "topic": "Туризм",
+        "from": "2026-11-30",
+        "to": "2026-12-01",
+        "id": "9221"
+      },
+      {
+        "country": "Казахстан",
+        "topic": "Инвестиции",
+        "from": "2026-09-08",
+        "to": "2026-12-02",
+        "id": "9249"
+      },
+      {
+        "country": "Вьетнам",
         "topic": "Недвижимость",
         "from": null,
-        "to": "2026-11-27",
-        "id": "9217"
+        "to": "2026-12-02",
+        "id": "9238"
       },
       {
-        "country": "Египет",
+        "country": "Вьетнам",
         "topic": "Инвестиции",
-        "from": "2026-08-10",
-        "to": "2026-11-27",
-        "id": "9217"
+        "from": null,
+        "to": "2026-12-02",
+        "id": "9238"
       },
       {
-        "country": "Египет",
+        "country": "Вьетнам",
         "topic": "Туризм",
-        "from": "2026-09-22",
-        "to": "2026-11-27",
-        "id": "9217"
-      },
-      {
-        "country": "Египет",
-        "topic": "Отели и гостиничный бизнес",
         "from": null,
-        "to": "2026-11-27",
-        "id": "9217"
+        "to": "2026-12-02",
+        "id": "9238"
       },
       {
-        "country": "Канада",
-        "topic": "Отели и гостиничный бизнес",
+        "country": "Вьетнам",
+        "topic": "Регулирование и правила для иностранных покупателей",
         "from": null,
-        "to": "2026-11-27",
-        "id": "9219"
+        "to": "2026-12-02",
+        "id": "9238"
       },
       {
-        "country": "Канада",
-        "topic": "Инвестиции",
+        "country": "Китай",
+        "topic": "Недвижимость",
         "from": "2026-09-15",
-        "to": "2026-11-27",
-        "id": "9219"
+        "to": "2026-12-02",
+        "id": "9244"
       },
       {
-        "country": "Грузия",
+        "country": "Китай",
+        "topic": "Инвестиции",
+        "from": "2026-09-14",
+        "to": "2026-12-02",
+        "id": "9244"
+      },
+      {
+        "country": "Украина",
         "topic": "Недвижимость",
-        "from": "2026-11-27",
-        "to": "2026-11-27",
-        "id": "9223"
+        "from": "2026-08-29",
+        "to": "2026-12-01",
+        "id": "9240"
+      },
+      {
+        "country": "Украина",
+        "topic": "Инвестиции",
+        "from": "2026-08-29",
+        "to": "2026-12-01",
+        "id": "9240"
+      },
+      {
+        "country": "ОАЭ",
+        "topic": "Недвижимость",
+        "from": "2026-11-04",
+        "to": "2026-12-01",
+        "id": "9241"
+      },
+      {
+        "country": "ОАЭ",
+        "topic": "Инвестиции",
+        "from": "2026-11-04",
+        "to": "2026-12-01",
+        "id": "9241"
+      },
+      {
+        "country": "Эстония",
+        "topic": "Туризм",
+        "from": "2026-10-27",
+        "to": "2026-12-01",
+        "id": "9239"
+      },
+      {
+        "country": "Эстония",
+        "topic": "ВНЖ и миграция",
+        "from": null,
+        "to": "2026-12-01",
+        "id": "9239"
       },
       {
         "country": "Грузия",
         "topic": "Инвестиции",
-        "from": "2026-11-27",
-        "to": "2026-11-27",
-        "id": "9223"
+        "from": "2026-11-30",
+        "to": "2026-12-01",
+        "id": "9242"
       },
       {
         "country": "Грузия",
         "topic": "Инвестиции",
-        "from": "2026-11-27",
-        "to": "2026-11-27",
-        "id": "9227"
+        "from": "2026-12-01",
+        "to": "2026-12-01",
+        "id": "9243"
+      },
+      {
+        "country": "Грузия",
+        "topic": "Отели и гостиничный бизнес",
+        "from": "2026-11-30",
+        "to": "2026-12-03",
+        "id": "9253"
       },
       {
         "country": "Грузия",
         "topic": "Туризм",
-        "from": "2026-11-25",
-        "to": "2026-11-27",
-        "id": "9227"
-      },
-      {
-        "country": "Грузия",
-        "topic": "Недвижимость",
-        "from": "2026-11-27",
-        "to": "2026-11-29",
-        "id": "9228"
-      },
-      {
-        "country": "Грузия",
-        "topic": "Инвестиции",
-        "from": "2026-11-27",
-        "to": "2026-11-29",
-        "id": "9228"
-      },
-      {
-        "country": "Грузия",
-        "topic": "Туризм",
-        "from": "2026-11-27",
-        "to": "2026-11-29",
-        "id": "9228"
-      },
-      {
-        "country": "Грузия",
-        "topic": "Недвижимость",
-        "from": "2026-11-29",
-        "to": "2026-11-29",
-        "id": "9229"
-      },
-      {
-        "country": "Грузия",
-        "topic": "Инвестиции",
-        "from": "2026-11-29",
-        "to": "2026-11-29",
-        "id": "9229"
+        "from": "2026-12-01",
+        "to": "2026-12-03",
+        "id": "9253"
       }
     ],
     "matchedTrendIds": [
-      "ine-spain-housing-sales-september-nov17-2026",
-      "accor-ennismore-stake-nov17-2026",
-      "insee-france-existing-housing-q3-nov24-2026",
-      "england-wales-commonhold-leasehold-reform-nov19-2026",
-      "greece-travel-receipts-sep-nov23-2026",
-      "costar-canada-hotels-oct-nov19-2026"
+      "finland-housing-oct-nov25-2026",
+      "portugal-tourism-outlook-sep-nov20-2026",
+      "malta-permits-q3-nov20-2026",
+      "cyprus-arrivals-oct-nov17-2026",
+      "slovakia-tourism-sep-nov11-2026",
+      "portugal-oe2027-final-vote-rental-tax-nov24-2026"
     ],
-    "observedPendingIds": [
-      "9211",
-      "9208",
-      "9206",
-      "9204",
-      "9203",
-      "9213",
-      "9197",
-      "9196"
-    ],
-    "source": "Датированная индексированная страница самого International Investment с полным текстом, заголовком и canonical URL; сверено 30.11.2026. Не проверка CMS или первичной статистики.",
-    "note": "Датированные индексированные статьи RU/EN; прямые архивы 26–30.11 cache miss. Время «сегодня» на главной не использовано как абсолютная дата. Не полный аудит 90 дней."
+    "source": "Датированная индексированная страница International Investment с содержанием статьи и canonical URL; сверка 03.12.2026. Подтверждает публикацию, не независимый фактчек источника.",
+    "note": "Адресная инкрементальная сверка 30.11–03.12; прямые дневные архивы 01–02.12 недоступны. Сохранён полный исторический baseline 10.08–17.11 и предыдущие сверки; текущий аудит НЕ полный повторный 90-дневный обход. KA/HE не обновлялись. Последняя дата публикации подтверждена в индексированном тексте; черновики не считаются публикациями."
   },
   "priorTargetedReconciliations": [
     {
@@ -13701,6 +14171,339 @@
         "9194"
       ],
       "method": "Indexed public article text with date and canonical URL; direct archive/open unavailable, targeted check 2026-11-26"
+    },
+    {
+      "checkedAt": "2026-11-30",
+      "window": "2026-11-18/2026-11-30",
+      "archiveBaselineThrough": "2026-11-17",
+      "latestConfirmedDate": "2026-11-29",
+      "articleIds": [
+        "9149",
+        "9164",
+        "9168",
+        "9166",
+        "9183",
+        "9191",
+        "9178",
+        "9180",
+        "9181",
+        "9200",
+        "9201",
+        "9202",
+        "9179",
+        "9205",
+        "9207",
+        "9209",
+        "9210",
+        "9212",
+        "9214",
+        "9215",
+        "9216",
+        "9217",
+        "9219",
+        "9223",
+        "9227",
+        "9228",
+        "9229"
+      ],
+      "articleCount": 27,
+      "newVariants": 30,
+      "cellsChanged": 39,
+      "changedCells": [
+        {
+          "country": "Финляндия",
+          "topic": "ВНЖ и миграция",
+          "from": "2026-08-14",
+          "to": "2026-11-18",
+          "id": "9149"
+        },
+        {
+          "country": "Финляндия",
+          "topic": "Регулирование и правила для иностранных покупателей",
+          "from": null,
+          "to": "2026-11-18",
+          "id": "9149"
+        },
+        {
+          "country": "Греция",
+          "topic": "Недвижимость",
+          "from": "2026-11-16",
+          "to": "2026-11-19",
+          "id": "9164"
+        },
+        {
+          "country": "Греция",
+          "topic": "Инвестиции",
+          "from": "2026-11-16",
+          "to": "2026-11-19",
+          "id": "9164"
+        },
+        {
+          "country": "Греция",
+          "topic": "Налоги для инвесторов",
+          "from": "2026-10-03",
+          "to": "2026-11-19",
+          "id": "9164"
+        },
+        {
+          "country": "Греция",
+          "topic": "Регулирование и правила для иностранных покупателей",
+          "from": "2026-09-25",
+          "to": "2026-11-19",
+          "id": "9164"
+        },
+        {
+          "country": "Испания",
+          "topic": "Инвестиции",
+          "from": "2026-11-09",
+          "to": "2026-11-20",
+          "id": "9168"
+        },
+        {
+          "country": "Испания",
+          "topic": "Недвижимость",
+          "from": "2026-11-24",
+          "to": "2026-11-25",
+          "id": "9200"
+        },
+        {
+          "country": "Испания",
+          "topic": "Регулирование и правила для иностранных покупателей",
+          "from": null,
+          "to": "2026-11-25",
+          "id": "9200"
+        },
+        {
+          "country": "Грузия",
+          "topic": "Инвестиции",
+          "from": "2026-11-24",
+          "to": "2026-11-25",
+          "id": "9201"
+        },
+        {
+          "country": "Грузия",
+          "topic": "Туризм",
+          "from": "2026-11-24",
+          "to": "2026-11-25",
+          "id": "9201"
+        },
+        {
+          "country": "Грузия",
+          "topic": "Туризм",
+          "from": "2026-11-25",
+          "to": "2026-11-25",
+          "id": "9202"
+        },
+        {
+          "country": "Франция",
+          "topic": "Недвижимость",
+          "from": "2026-11-05",
+          "to": "2026-11-26",
+          "id": "9205"
+        },
+        {
+          "country": "Франция",
+          "topic": "Инвестиции",
+          "from": "2026-11-05",
+          "to": "2026-11-26",
+          "id": "9205"
+        },
+        {
+          "country": "Великобритания",
+          "topic": "Недвижимость",
+          "from": "2026-11-07",
+          "to": "2026-11-26",
+          "id": "9207"
+        },
+        {
+          "country": "Великобритания",
+          "topic": "Регулирование и правила для иностранных покупателей",
+          "from": null,
+          "to": "2026-11-26",
+          "id": "9207"
+        },
+        {
+          "country": "Грузия",
+          "topic": "Недвижимость",
+          "from": "2026-11-24",
+          "to": "2026-11-27",
+          "id": "9210"
+        },
+        {
+          "country": "Грузия",
+          "topic": "Инвестиции",
+          "from": "2026-11-25",
+          "to": "2026-11-27",
+          "id": "9210"
+        },
+        {
+          "country": "Греция",
+          "topic": "Туризм",
+          "from": "2026-11-16",
+          "to": "2026-11-27",
+          "id": "9212"
+        },
+        {
+          "country": "Дания",
+          "topic": "ВНЖ и миграция",
+          "from": "2026-08-25",
+          "to": "2026-11-27",
+          "id": "9214"
+        },
+        {
+          "country": "Ирландия",
+          "topic": "Недвижимость",
+          "from": "2026-11-07",
+          "to": "2026-11-27",
+          "id": "9215"
+        },
+        {
+          "country": "Ирландия",
+          "topic": "Инвестиции",
+          "from": "2026-11-07",
+          "to": "2026-11-27",
+          "id": "9215"
+        },
+        {
+          "country": "Ирландия",
+          "topic": "Налоги для инвесторов",
+          "from": "2026-08-20",
+          "to": "2026-11-27",
+          "id": "9215"
+        },
+        {
+          "country": "Грузия",
+          "topic": "Инвестиции",
+          "from": "2026-11-27",
+          "to": "2026-11-27",
+          "id": "9216"
+        },
+        {
+          "country": "Египет",
+          "topic": "Недвижимость",
+          "from": null,
+          "to": "2026-11-27",
+          "id": "9217"
+        },
+        {
+          "country": "Египет",
+          "topic": "Инвестиции",
+          "from": "2026-08-10",
+          "to": "2026-11-27",
+          "id": "9217"
+        },
+        {
+          "country": "Египет",
+          "topic": "Туризм",
+          "from": "2026-09-22",
+          "to": "2026-11-27",
+          "id": "9217"
+        },
+        {
+          "country": "Египет",
+          "topic": "Отели и гостиничный бизнес",
+          "from": null,
+          "to": "2026-11-27",
+          "id": "9217"
+        },
+        {
+          "country": "Канада",
+          "topic": "Отели и гостиничный бизнес",
+          "from": null,
+          "to": "2026-11-27",
+          "id": "9219"
+        },
+        {
+          "country": "Канада",
+          "topic": "Инвестиции",
+          "from": "2026-09-15",
+          "to": "2026-11-27",
+          "id": "9219"
+        },
+        {
+          "country": "Грузия",
+          "topic": "Недвижимость",
+          "from": "2026-11-27",
+          "to": "2026-11-27",
+          "id": "9223"
+        },
+        {
+          "country": "Грузия",
+          "topic": "Инвестиции",
+          "from": "2026-11-27",
+          "to": "2026-11-27",
+          "id": "9223"
+        },
+        {
+          "country": "Грузия",
+          "topic": "Инвестиции",
+          "from": "2026-11-27",
+          "to": "2026-11-27",
+          "id": "9227"
+        },
+        {
+          "country": "Грузия",
+          "topic": "Туризм",
+          "from": "2026-11-25",
+          "to": "2026-11-27",
+          "id": "9227"
+        },
+        {
+          "country": "Грузия",
+          "topic": "Недвижимость",
+          "from": "2026-11-27",
+          "to": "2026-11-29",
+          "id": "9228"
+        },
+        {
+          "country": "Грузия",
+          "topic": "Инвестиции",
+          "from": "2026-11-27",
+          "to": "2026-11-29",
+          "id": "9228"
+        },
+        {
+          "country": "Грузия",
+          "topic": "Туризм",
+          "from": "2026-11-27",
+          "to": "2026-11-29",
+          "id": "9228"
+        },
+        {
+          "country": "Грузия",
+          "topic": "Недвижимость",
+          "from": "2026-11-29",
+          "to": "2026-11-29",
+          "id": "9229"
+        },
+        {
+          "country": "Грузия",
+          "topic": "Инвестиции",
+          "from": "2026-11-29",
+          "to": "2026-11-29",
+          "id": "9229"
+        }
+      ],
+      "matchedTrendIds": [
+        "ine-spain-housing-sales-september-nov17-2026",
+        "accor-ennismore-stake-nov17-2026",
+        "insee-france-existing-housing-q3-nov24-2026",
+        "england-wales-commonhold-leasehold-reform-nov19-2026",
+        "greece-travel-receipts-sep-nov23-2026",
+        "costar-canada-hotels-oct-nov19-2026"
+      ],
+      "observedPendingIds": [
+        "9211",
+        "9208",
+        "9206",
+        "9204",
+        "9203",
+        "9213",
+        "9197",
+        "9196"
+      ],
+      "source": "Датированная индексированная страница самого International Investment с полным текстом, заголовком и canonical URL; сверено 30.11.2026. Не проверка CMS или первичной статистики.",
+      "note": "Датированные индексированные статьи RU/EN; прямые архивы 26–30.11 cache miss. Время «сегодня» на главной не использовано как абсолютная дата. Не полный аудит 90 дней."
     }
   ]
 }
