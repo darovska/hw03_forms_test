@@ -1,9 +1,9 @@
 {
   "meta": {
-    "period": "27 ноября – 3 декабря 2026",
-    "updatedAt": "3 декабря 2026",
+    "period": "28 ноября – 4 декабря 2026",
+    "updatedAt": "4 декабря 2026",
     "reportUrl": "https://docs.google.com/document/d/1u9QXoPNs_9IfCu-VnNFWdXl5ngwtYmibn3VkQJjpc8c/edit",
-    "editorialNote": "23 Nov: five sourced editorial candidates 18–20 Nov: EU tourism GVA, Eurostat construction, STR US hotel outlook, travel modes and debt holders. RU/EN drafts in single Doc; full visual production and complete site deduplication pending. No fresh GSC metrics loaded. | 23 Nov revision: 5 expanded RU/EN narratives, 11 Google Docs tables, 5 verified charts, 5 illustrated covers, clickable sources. Previous draft archived at https://docs.google.com/document/d/1j4jdX-Il2j5KlF34UiFbpSHod9oPCPGvj-Hl9J1MOdI/edit | 23 Nov operational radar refresh: four additional primary-source cards (INE hotels, ECB housing risks, Eurostat fuel prices and mobility watch), 2 SEO clusters, old period archived. New full-text report not produced; reportLink retains existing 16–22 Nov complete weekly Doc. GSC Wizard subscription_required confirmed; 10 Oct measured SEO rows retained. | 25 Nov: operational story-selection update (5 new leads, 1 existing Portugal URL refresh, 1 watch). Full previous report remains linked; no new full bilingual article pack requested/created in this run. Recent site index stale; do not re-import already-covered CMS articles. | 25 Nov: synchronized both country draft packs with coverage and radar, including four rechecked primary-source stories and one HOLD (Poland). No new private document links; CMS publication not confirmed. | 26 Nov: 2 new RU/EN drafts (ONS UK migration, INE Spain mortgages), 2 embedded sourced charts, 4 SEO packs; author precheck separate from clean document. Independent MICH + current CMS reconciliation pending; Finland accommodation HOLD (direct release inaccessible). Previous weekly consolidated document retained. | 26 Nov: completed targeted Finland/Cyprus/Paphos article pack: 3 RU/EN pairs, 6 SEO packages, 3 diagrams. Previous reports retained. Direct source access/independent MICH/CMS duplicate confirmation pending; not a complete new source or 90-day archive audit. | 30 Nov dashboard-only refresh: 27 dated publication IDs rechecked, latest confirmed 29 Nov; 8 observed URLs pending. New leads added, previous report retained; no new Google Doc or CMS write. | 03 Dec: dashboard-only sync; 22 dated article IDs, 28 language variants, 37 updated country/topic cells, 5 RU/EN draft pairs from Dec 1 (4 HOLD), 3 new sourced leads and 1 watch. No fresh measured SEO; independent MICH pending. Full 90-day baseline retained; no full re-audit or CMS publication.",
+    "editorialNote": "23 Nov: five sourced editorial candidates 18–20 Nov: EU tourism GVA, Eurostat construction, STR US hotel outlook, travel modes and debt holders. RU/EN drafts in single Doc; full visual production and complete site deduplication pending. No fresh GSC metrics loaded. | 23 Nov revision: 5 expanded RU/EN narratives, 11 Google Docs tables, 5 verified charts, 5 illustrated covers, clickable sources. Previous draft archived at https://docs.google.com/document/d/1j4jdX-Il2j5KlF34UiFbpSHod9oPCPGvj-Hl9J1MOdI/edit | 23 Nov operational radar refresh: four additional primary-source cards (INE hotels, ECB housing risks, Eurostat fuel prices and mobility watch), 2 SEO clusters, old period archived. New full-text report not produced; reportLink retains existing 16–22 Nov complete weekly Doc. GSC Wizard subscription_required confirmed; 10 Oct measured SEO rows retained. | 25 Nov: operational story-selection update (5 new leads, 1 existing Portugal URL refresh, 1 watch). Full previous report remains linked; no new full bilingual article pack requested/created in this run. Recent site index stale; do not re-import already-covered CMS articles. | 25 Nov: synchronized both country draft packs with coverage and radar, including four rechecked primary-source stories and one HOLD (Poland). No new private document links; CMS publication not confirmed. | 26 Nov: 2 new RU/EN drafts (ONS UK migration, INE Spain mortgages), 2 embedded sourced charts, 4 SEO packs; author precheck separate from clean document. Independent MICH + current CMS reconciliation pending; Finland accommodation HOLD (direct release inaccessible). Previous weekly consolidated document retained. | 26 Nov: completed targeted Finland/Cyprus/Paphos article pack: 3 RU/EN pairs, 6 SEO packages, 3 diagrams. Previous reports retained. Direct source access/independent MICH/CMS duplicate confirmation pending; not a complete new source or 90-day archive audit. | 30 Nov dashboard-only refresh: 27 dated publication IDs rechecked, latest confirmed 29 Nov; 8 observed URLs pending. New leads added, previous report retained; no new Google Doc or CMS write. | 03 Dec: dashboard-only sync; 22 dated article IDs, 28 language variants, 37 updated country/topic cells, 5 RU/EN draft pairs from Dec 1 (4 HOLD), 3 new sourced leads and 1 watch. No fresh measured SEO; independent MICH pending. Full 90-day baseline retained; no full re-audit or CMS publication. | 04 Dec: targeted addition of five sourced editorial leads only; latest complete Doc retained (01 Dec), no new full RU/EN drafts in this dashboard-only increment. Primary indexed texts retrieved, direct current originals and CMS duplicate check unavailable, all five HOLD; no publication dates changed.",
     "consolidatedDocUrl": "https://docs.google.com/document/d/18ZHY6KF28r8DPJvETSKHYcaetU1POX8Yzx9h_EPW74Q/edit",
     "weeklyFinalDocUrl": "https://docs.google.com/document/d/1vEk5eZyMUy_KmLECe0tdNZEvDWDBIyxihwhjdMhLkCo/edit",
     "additionalViralBriefUrl": "https://docs.google.com/document/d/1noak5K9VJW3EaN1FZ9yRM_eoMe9cMRiXNPlOC6unumk/edit",
@@ -366,347 +366,52 @@
         "seoAccess": "No fresh measured data in this run; historical rows retained."
       },
       "latestTargetedRun": {
-        "checkedAt": "2026-12-03",
-        "window": "2026-11-27/2026-12-03",
-        "scope": "dashboard-only incremental editorial/publication reconciliation",
-        "publicationAudit": {
-          "checkedAt": "2026-12-03",
-          "window": "2026-11-30/2026-12-03",
-          "archiveBaselineThrough": "2026-11-17",
-          "latestConfirmedDate": "2026-12-03",
-          "articleIds": [
-            "9224",
-            "9218",
-            "9226",
-            "9245",
-            "9246",
-            "9220",
-            "9233",
-            "9231",
-            "9235",
-            "9236",
-            "9222",
-            "9221",
-            "9249",
-            "9238",
-            "9244",
-            "9240",
-            "9241",
-            "9239",
-            "9242",
-            "9243",
-            "9253",
-            "9232"
-          ],
-          "articleCount": 22,
-          "newVariants": 28,
-          "cellsChanged": 37,
-          "changedCells": [
-            {
-              "country": "Финляндия",
-              "topic": "Недвижимость",
-              "from": "2026-10-13",
-              "to": "2026-11-30",
-              "id": "9224"
-            },
-            {
-              "country": "Финляндия",
-              "topic": "Инвестиции",
-              "from": "2026-10-13",
-              "to": "2026-11-30",
-              "id": "9224"
-            },
-            {
-              "country": "Португалия",
-              "topic": "Туризм",
-              "from": "2026-10-21",
-              "to": "2026-11-30",
-              "id": "9218"
-            },
-            {
-              "country": "Португалия",
-              "topic": "Отели и гостиничный бизнес",
-              "from": null,
-              "to": "2026-11-30",
-              "id": "9218"
-            },
-            {
-              "country": "Мальта",
-              "topic": "Недвижимость",
-              "from": null,
-              "to": "2026-12-01",
-              "id": "9226"
-            },
-            {
-              "country": "Мальта",
-              "topic": "Инвестиции",
-              "from": null,
-              "to": "2026-12-01",
-              "id": "9226"
-            },
-            {
-              "country": "Кипр",
-              "topic": "Туризм",
-              "from": null,
-              "to": "2026-12-02",
-              "id": "9245"
-            },
-            {
-              "country": "Словакия",
-              "topic": "Туризм",
-              "from": null,
-              "to": "2026-12-02",
-              "id": "9246"
-            },
-            {
-              "country": "Словакия",
-              "topic": "Отели и гостиничный бизнес",
-              "from": null,
-              "to": "2026-12-02",
-              "id": "9246"
-            },
-            {
-              "country": "Португалия",
-              "topic": "Недвижимость",
-              "from": "2026-11-23",
-              "to": "2026-12-02",
-              "id": "9220"
-            },
-            {
-              "country": "Португалия",
-              "topic": "Налоги для инвесторов",
-              "from": "2026-11-23",
-              "to": "2026-12-02",
-              "id": "9220"
-            },
-            {
-              "country": "Исландия",
-              "topic": "Недвижимость",
-              "from": "2026-08-24",
-              "to": "2026-11-30",
-              "id": "9233"
-            },
-            {
-              "country": "Исландия",
-              "topic": "Инвестиции",
-              "from": "2026-08-17",
-              "to": "2026-11-30",
-              "id": "9233"
-            },
-            {
-              "country": "Румыния",
-              "topic": "ВНЖ и миграция",
-              "from": null,
-              "to": "2026-11-30",
-              "id": "9231"
-            },
-            {
-              "country": "Грузия",
-              "topic": "Туризм",
-              "from": "2026-11-29",
-              "to": "2026-11-30",
-              "id": "9235"
-            },
-            {
-              "country": "Грузия",
-              "topic": "Отели и гостиничный бизнес",
-              "from": "2026-11-13",
-              "to": "2026-11-30",
-              "id": "9235"
-            },
-            {
-              "country": "Грузия",
-              "topic": "Туризм",
-              "from": "2026-11-30",
-              "to": "2026-11-30",
-              "id": "9236"
-            },
-            {
-              "country": "Грузия",
-              "topic": "Инвестиции",
-              "from": "2026-11-29",
-              "to": "2026-11-30",
-              "id": "9236"
-            },
-            {
-              "country": "Грузия",
-              "topic": "Недвижимость",
-              "from": "2026-11-29",
-              "to": "2026-11-30",
-              "id": "9222"
-            },
-            {
-              "country": "Грузия",
-              "topic": "Туризм",
-              "from": "2026-11-30",
-              "to": "2026-12-01",
-              "id": "9221"
-            },
-            {
-              "country": "Казахстан",
-              "topic": "Инвестиции",
-              "from": "2026-09-08",
-              "to": "2026-12-02",
-              "id": "9249"
-            },
-            {
-              "country": "Вьетнам",
-              "topic": "Недвижимость",
-              "from": null,
-              "to": "2026-12-02",
-              "id": "9238"
-            },
-            {
-              "country": "Вьетнам",
-              "topic": "Инвестиции",
-              "from": null,
-              "to": "2026-12-02",
-              "id": "9238"
-            },
-            {
-              "country": "Вьетнам",
-              "topic": "Туризм",
-              "from": null,
-              "to": "2026-12-02",
-              "id": "9238"
-            },
-            {
-              "country": "Вьетнам",
-              "topic": "Регулирование и правила для иностранных покупателей",
-              "from": null,
-              "to": "2026-12-02",
-              "id": "9238"
-            },
-            {
-              "country": "Китай",
-              "topic": "Недвижимость",
-              "from": "2026-09-15",
-              "to": "2026-12-02",
-              "id": "9244"
-            },
-            {
-              "country": "Китай",
-              "topic": "Инвестиции",
-              "from": "2026-09-14",
-              "to": "2026-12-02",
-              "id": "9244"
-            },
-            {
-              "country": "Украина",
-              "topic": "Недвижимость",
-              "from": "2026-08-29",
-              "to": "2026-12-01",
-              "id": "9240"
-            },
-            {
-              "country": "Украина",
-              "topic": "Инвестиции",
-              "from": "2026-08-29",
-              "to": "2026-12-01",
-              "id": "9240"
-            },
-            {
-              "country": "ОАЭ",
-              "topic": "Недвижимость",
-              "from": "2026-11-04",
-              "to": "2026-12-01",
-              "id": "9241"
-            },
-            {
-              "country": "ОАЭ",
-              "topic": "Инвестиции",
-              "from": "2026-11-04",
-              "to": "2026-12-01",
-              "id": "9241"
-            },
-            {
-              "country": "Эстония",
-              "topic": "Туризм",
-              "from": "2026-10-27",
-              "to": "2026-12-01",
-              "id": "9239"
-            },
-            {
-              "country": "Эстония",
-              "topic": "ВНЖ и миграция",
-              "from": null,
-              "to": "2026-12-01",
-              "id": "9239"
-            },
-            {
-              "country": "Грузия",
-              "topic": "Инвестиции",
-              "from": "2026-11-30",
-              "to": "2026-12-01",
-              "id": "9242"
-            },
-            {
-              "country": "Грузия",
-              "topic": "Инвестиции",
-              "from": "2026-12-01",
-              "to": "2026-12-01",
-              "id": "9243"
-            },
-            {
-              "country": "Грузия",
-              "topic": "Отели и гостиничный бизнес",
-              "from": "2026-11-30",
-              "to": "2026-12-03",
-              "id": "9253"
-            },
-            {
-              "country": "Грузия",
-              "topic": "Туризм",
-              "from": "2026-12-01",
-              "to": "2026-12-03",
-              "id": "9253"
-            }
-          ],
-          "matchedTrendIds": [
-            "finland-housing-oct-nov25-2026",
-            "portugal-tourism-outlook-sep-nov20-2026",
-            "malta-permits-q3-nov20-2026",
-            "cyprus-arrivals-oct-nov17-2026",
-            "slovakia-tourism-sep-nov11-2026",
-            "portugal-oe2027-final-vote-rental-tax-nov24-2026"
-          ],
-          "source": "Датированная индексированная страница International Investment с содержанием статьи и canonical URL; сверка 03.12.2026. Подтверждает публикацию, не независимый фактчек источника.",
-          "note": "Адресная инкрементальная сверка 30.11–03.12; прямые дневные архивы 01–02.12 недоступны. Сохранён полный исторический baseline 10.08–17.11 и предыдущие сверки; текущий аудит НЕ полный повторный 90-дневный обход. KA/HE не обновлялись. Последняя дата публикации подтверждена в индексированном тексте; черновики не считаются публикациями."
-        },
-        "verifiedPrimarySources": [
+        "checkedAt": "2026-12-04",
+        "window": "2026-11-28/2026-12-04",
+        "scope": "dashboard-only targeted addition of five editorial leads",
+        "sources": [
           {
-            "source": "GOV.UK",
-            "date": "2026-11-30",
-            "url": "https://www.gov.uk/student-visa/money",
-            "status": "direct opened; HC 584 effective 30.11"
+            "source": "MHCLG — English Private Landlord Survey 2026",
+            "publishedAt": "2026-12-03",
+            "url": "https://www.gov.uk/government/statistics/english-private-landlord-survey-2026-main-report/english-private-landlord-survey-2026-main-report",
+            "result": "official indexed text retrieved; current direct fetch blocked or stale",
+            "status": "hold_verify"
           },
           {
-            "source": "INE EGATUR",
-            "date": "2026-12-02",
-            "url": "https://www.ine.es/dyngs/Prensa/EGATUR1026.htm",
-            "status": "official indexed text and table"
+            "source": "Australian Bureau of Statistics — Total Value of Dwellings",
+            "publishedAt": "2026-12-01",
+            "url": "https://www.abs.gov.au/media-centre/media-releases/value-dwellings-falls-32-september-quarter",
+            "result": "official indexed text retrieved; current direct fetch blocked or stale",
+            "status": "hold_verify"
           },
           {
-            "source": "INE EOAT",
-            "date": "2026-12-01",
-            "url": "https://www.ine.es/dyngs/Prensa/es/EOAT1026.htm",
-            "status": "official indexed release"
+            "source": "NSO Malta — Inbound Tourism: October 2026 (NR 221/2026)",
+            "publishedAt": "2026-12-01",
+            "url": "https://nso.gov.mt/inbound-tourism-october-2026/",
+            "result": "official indexed text retrieved; current direct fetch blocked or stale",
+            "status": "hold_verify"
           },
           {
-            "source": "ECB CES",
-            "date": "2026-12-01",
-            "url": "https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20261201~7701d71c22.en.html",
-            "status": "direct opened"
+            "source": "CSO Ireland — Inbound Tourism October 2026",
+            "publishedAt": "2026-11-30",
+            "url": "https://www.cso.ie/en/releasesandpublications/ep/p-ibt/inboundtourismoctober2026/",
+            "result": "official indexed text retrieved; current direct fetch blocked or stale",
+            "status": "hold_verify"
+          },
+          {
+            "source": "Eurostat — Where in the EU do people struggle to afford heating?",
+            "publishedAt": "2026-12-02",
+            "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261202-1",
+            "result": "official indexed text retrieved; current direct fetch blocked or stale",
+            "status": "hold_verify"
           }
         ],
-        "blockedSources": [
-          "Nationwide, CYSTAT revenue, STR forecast, Statistics Iceland originals: direct open inaccessible 03.12; HOLD",
-          "Current dated RU/EN archives 01–02.12 blocked, KA/HE not refreshed",
-          "GSC/GA4 previous subscription_required, no fresh measured data",
-          "TravelDailyNews, Skift, UN Tourism targeted search only; no exhaustive audit",
-          "Eurostat calendar checked, latest tables not retrieved"
-        ],
-        "sourceCheckNote": "CoStar News 02.12 corroborates leisure/gateway divergence, not forecast numerical claims. Vietnam NSO and MAE official source checked."
+        "publicationAudit": {
+          "status": "partial",
+          "note": "Targeted exact-event search + saved archive; direct date archives unavailable; no publication changes."
+        },
+        "specialistScan": "Targeted searches of CoStar, Skift, TravelDailyNews and UN Tourism attempted; no independent new lead selected from returned results; not exhaustive.",
+        "seoAccess": "Last access blocker confirmed 30.11, no new measurement attempt in this targeted update; preserve previous data."
       },
       "priorTargetedRuns": [
         {
@@ -1073,10 +778,353 @@
             "Skift HBX primary filing not opened",
             "GSC Wizard subscription_required"
           ]
+        },
+        {
+          "checkedAt": "2026-12-03",
+          "window": "2026-11-27/2026-12-03",
+          "scope": "dashboard-only incremental editorial/publication reconciliation",
+          "publicationAudit": {
+            "checkedAt": "2026-12-03",
+            "window": "2026-11-30/2026-12-03",
+            "archiveBaselineThrough": "2026-11-17",
+            "latestConfirmedDate": "2026-12-03",
+            "articleIds": [
+              "9224",
+              "9218",
+              "9226",
+              "9245",
+              "9246",
+              "9220",
+              "9233",
+              "9231",
+              "9235",
+              "9236",
+              "9222",
+              "9221",
+              "9249",
+              "9238",
+              "9244",
+              "9240",
+              "9241",
+              "9239",
+              "9242",
+              "9243",
+              "9253",
+              "9232"
+            ],
+            "articleCount": 22,
+            "newVariants": 28,
+            "cellsChanged": 37,
+            "changedCells": [
+              {
+                "country": "Финляндия",
+                "topic": "Недвижимость",
+                "from": "2026-10-13",
+                "to": "2026-11-30",
+                "id": "9224"
+              },
+              {
+                "country": "Финляндия",
+                "topic": "Инвестиции",
+                "from": "2026-10-13",
+                "to": "2026-11-30",
+                "id": "9224"
+              },
+              {
+                "country": "Португалия",
+                "topic": "Туризм",
+                "from": "2026-10-21",
+                "to": "2026-11-30",
+                "id": "9218"
+              },
+              {
+                "country": "Португалия",
+                "topic": "Отели и гостиничный бизнес",
+                "from": null,
+                "to": "2026-11-30",
+                "id": "9218"
+              },
+              {
+                "country": "Мальта",
+                "topic": "Недвижимость",
+                "from": null,
+                "to": "2026-12-01",
+                "id": "9226"
+              },
+              {
+                "country": "Мальта",
+                "topic": "Инвестиции",
+                "from": null,
+                "to": "2026-12-01",
+                "id": "9226"
+              },
+              {
+                "country": "Кипр",
+                "topic": "Туризм",
+                "from": null,
+                "to": "2026-12-02",
+                "id": "9245"
+              },
+              {
+                "country": "Словакия",
+                "topic": "Туризм",
+                "from": null,
+                "to": "2026-12-02",
+                "id": "9246"
+              },
+              {
+                "country": "Словакия",
+                "topic": "Отели и гостиничный бизнес",
+                "from": null,
+                "to": "2026-12-02",
+                "id": "9246"
+              },
+              {
+                "country": "Португалия",
+                "topic": "Недвижимость",
+                "from": "2026-11-23",
+                "to": "2026-12-02",
+                "id": "9220"
+              },
+              {
+                "country": "Португалия",
+                "topic": "Налоги для инвесторов",
+                "from": "2026-11-23",
+                "to": "2026-12-02",
+                "id": "9220"
+              },
+              {
+                "country": "Исландия",
+                "topic": "Недвижимость",
+                "from": "2026-08-24",
+                "to": "2026-11-30",
+                "id": "9233"
+              },
+              {
+                "country": "Исландия",
+                "topic": "Инвестиции",
+                "from": "2026-08-17",
+                "to": "2026-11-30",
+                "id": "9233"
+              },
+              {
+                "country": "Румыния",
+                "topic": "ВНЖ и миграция",
+                "from": null,
+                "to": "2026-11-30",
+                "id": "9231"
+              },
+              {
+                "country": "Грузия",
+                "topic": "Туризм",
+                "from": "2026-11-29",
+                "to": "2026-11-30",
+                "id": "9235"
+              },
+              {
+                "country": "Грузия",
+                "topic": "Отели и гостиничный бизнес",
+                "from": "2026-11-13",
+                "to": "2026-11-30",
+                "id": "9235"
+              },
+              {
+                "country": "Грузия",
+                "topic": "Туризм",
+                "from": "2026-11-30",
+                "to": "2026-11-30",
+                "id": "9236"
+              },
+              {
+                "country": "Грузия",
+                "topic": "Инвестиции",
+                "from": "2026-11-29",
+                "to": "2026-11-30",
+                "id": "9236"
+              },
+              {
+                "country": "Грузия",
+                "topic": "Недвижимость",
+                "from": "2026-11-29",
+                "to": "2026-11-30",
+                "id": "9222"
+              },
+              {
+                "country": "Грузия",
+                "topic": "Туризм",
+                "from": "2026-11-30",
+                "to": "2026-12-01",
+                "id": "9221"
+              },
+              {
+                "country": "Казахстан",
+                "topic": "Инвестиции",
+                "from": "2026-09-08",
+                "to": "2026-12-02",
+                "id": "9249"
+              },
+              {
+                "country": "Вьетнам",
+                "topic": "Недвижимость",
+                "from": null,
+                "to": "2026-12-02",
+                "id": "9238"
+              },
+              {
+                "country": "Вьетнам",
+                "topic": "Инвестиции",
+                "from": null,
+                "to": "2026-12-02",
+                "id": "9238"
+              },
+              {
+                "country": "Вьетнам",
+                "topic": "Туризм",
+                "from": null,
+                "to": "2026-12-02",
+                "id": "9238"
+              },
+              {
+                "country": "Вьетнам",
+                "topic": "Регулирование и правила для иностранных покупателей",
+                "from": null,
+                "to": "2026-12-02",
+                "id": "9238"
+              },
+              {
+                "country": "Китай",
+                "topic": "Недвижимость",
+                "from": "2026-09-15",
+                "to": "2026-12-02",
+                "id": "9244"
+              },
+              {
+                "country": "Китай",
+                "topic": "Инвестиции",
+                "from": "2026-09-14",
+                "to": "2026-12-02",
+                "id": "9244"
+              },
+              {
+                "country": "Украина",
+                "topic": "Недвижимость",
+                "from": "2026-08-29",
+                "to": "2026-12-01",
+                "id": "9240"
+              },
+              {
+                "country": "Украина",
+                "topic": "Инвестиции",
+                "from": "2026-08-29",
+                "to": "2026-12-01",
+                "id": "9240"
+              },
+              {
+                "country": "ОАЭ",
+                "topic": "Недвижимость",
+                "from": "2026-11-04",
+                "to": "2026-12-01",
+                "id": "9241"
+              },
+              {
+                "country": "ОАЭ",
+                "topic": "Инвестиции",
+                "from": "2026-11-04",
+                "to": "2026-12-01",
+                "id": "9241"
+              },
+              {
+                "country": "Эстония",
+                "topic": "Туризм",
+                "from": "2026-10-27",
+                "to": "2026-12-01",
+                "id": "9239"
+              },
+              {
+                "country": "Эстония",
+                "topic": "ВНЖ и миграция",
+                "from": null,
+                "to": "2026-12-01",
+                "id": "9239"
+              },
+              {
+                "country": "Грузия",
+                "topic": "Инвестиции",
+                "from": "2026-11-30",
+                "to": "2026-12-01",
+                "id": "9242"
+              },
+              {
+                "country": "Грузия",
+                "topic": "Инвестиции",
+                "from": "2026-12-01",
+                "to": "2026-12-01",
+                "id": "9243"
+              },
+              {
+                "country": "Грузия",
+                "topic": "Отели и гостиничный бизнес",
+                "from": "2026-11-30",
+                "to": "2026-12-03",
+                "id": "9253"
+              },
+              {
+                "country": "Грузия",
+                "topic": "Туризм",
+                "from": "2026-12-01",
+                "to": "2026-12-03",
+                "id": "9253"
+              }
+            ],
+            "matchedTrendIds": [
+              "finland-housing-oct-nov25-2026",
+              "portugal-tourism-outlook-sep-nov20-2026",
+              "malta-permits-q3-nov20-2026",
+              "cyprus-arrivals-oct-nov17-2026",
+              "slovakia-tourism-sep-nov11-2026",
+              "portugal-oe2027-final-vote-rental-tax-nov24-2026"
+            ],
+            "source": "Датированная индексированная страница International Investment с содержанием статьи и canonical URL; сверка 03.12.2026. Подтверждает публикацию, не независимый фактчек источника.",
+            "note": "Адресная инкрементальная сверка 30.11–03.12; прямые дневные архивы 01–02.12 недоступны. Сохранён полный исторический baseline 10.08–17.11 и предыдущие сверки; текущий аудит НЕ полный повторный 90-дневный обход. KA/HE не обновлялись. Последняя дата публикации подтверждена в индексированном тексте; черновики не считаются публикациями."
+          },
+          "verifiedPrimarySources": [
+            {
+              "source": "GOV.UK",
+              "date": "2026-11-30",
+              "url": "https://www.gov.uk/student-visa/money",
+              "status": "direct opened; HC 584 effective 30.11"
+            },
+            {
+              "source": "INE EGATUR",
+              "date": "2026-12-02",
+              "url": "https://www.ine.es/dyngs/Prensa/EGATUR1026.htm",
+              "status": "official indexed text and table"
+            },
+            {
+              "source": "INE EOAT",
+              "date": "2026-12-01",
+              "url": "https://www.ine.es/dyngs/Prensa/es/EOAT1026.htm",
+              "status": "official indexed release"
+            },
+            {
+              "source": "ECB CES",
+              "date": "2026-12-01",
+              "url": "https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20261201~7701d71c22.en.html",
+              "status": "direct opened"
+            }
+          ],
+          "blockedSources": [
+            "Nationwide, CYSTAT revenue, STR forecast, Statistics Iceland originals: direct open inaccessible 03.12; HOLD",
+            "Current dated RU/EN archives 01–02.12 blocked, KA/HE not refreshed",
+            "GSC/GA4 previous subscription_required, no fresh measured data",
+            "TravelDailyNews, Skift, UN Tourism targeted search only; no exhaustive audit",
+            "Eurostat calendar checked, latest tables not retrieved"
+          ],
+          "sourceCheckNote": "CoStar News 02.12 corroborates leisure/gateway divergence, not forecast numerical claims. Vietnam NSO and MAE official source checked."
         }
       ]
     },
-    "latestDailyUpdateDate": "2026-12-03",
+    "latestDailyUpdateDate": "2026-12-04",
     "nextEditorialPlanDate": "2026-12-04",
     "previousReportUrl": "https://docs.google.com/document/d/18ZHY6KF28r8DPJvETSKHYcaetU1POX8Yzx9h_EPW74Q/edit"
   },
@@ -1089,6 +1137,199 @@
     "Инвестиции"
   ],
   "trends": [
+    {
+      "id": "england-landlord-survey-2026-dec3",
+      "title": "41% арендодателей Англии намерены сократить портфель",
+      "titleEn": "41% of surveyed English landlords plan to reduce portfolios",
+      "category": "Недвижимость",
+      "country": "Великобритания",
+      "priority": "urgent",
+      "status": "hold_verify",
+      "decision": "hold",
+      "editorialUrgency": "5/5 — HOLD / первоисточник",
+      "publishedAt": "2026-12-03",
+      "verifiedOn": "2026-12-04",
+      "signal": "MHCLG 03.12: 41% опрошенных прямых арендодателей намерены за два года сократить портфель или продать всё (31% в 2024); 23% намерены выйти полностью (16% в 2024); 14% фактически продали объект за прошедшие два года. Более 11 тыс. респондентов; выборка 2026 исключила депозиты, зарегистрированные агентами. Полевой этап до вступления Renters’ Rights Act в силу в мае 2026. Намерения не равны продажам и сокращению предложения.",
+      "why": "Датированный новый сигнал по первичному ведомству; Официальный датированный индексированный текст прочитан 04.12; прямое открытие актуального оригинала/таблицы не подтвердилось. Адресный поиск II.biz и сохранённый архив не выявили точного дубля; полные актуальные архивы/CMS недоступны. HOLD до прямого первоисточника, сверки CMS и независимого МИЧ.",
+      "editorialAngle": "Отделить планы от фактических продаж; сравнить 41% и 14% с оговоркой о разных периодах/вопросах, раскрыть изменение выборки. Не приписывать весь эффект принятому закону.",
+      "seoAngle": "арендодатели Англии 2026, рынок аренды Великобритании, Renters Rights Act landlord survey 2026, buy-to-let England; качественная гипотеза, без измерений.",
+      "sources": [
+        {
+          "label": "MHCLG — English Private Landlord Survey 2026",
+          "url": "https://www.gov.uk/government/statistics/english-private-landlord-survey-2026-main-report/english-private-landlord-survey-2026-main-report"
+        },
+        {
+          "label": "MHCLG — технический отчёт",
+          "url": "https://www.gov.uk/government/statistics/english-private-landlord-survey-2026-main-report/english-private-landlord-survey-2026-technical-report"
+        },
+        {
+          "label": "II.biz — рынок аренды Лондона (07.11.2026)",
+          "url": "https://internationalinvestment.biz/en/real-estate/9057-prime-london-rents-rise-as-landlords-hold-back.html"
+        },
+        {
+          "label": "II.biz — реформа leasehold",
+          "url": "https://internationalinvestment.biz/en/business/9207-england-and-wales-move-towards-phasing-out-leasehold.html"
+        }
+      ],
+      "sourceAccess": "official_indexed_text_direct_original_unavailable",
+      "editorialStatus": "hold_verify",
+      "reviewStatus": "review_pending",
+      "publicationConfirmed": false,
+      "editorialScore": 5,
+      "editorialNote": "Новая тема; полный RU/EN текст не подготовлен в рамках адресного обновления дашборда."
+    },
+    {
+      "id": "australia-abs-dwelling-value-q3-dec1-2026",
+      "title": "Жильё Австралии потеряло A$397 млрд стоимости за квартал",
+      "titleEn": "Australian residential property value falls A$397 billion in a quarter",
+      "category": "Недвижимость",
+      "country": "Австралия",
+      "priority": "urgent",
+      "status": "hold_verify",
+      "decision": "hold",
+      "editorialUrgency": "5/5 — HOLD / первоисточник",
+      "publishedAt": "2026-12-01",
+      "verifiedOn": "2026-12-04",
+      "signal": "ABS 01.12: в III квартале 2026 стоимость жилищного фонда снизилась на A$397 млрд (−3,2%) до A$12,1555 трлн, максимальный квартальный спад с начала ряда в сентябре 2011. Средняя стоимость жилья A$1 050 200 (−A$39 400), число жилых единиц +54 600 до 11 574 400. Новый Южный Уэльс: стоимость фонда −A$172 млрд; общая стоимость +1,5% г/г. Предварительные оценки, включают землю; это переоценка запаса, не объём сделок.",
+      "why": "Датированный новый сигнал по первичному ведомству; Официальный датированный индексированный текст прочитан 04.12; прямое открытие актуального оригинала/таблицы не подтвердилось. Адресный поиск II.biz и сохранённый архив не выявили точного дубля; полные актуальные архивы/CMS недоступны. HOLD до прямого первоисточника, сверки CMS и независимого МИЧ.",
+      "editorialAngle": "Самостоятельный официальный выпуск по стоимости всего фонда, а не повтор ноябрьского обзора цен #9079; перед выпуском проверить его полный текст. Сравнить среднюю оценочную стоимость по штатам.",
+      "seoAngle": "недвижимость Австралии 2026, цены на жильё Австралия, Australian dwelling values September quarter 2026, ABS housing market; качественная гипотеза, без измерений.",
+      "sources": [
+        {
+          "label": "Australian Bureau of Statistics — Total Value of Dwellings",
+          "url": "https://www.abs.gov.au/media-centre/media-releases/value-dwellings-falls-32-september-quarter"
+        },
+        {
+          "label": "ABS — квартальная таблица (latest release, III квартал 2026 при проверке)",
+          "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/total-value-dwellings/latest-release"
+        },
+        {
+          "label": "II.biz — предыдущий обзор спада рынка Австралии",
+          "url": "https://internationalinvestment.biz/en/real-estate/9079-australian-property-market-fastest-downturn-in-40-years.html"
+        }
+      ],
+      "sourceAccess": "official_indexed_text_direct_original_unavailable",
+      "editorialStatus": "hold_verify",
+      "reviewStatus": "review_pending",
+      "publicationConfirmed": false,
+      "editorialScore": 5,
+      "editorialNote": "Новая тема; полный RU/EN текст не подготовлен в рамках адресного обновления дашборда."
+    },
+    {
+      "id": "malta-nso-inbound-tourism-oct-dec1-2026",
+      "title": "Мальта приняла более 4 млн туристических поездок за десять месяцев",
+      "titleEn": "Malta surpasses four million tourist trips in ten months",
+      "category": "Туризм",
+      "country": "Мальта",
+      "priority": "high",
+      "status": "hold_verify",
+      "decision": "hold",
+      "editorialUrgency": "4/5 — HOLD / первоисточник",
+      "publishedAt": "2026-12-01",
+      "verifiedOn": "2026-12-04",
+      "signal": "NSO 01.12: январь–октябрь 4 044 124 въездных туристических поездки (+15,8% г/г), 24,2 млн ночёвок (+9,4%), €3,917 млрд расходов (+13%); расходы на поездку снизились с €993 до €969. Октябрь 444 631 поездка (+6,6%), 2,764 млн ночёвок (+7,8%), €466,5 млн (+6,6%); 86,4% ночёвок в платном размещении. Поездки не уникальные люди; платное размещение не только отели.",
+      "why": "Датированный новый сигнал по первичному ведомству; Официальный датированный индексированный текст прочитан 04.12; прямое открытие актуального оригинала/таблицы не подтвердилось. Адресный поиск II.biz и сохранённый архив не выявили точного дубля; полные актуальные архивы/CMS недоступны. HOLD до прямого первоисточника, сверки CMS и независимого МИЧ.",
+      "editorialAngle": "Страновой туристический пробел: октябрьский релиз отдельный от материала о разрешениях и старого обзора туристической нагрузки. Сопоставить темпы роста поездок, ночёвок и расходов.",
+      "seoAngle": "туризм Мальты 2026, туристы на Мальте октябрь, Malta inbound tourism October 2026, Malta tourist spending; качественная гипотеза, без измерений.",
+      "sources": [
+        {
+          "label": "NSO Malta — Inbound Tourism: October 2026 (NR 221/2026)",
+          "url": "https://nso.gov.mt/inbound-tourism-october-2026/"
+        },
+        {
+          "label": "NSO — PDF релиза NR 221/2026 (прямое открытие недоступно)",
+          "url": "https://nso.gov.mt/wp-content/uploads/NR-221-2026.pdf"
+        },
+        {
+          "label": "The Malta Independent — пересказ официального релиза",
+          "url": "https://www.independent.com.mt/articles/2026-12-01/local/More-than-4m-tourists-visit-Malta-in-first-10-months-NSO-6736295135"
+        },
+        {
+          "label": "II.biz — разрешения на жильё на Мальте, другая тема",
+          "url": "https://internationalinvestment.biz/en/real-estate/9226-malta-approves-37-fewer-new-homes-in-third-quarter.html"
+        }
+      ],
+      "sourceAccess": "official_indexed_text_direct_original_unavailable",
+      "editorialStatus": "hold_verify",
+      "reviewStatus": "review_pending",
+      "publicationConfirmed": false,
+      "editorialScore": 4,
+      "editorialNote": "Новая тема; полный RU/EN текст не подготовлен в рамках адресного обновления дашборда."
+    },
+    {
+      "id": "ireland-cso-inbound-tourism-oct-nov30-2026",
+      "title": "В Ирландию приехало больше туристов, но их траты упали",
+      "titleEn": "Ireland welcomes more visitors as October tourism spending falls",
+      "category": "Туризм",
+      "country": "Ирландия",
+      "priority": "high",
+      "status": "hold_verify",
+      "decision": "hold",
+      "editorialUrgency": "4/5 — HOLD / первоисточник",
+      "publishedAt": "2026-11-30",
+      "verifiedOn": "2026-12-04",
+      "signal": "CSO 30.11: октябрь 607 600 иностранных гостей с ночёвкой (+7% г/г), 3,8565 млн ночей (−4%), €519,1 млн расходов без билетов (−2%); средняя длительность 6,3 против 7,1 ночи; средний расход €854 против €929. 305 100 (50%) назвали гостиницу основным типом размещения. Январь–октябрь €5,2 млрд (+10%). Опрос выезжающих пассажиров, не гостиничная выручка/загрузка; не охватывает жителей Северной Ирландии и выезд через её порты.",
+      "why": "Датированный новый сигнал по первичному ведомству; Официальный датированный индексированный текст прочитан 04.12; прямое открытие актуального оригинала/таблицы не подтвердилось. Адресный поиск II.biz и сохранённый архив не выявили точного дубля; полные актуальные архивы/CMS недоступны. HOLD до прямого первоисточника, сверки CMS и независимого МИЧ.",
+      "editorialAngle": "Показать расхождение роста гостей и снижения ночёвок/расходов, распределение по размещению. Уточнить связь с гостиничным бизнесом без подмены показателей.",
+      "seoAngle": "туризм Ирландии 2026, расходы туристов Ирландия, Ireland inbound tourism October 2026, Ireland hotel demand; качественная гипотеза, без измерений.",
+      "sources": [
+        {
+          "label": "CSO Ireland — Inbound Tourism October 2026",
+          "url": "https://www.cso.ie/en/releasesandpublications/ep/p-ibt/inboundtourismoctober2026/"
+        },
+        {
+          "label": "CSO cloud — таблицы и размещение",
+          "url": "https://www-cloud.cso.ie/en/releasesandpublications/ep/p-ibt/inboundtourismoctober2026/"
+        },
+        {
+          "label": "II.biz — национальный реестр краткосрочной аренды",
+          "url": "https://internationalinvestment.biz/en/business/8959-ireland-plans-national-short-term-rental-register.html"
+        }
+      ],
+      "sourceAccess": "official_indexed_text_direct_original_unavailable",
+      "editorialStatus": "hold_verify",
+      "reviewStatus": "review_pending",
+      "publicationConfirmed": false,
+      "editorialScore": 4,
+      "editorialNote": "Новая тема; полный RU/EN текст не подготовлен в рамках адресного обновления дашборда."
+    },
+    {
+      "id": "eurostat-regional-heating-affordability-dec2-2026",
+      "title": "В каких регионах ЕС жители не могут позволить себе отопление",
+      "titleEn": "Eurostat identifies EU regions struggling to afford home heating",
+      "category": "Недвижимость",
+      "country": "ЕС",
+      "priority": "high",
+      "status": "hold_verify",
+      "decision": "hold",
+      "editorialUrgency": "4/5 — HOLD / первоисточник",
+      "publishedAt": "2026-12-02",
+      "verifiedOn": "2026-12-04",
+      "signal": "Eurostat 02.12: в 2025 году 8,8% населения ЕС проживали в домохозяйствах, не способных достаточно обогревать жильё. В 21 регионе NUTS2 показатель не ниже 17,5%: Испания 7, Греция 5, Португалия и Болгария по 3, Италия 2, Литва 1. Максимум: Западная Греция 30,4%, Ионические острова 25,8%. В 21 регионе менее 2,5%. Это обследование доступности тепла, не прямые счета или тарифы.",
+      "why": "Датированный новый сигнал по первичному ведомству; Официальный датированный индексированный текст прочитан 04.12; прямое открытие актуального оригинала/таблицы не подтвердилось. Адресный поиск II.biz и сохранённый архив не выявили точного дубля; полные актуальные архивы/CMS недоступны. HOLD до прямого первоисточника, сверки CMS и независимого МИЧ.",
+      "editorialAngle": "Региональное сравнение расходов на содержание жилья и доступности тепла. Не считать средний показатель тарифом, доходностью недвижимости или страновым покрытием.",
+      "seoAngle": "стоимость содержания жилья Европа, отопление в Европе 2025, energy poverty EU regions, housing costs Greece Spain Portugal; качественная гипотеза, без измерений.",
+      "sources": [
+        {
+          "label": "Eurostat — Where in the EU do people struggle to afford heating?",
+          "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261202-1"
+        },
+        {
+          "label": "Eurostat — региональный ряд ilc_mdes01_r",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_mdes01_r/default/table?lang=en"
+        },
+        {
+          "label": "II.biz — рост жилищных расходов Ирландии",
+          "url": "https://internationalinvestment.biz/en/real-estate/9001-irelands-housing-costs-rise-twice-as-fast-as-inflation.html"
+        }
+      ],
+      "sourceAccess": "official_indexed_text_direct_original_unavailable",
+      "editorialStatus": "hold_verify",
+      "reviewStatus": "review_pending",
+      "publicationConfirmed": false,
+      "editorialScore": 4,
+      "editorialNote": "Новая тема; полный RU/EN текст не подготовлен в рамках адресного обновления дашборда."
+    },
     {
       "id": "uk-student-visa-maintenance-nov30-2026",
       "title": "Великобритания повысила финансовый порог для студенческих виз",
@@ -6692,6 +6933,41 @@
       "relatedRadarIds": [
         "eurostat-permits-nights-dec1-2026-watch"
       ]
+    },
+    {
+      "title": "41% арендодателей Англии намерены сократить портфель",
+      "description": "арендодатели Англии 2026, рынок аренды Великобритании, Renters Rights Act landlord survey 2026, buy-to-let England. HOLD; качественная редакционная гипотеза, нет свежих измерений.",
+      "relatedRadarIds": [
+        "england-landlord-survey-2026-dec3"
+      ]
+    },
+    {
+      "title": "Жильё Австралии потеряло A$397 млрд стоимости за квартал",
+      "description": "недвижимость Австралии 2026, цены на жильё Австралия, Australian dwelling values September quarter 2026, ABS housing market. HOLD; качественная редакционная гипотеза, нет свежих измерений.",
+      "relatedRadarIds": [
+        "australia-abs-dwelling-value-q3-dec1-2026"
+      ]
+    },
+    {
+      "title": "Мальта приняла более 4 млн туристических поездок за десять месяцев",
+      "description": "туризм Мальты 2026, туристы на Мальте октябрь, Malta inbound tourism October 2026, Malta tourist spending. HOLD; качественная редакционная гипотеза, нет свежих измерений.",
+      "relatedRadarIds": [
+        "malta-nso-inbound-tourism-oct-dec1-2026"
+      ]
+    },
+    {
+      "title": "В Ирландию приехало больше туристов, но их траты упали",
+      "description": "туризм Ирландии 2026, расходы туристов Ирландия, Ireland inbound tourism October 2026, Ireland hotel demand. HOLD; качественная редакционная гипотеза, нет свежих измерений.",
+      "relatedRadarIds": [
+        "ireland-cso-inbound-tourism-oct-nov30-2026"
+      ]
+    },
+    {
+      "title": "В каких регионах ЕС жители не могут позволить себе отопление",
+      "description": "стоимость содержания жилья Европа, отопление в Европе 2025, energy poverty EU regions, housing costs Greece Spain Portugal. HOLD; качественная редакционная гипотеза, нет свежих измерений.",
+      "relatedRadarIds": [
+        "eurostat-regional-heating-affordability-dec2-2026"
+      ]
     }
   ],
   "history": [
@@ -7040,6 +7316,18 @@
         "Публикации сверены до 29.11; черновики не считаются опубликованными"
       ],
       "reportUrl": "https://docs.google.com/document/d/18ZHY6KF28r8DPJvETSKHYcaetU1POX8Yzx9h_EPW74Q/edit"
+    },
+    {
+      "period": "27 ноября – 3 декабря 2026",
+      "endDate": "2026-12-03",
+      "savedAt": "2026-12-04",
+      "summary": "Состояние на 03.12: 183 карточки, 60 стран, 22 адресно сверенные публикации. Предыдущий отчёт сохранён.",
+      "keyPoints": [
+        "5 RU/EN пар от 01.12",
+        "3 новых сигнала и 1 watch от 03.12",
+        "37 ячеек покрытия обновлено при предыдущей сверке"
+      ],
+      "reportUrl": "https://docs.google.com/document/d/1u9QXoPNs_9IfCu-VnNFWdXl5ngwtYmibn3VkQJjpc8c/edit"
     }
   ],
   "monitoringSources": [
@@ -7861,7 +8149,7 @@
     }
   },
   "coverageMonitoring": {
-    "updatedAt": "2026-12-03",
+    "updatedAt": "2026-12-04",
     "auditWindowDays": 90,
     "freshnessRules": {
       "freshMaxDays": 14,
@@ -8034,7 +8322,7 @@
         "country": "Великобритания",
         "lastUpdate": "2026-11-26",
         "priority": "urgent",
-        "reason": "18 Nov ONS Inner London house prices -7.2% YoY and UK rents +3.8% official release; new bilingual draft available in weekly report. London hotel pipeline still HOLD pending numeric verification. | Commonhold and Leasehold Reform Bill introduced 19 Nov, Commons first reading. Government proposes £250 annual ground-rent cap, peppercorn after 40 years; 50% qualifying leaseholders threshold for conversion; restriction on new leasehold flats and transition to commonhold. Ground rent cap intended 6 months after Royal Assent, expected in 2028; most new-flat ban planned around 2031 subject to legislation and exemptions. England and Wales only; bill is not law. | 26 Nov: ONS: 77 тыс. чистой миграции за 12 месяцев до июня 2026 против пересмотренных 204 тыс. годом ранее; снижение на 127 тыс. (~62%). Предварительная оценка. Прямой PDF прочитан. | 30.11 подтверждено: Регулирование и правила для иностранных покупателей: #9207 2026-11-26. Проверять остальные направления отдельно: публикация одного релиза не закрывает другую тему. | 2026-11-30: С 30.11: £1 570 в месяц в Лондоне и £1 203 вне Лондона (до 9 месяцев); £14 130 и £10 827 соответственно. GOV.UK и HC 584 открыты. Черновики RU/EN от 01.12; независимый МИЧ/CMS pending. | 2026-12-01: В черновике от 01.12: годовая динамика 0%, средняя цена £273 104. Прямой релиз 03.12 недоступен. HOLD до оригинала, МИЧ и CMS.",
+        "reason": "18 Nov ONS Inner London house prices -7.2% YoY and UK rents +3.8% official release; new bilingual draft available in weekly report. London hotel pipeline still HOLD pending numeric verification. | Commonhold and Leasehold Reform Bill introduced 19 Nov, Commons first reading. Government proposes £250 annual ground-rent cap, peppercorn after 40 years; 50% qualifying leaseholders threshold for conversion; restriction on new leasehold flats and transition to commonhold. Ground rent cap intended 6 months after Royal Assent, expected in 2028; most new-flat ban planned around 2031 subject to legislation and exemptions. England and Wales only; bill is not law. | 26 Nov: ONS: 77 тыс. чистой миграции за 12 месяцев до июня 2026 против пересмотренных 204 тыс. годом ранее; снижение на 127 тыс. (~62%). Предварительная оценка. Прямой PDF прочитан. | 30.11 подтверждено: Регулирование и правила для иностранных покупателей: #9207 2026-11-26. Проверять остальные направления отдельно: публикация одного релиза не закрывает другую тему. | 2026-11-30: С 30.11: £1 570 в месяц в Лондоне и £1 203 вне Лондона (до 9 месяцев); £14 130 и £10 827 соответственно. GOV.UK и HC 584 открыты. Черновики RU/EN от 01.12; независимый МИЧ/CMS pending. | 2026-12-01: В черновике от 01.12: годовая динамика 0%, средняя цена £273 104. Прямой релиз 03.12 недоступен. HOLD до оригинала, МИЧ и CMS. | 2026-12-03: MHCLG 03.12: 41% опрошенных прямых арендодателей намерены за два года сократить портфель или продать всё (31% в 2024); 23% намерены выйти полностью (16% в 2024); 14% фактически продали объект за прошедшие два года. Более 11 тыс. респондентов; выборка 2026 исключила депозиты, зарегистрированные агентами. Полевой этап до вступления Renters’ Rights Act в силу в мае 2026. Намерения не равны продажам и сокращению предложения. Официальный датированный индексированный текст прочитан 04.12; прямое открытие актуального оригинала/таблицы не подтвердилось. Адресный поиск II.biz и сохранённый архив не выявили точного дубля; полные актуальные архивы/CMS недоступны. HOLD до прямого первоисточника, сверки CMS и независимого МИЧ.",
         "topics": [
           {
             "name": "Отели и гостиничный бизнес",
@@ -8085,23 +8373,26 @@
             "lastUrl": "https://internationalinvestment.biz/business/9207-anglija-i-ujels-gotovjatsja-otkazatsja-ot-leasehold.html",
             "articleId": "9207",
             "coverageStatus": "fresh",
-            "signalAt": "2026-12-01",
-            "sourceUrl": "https://www.nationwide.co.uk/media/hpi/reports/annual-house-price-growth-stalls-in-november",
+            "signalAt": "2026-12-03",
+            "sourceUrl": "https://www.gov.uk/government/statistics/english-private-landlord-survey-2026-main-report/english-private-landlord-survey-2026-main-report",
             "editorialStatus": "hold_verify",
-            "editorialScore": 4,
+            "editorialScore": 5,
             "publicationConfirmed": false,
             "relatedRadarIds": [
-              "uk-nationwide-house-prices-nov-dec1-2026"
+              "uk-nationwide-house-prices-nov-dec1-2026",
+              "england-landlord-survey-2026-dec3"
             ],
             "reviewStatus": "review_pending",
             "seoIntent": [
               "UK house prices November 2026",
               "Nationwide HPI",
-              "цены на жильё в Великобритании"
+              "цены на жильё в Великобритании",
+              "арендодатели Англии 2026",
+              "рынок аренды Великобритании",
+              "Renters Rights Act landlord survey 2026",
+              "buy-to-let England"
             ],
-            "editorialNote": "В черновике от 01.12: годовая динамика 0%, средняя цена £273 104. Прямой релиз 03.12 недоступен. HOLD до оригинала, МИЧ и CMS.",
-            "draftUrl": "https://docs.google.com/document/d/1u9QXoPNs_9IfCu-VnNFWdXl5ngwtYmibn3VkQJjpc8c/edit",
-            "preparedAt": "2026-12-01",
+            "editorialNote": "MHCLG 03.12: 41% опрошенных прямых арендодателей намерены за два года сократить портфель или продать всё (31% в 2024); 23% намерены выйти полностью (16% в 2024); 14% фактически продали объект за прошедшие два года. Более 11 тыс. респондентов; выборка 2026 исключила депозиты, зарегистрированные агентами. Полевой этап до вступления Renters’ Rights Act в силу в мае 2026. Намерения не равны продажам и сокращению предложения. Официальный датированный индексированный текст прочитан 04.12; прямое открытие актуального оригинала/таблицы не подтвердилось. Адресный поиск II.biz и сохранённый архив не выявили точного дубля; полные актуальные архивы/CMS недоступны. HOLD до прямого первоисточника, сверки CMS и независимого МИЧ.",
             "signals": [
               {
                 "id": "uk-nationwide-house-prices-nov-dec1-2026",
@@ -8110,16 +8401,58 @@
                 "status": "hold_verify",
                 "sourceUrl": "https://www.nationwide.co.uk/media/hpi/reports/annual-house-price-growth-stalls-in-november",
                 "draftUrl": "https://docs.google.com/document/d/1u9QXoPNs_9IfCu-VnNFWdXl5ngwtYmibn3VkQJjpc8c/edit"
+              },
+              {
+                "id": "england-landlord-survey-2026-dec3",
+                "title": "41% арендодателей Англии намерены сократить портфель",
+                "date": "2026-12-03",
+                "status": "hold_verify",
+                "sourceUrl": "https://www.gov.uk/government/statistics/english-private-landlord-survey-2026-main-report/english-private-landlord-survey-2026-main-report",
+                "publicationConfirmed": false
               }
             ]
+          },
+          {
+            "name": "Инвестиции",
+            "lastPublished": "2026-11-07",
+            "lastUrl": "https://internationalinvestment.biz/en/real-estate/9057-prime-london-rents-rise-as-landlords-hold-back.html",
+            "articleId": "9057",
+            "signals": [
+              {
+                "id": "england-landlord-survey-2026-dec3",
+                "title": "41% арендодателей Англии намерены сократить портфель",
+                "date": "2026-12-03",
+                "status": "hold_verify",
+                "sourceUrl": "https://www.gov.uk/government/statistics/english-private-landlord-survey-2026-main-report/english-private-landlord-survey-2026-main-report",
+                "publicationConfirmed": false
+              }
+            ],
+            "coverageStatus": "fresh",
+            "status": "watch",
+            "signalAt": "2026-12-03",
+            "sourceUrl": "https://www.gov.uk/government/statistics/english-private-landlord-survey-2026-main-report/english-private-landlord-survey-2026-main-report",
+            "editorialStatus": "hold_verify",
+            "editorialScore": 5,
+            "publicationConfirmed": false,
+            "reviewStatus": "review_pending",
+            "relatedRadarIds": [
+              "england-landlord-survey-2026-dec3"
+            ],
+            "seoIntent": [
+              "арендодатели Англии 2026",
+              "рынок аренды Великобритании",
+              "Renters Rights Act landlord survey 2026",
+              "buy-to-let England"
+            ],
+            "editorialNote": "MHCLG 03.12: 41% опрошенных прямых арендодателей намерены за два года сократить портфель или продать всё (31% в 2024); 23% намерены выйти полностью (16% в 2024); 14% фактически продали объект за прошедшие два года. Более 11 тыс. респондентов; выборка 2026 исключила депозиты, зарегистрированные агентами. Полевой этап до вступления Renters’ Rights Act в силу в мае 2026. Намерения не равны продажам и сокращению предложения. Официальный датированный индексированный текст прочитан 04.12; прямое открытие актуального оригинала/таблицы не подтвердилось. Адресный поиск II.biz и сохранённый архив не выявили точного дубля; полные актуальные архивы/CMS недоступны. HOLD до прямого первоисточника, сверки CMS и независимого МИЧ."
           }
         ],
-        "signalAt": "2026-12-01",
-        "sourceUrl": "https://www.nationwide.co.uk/media/hpi/reports/annual-house-price-growth-stalls-in-november",
+        "signalAt": "2026-12-03",
+        "sourceUrl": "https://www.gov.uk/government/statistics/english-private-landlord-survey-2026-main-report/english-private-landlord-survey-2026-main-report",
         "decision": "hold",
-        "latestEditorialSignalDate": "2026-12-01",
-        "editorialTitle": "Рост цен на жильё в Великобритании остановился",
-        "editorialScore": 4,
+        "latestEditorialSignalDate": "2026-12-03",
+        "editorialTitle": "41% арендодателей Англии намерены сократить портфель",
+        "editorialScore": 5,
         "editorialStatus": "hold_verify",
         "publicationConfirmed": false
       },
@@ -8243,13 +8576,41 @@
         "country": "Ирландия",
         "lastUpdate": "2026-11-27",
         "priority": "urgent",
-        "reason": "Январь–сентябрь 26 833 завершённых жилых единицы (+10,6% г/г); III квартал 10 154 (+10,4%), в том числе 3 464 квартиры (+9,8%). Январь–октябрь 29 092 начала строительства по уведомлениям. В октябре частная аренда +5,5% г/г, муниципальная +12,7%. | 30.11 подтверждено: Недвижимость: #9215 2026-11-27; Инвестиции: #9215 2026-11-27.",
+        "reason": "Январь–сентябрь 26 833 завершённых жилых единицы (+10,6% г/г); III квартал 10 154 (+10,4%), в том числе 3 464 квартиры (+9,8%). Январь–октябрь 29 092 начала строительства по уведомлениям. В октябре частная аренда +5,5% г/г, муниципальная +12,7%. | 30.11 подтверждено: Недвижимость: #9215 2026-11-27; Инвестиции: #9215 2026-11-27. | 2026-11-30: CSO 30.11: октябрь 607 600 иностранных гостей с ночёвкой (+7% г/г), 3,8565 млн ночей (−4%), €519,1 млн расходов без билетов (−2%); средняя длительность 6,3 против 7,1 ночи; средний расход €854 против €929. 305 100 (50%) назвали гостиницу основным типом размещения. Январь–октябрь €5,2 млрд (+10%). Опрос выезжающих пассажиров, не гостиничная выручка/загрузка; не охватывает жителей Северной Ирландии и выезд через её порты. Официальный датированный индексированный текст прочитан 04.12; прямое открытие актуального оригинала/таблицы не подтвердилось. Адресный поиск II.biz и сохранённый архив не выявили точного дубля; полные актуальные архивы/CMS недоступны. HOLD до прямого первоисточника, сверки CMS и независимого МИЧ.",
         "topics": [
           {
             "name": "Отели и гостиничный бизнес",
             "lastPublished": "2026-10-19",
             "status": "watch",
-            "lastUrl": "https://internationalinvestment.biz/en/business/8959-ireland-plans-national-short-term-rental-register.html"
+            "lastUrl": "https://internationalinvestment.biz/en/business/8959-ireland-plans-national-short-term-rental-register.html",
+            "signals": [
+              {
+                "id": "ireland-cso-inbound-tourism-oct-nov30-2026",
+                "title": "В Ирландию приехало больше туристов, но их траты упали",
+                "date": "2026-11-30",
+                "status": "hold_verify",
+                "sourceUrl": "https://www.cso.ie/en/releasesandpublications/ep/p-ibt/inboundtourismoctober2026/",
+                "publicationConfirmed": false
+              }
+            ],
+            "coverageStatus": "watch",
+            "signalAt": "2026-11-30",
+            "sourceUrl": "https://www.cso.ie/en/releasesandpublications/ep/p-ibt/inboundtourismoctober2026/",
+            "editorialStatus": "hold_verify",
+            "editorialScore": 4,
+            "publicationConfirmed": false,
+            "reviewStatus": "review_pending",
+            "relatedRadarIds": [
+              "ireland-cso-inbound-tourism-oct-nov30-2026"
+            ],
+            "seoIntent": [
+              "туризм Ирландии 2026",
+              "расходы туристов Ирландия",
+              "Ireland inbound tourism October 2026",
+              "Ireland hotel demand"
+            ],
+            "editorialNote": "CSO 30.11: октябрь 607 600 иностранных гостей с ночёвкой (+7% г/г), 3,8565 млн ночей (−4%), €519,1 млн расходов без билетов (−2%); средняя длительность 6,3 против 7,1 ночи; средний расход €854 против €929. 305 100 (50%) назвали гостиницу основным типом размещения. Январь–октябрь €5,2 млрд (+10%). Опрос выезжающих пассажиров, не гостиничная выручка/загрузка; не охватывает жителей Северной Ирландии и выезд через её порты. Официальный датированный индексированный текст прочитан 04.12; прямое открытие актуального оригинала/таблицы не подтвердилось. Адресный поиск II.biz и сохранённый архив не выявили точного дубля; полные актуальные архивы/CMS недоступны. HOLD до прямого первоисточника, сверки CMS и независимого МИЧ.",
+            "articleId": "8959"
           },
           {
             "name": "Недвижимость",
@@ -8304,15 +8665,48 @@
             "coveragePublicationVerified": true,
             "draftUrl": "https://docs.google.com/document/d/1O_2d1amKH9Q1A_nVnfeL4jFUFd3H_erLyK-9izUb1qc/edit",
             "reviewStatus": "review_pending"
+          },
+          {
+            "name": "Туризм",
+            "lastPublished": null,
+            "signals": [
+              {
+                "id": "ireland-cso-inbound-tourism-oct-nov30-2026",
+                "title": "В Ирландию приехало больше туристов, но их траты упали",
+                "date": "2026-11-30",
+                "status": "hold_verify",
+                "sourceUrl": "https://www.cso.ie/en/releasesandpublications/ep/p-ibt/inboundtourismoctober2026/",
+                "publicationConfirmed": false
+              }
+            ],
+            "coverageStatus": "unverified",
+            "status": "watch",
+            "signalAt": "2026-11-30",
+            "sourceUrl": "https://www.cso.ie/en/releasesandpublications/ep/p-ibt/inboundtourismoctober2026/",
+            "editorialStatus": "hold_verify",
+            "editorialScore": 4,
+            "publicationConfirmed": false,
+            "reviewStatus": "review_pending",
+            "relatedRadarIds": [
+              "ireland-cso-inbound-tourism-oct-nov30-2026"
+            ],
+            "seoIntent": [
+              "туризм Ирландии 2026",
+              "расходы туристов Ирландия",
+              "Ireland inbound tourism October 2026",
+              "Ireland hotel demand"
+            ],
+            "editorialNote": "CSO 30.11: октябрь 607 600 иностранных гостей с ночёвкой (+7% г/г), 3,8565 млн ночей (−4%), €519,1 млн расходов без билетов (−2%); средняя длительность 6,3 против 7,1 ночи; средний расход €854 против €929. 305 100 (50%) назвали гостиницу основным типом размещения. Январь–октябрь €5,2 млрд (+10%). Опрос выезжающих пассажиров, не гостиничная выручка/загрузка; не охватывает жителей Северной Ирландии и выезд через её порты. Официальный датированный индексированный текст прочитан 04.12; прямое открытие актуального оригинала/таблицы не подтвердилось. Адресный поиск II.biz и сохранённый архив не выявили точного дубля; полные актуальные архивы/CMS недоступны. HOLD до прямого первоисточника, сверки CMS и независимого МИЧ."
           }
         ],
-        "signalAt": "2026-11-25",
-        "sourceUrl": "https://www.cso.ie/en/csolatestnews/pressreleases/2026pressreleases/pressstatement-highlightsfromthehousinghubnovember2026/",
-        "decision": "new",
-        "editorialStatus": "draft_ready",
-        "editorialTitle": "В Ирландии завершили строительство 26,8 тыс. домов за девять месяцев",
-        "editorialScore": 5,
-        "publicationConfirmed": false
+        "signalAt": "2026-11-30",
+        "sourceUrl": "https://www.cso.ie/en/releasesandpublications/ep/p-ibt/inboundtourismoctober2026/",
+        "decision": "hold",
+        "editorialStatus": "hold_verify",
+        "editorialTitle": "В Ирландию приехало больше туристов, но их траты упали",
+        "editorialScore": 4,
+        "publicationConfirmed": false,
+        "latestEditorialSignalDate": "2026-11-30"
       },
       {
         "country": "Словения",
@@ -8375,10 +8769,94 @@
         "reason": "Окончательные данные: январь–октябрь 17 390 094 ночёвки (+7,1% г/г); октябрь 1 317 490 (+7,1%). Горные курорты 299 855 (+17,1%), термальные 275 655 (+1,0%), Любляна 262 441 (+3,2%), побережье 260 665 (+9,8%)."
       },
       {
+        "country": "Австралия",
+        "lastUpdate": "2026-11-11",
+        "priority": "urgent",
+        "reason": "2026-12-01: ABS 01.12: в III квартале 2026 стоимость жилищного фонда снизилась на A$397 млрд (−3,2%) до A$12,1555 трлн, максимальный квартальный спад с начала ряда в сентябре 2011. Средняя стоимость жилья A$1 050 200 (−A$39 400), число жилых единиц +54 600 до 11 574 400. Новый Южный Уэльс: стоимость фонда −A$172 млрд; общая стоимость +1,5% г/г. Предварительные оценки, включают землю; это переоценка запаса, не объём сделок. Официальный датированный индексированный текст прочитан 04.12; прямое открытие актуального оригинала/таблицы не подтвердилось. Адресный поиск II.biz и сохранённый архив не выявили точного дубля; полные актуальные архивы/CMS недоступны. HOLD до прямого первоисточника, сверки CMS и независимого МИЧ.",
+        "topics": [
+          {
+            "name": "Недвижимость",
+            "lastPublished": "2026-11-09",
+            "lastUrl": "https://internationalinvestment.biz/en/real-estate/9079-australian-property-market-fastest-downturn-in-40-years.html",
+            "articleId": "9079",
+            "signals": [
+              {
+                "id": "australia-abs-dwelling-value-q3-dec1-2026",
+                "title": "Жильё Австралии потеряло A$397 млрд стоимости за квартал",
+                "date": "2026-12-01",
+                "status": "hold_verify",
+                "sourceUrl": "https://www.abs.gov.au/media-centre/media-releases/value-dwellings-falls-32-september-quarter",
+                "publicationConfirmed": false
+              }
+            ],
+            "coverageStatus": "fresh",
+            "status": "watch",
+            "signalAt": "2026-12-01",
+            "sourceUrl": "https://www.abs.gov.au/media-centre/media-releases/value-dwellings-falls-32-september-quarter",
+            "editorialStatus": "hold_verify",
+            "editorialScore": 5,
+            "publicationConfirmed": false,
+            "reviewStatus": "review_pending",
+            "relatedRadarIds": [
+              "australia-abs-dwelling-value-q3-dec1-2026"
+            ],
+            "seoIntent": [
+              "недвижимость Австралии 2026",
+              "цены на жильё Австралия",
+              "Australian dwelling values September quarter 2026",
+              "ABS housing market"
+            ],
+            "editorialNote": "ABS 01.12: в III квартале 2026 стоимость жилищного фонда снизилась на A$397 млрд (−3,2%) до A$12,1555 трлн, максимальный квартальный спад с начала ряда в сентябре 2011. Средняя стоимость жилья A$1 050 200 (−A$39 400), число жилых единиц +54 600 до 11 574 400. Новый Южный Уэльс: стоимость фонда −A$172 млрд; общая стоимость +1,5% г/г. Предварительные оценки, включают землю; это переоценка запаса, не объём сделок. Официальный датированный индексированный текст прочитан 04.12; прямое открытие актуального оригинала/таблицы не подтвердилось. Адресный поиск II.biz и сохранённый архив не выявили точного дубля; полные актуальные архивы/CMS недоступны. HOLD до прямого первоисточника, сверки CMS и независимого МИЧ."
+          },
+          {
+            "name": "Инвестиции",
+            "lastPublished": "2026-11-09",
+            "lastUrl": "https://internationalinvestment.biz/en/real-estate/9079-australian-property-market-fastest-downturn-in-40-years.html",
+            "articleId": "9079",
+            "signals": [
+              {
+                "id": "australia-abs-dwelling-value-q3-dec1-2026",
+                "title": "Жильё Австралии потеряло A$397 млрд стоимости за квартал",
+                "date": "2026-12-01",
+                "status": "hold_verify",
+                "sourceUrl": "https://www.abs.gov.au/media-centre/media-releases/value-dwellings-falls-32-september-quarter",
+                "publicationConfirmed": false
+              }
+            ],
+            "coverageStatus": "fresh",
+            "status": "watch",
+            "signalAt": "2026-12-01",
+            "sourceUrl": "https://www.abs.gov.au/media-centre/media-releases/value-dwellings-falls-32-september-quarter",
+            "editorialStatus": "hold_verify",
+            "editorialScore": 5,
+            "publicationConfirmed": false,
+            "reviewStatus": "review_pending",
+            "relatedRadarIds": [
+              "australia-abs-dwelling-value-q3-dec1-2026"
+            ],
+            "seoIntent": [
+              "недвижимость Австралии 2026",
+              "цены на жильё Австралия",
+              "Australian dwelling values September quarter 2026",
+              "ABS housing market"
+            ],
+            "editorialNote": "ABS 01.12: в III квартале 2026 стоимость жилищного фонда снизилась на A$397 млрд (−3,2%) до A$12,1555 трлн, максимальный квартальный спад с начала ряда в сентябре 2011. Средняя стоимость жилья A$1 050 200 (−A$39 400), число жилых единиц +54 600 до 11 574 400. Новый Южный Уэльс: стоимость фонда −A$172 млрд; общая стоимость +1,5% г/г. Предварительные оценки, включают землю; это переоценка запаса, не объём сделок. Официальный датированный индексированный текст прочитан 04.12; прямое открытие актуального оригинала/таблицы не подтвердилось. Адресный поиск II.biz и сохранённый архив не выявили точного дубля; полные актуальные архивы/CMS недоступны. HOLD до прямого первоисточника, сверки CMS и независимого МИЧ."
+          }
+        ],
+        "latestEditorialSignalDate": "2026-12-01",
+        "signalAt": "2026-12-01",
+        "sourceUrl": "https://www.abs.gov.au/media-centre/media-releases/value-dwellings-falls-32-september-quarter",
+        "editorialTitle": "Жильё Австралии потеряло A$397 млрд стоимости за квартал",
+        "editorialScore": 5,
+        "editorialStatus": "hold_verify",
+        "decision": "hold",
+        "publicationConfirmed": false
+      },
+      {
         "country": "ЕС",
         "lastUpdate": "2026-11-23",
         "priority": "high",
-        "reason": "New Eurostat construction production September 2026; compare member states and building segment; site duplicate check pending. | 30.11: #9178 опубликован 25.11; повтор не нужен. | 2026-11-30: Черновик от 01.12: прогноз −0,2% по 31 рынку; прямой выпуск недоступен 03.12. CoStar News 02.12 подтверждает различия городов и курортов, но не заменяет оригинал прогноза. HOLD. | 2026-12-01: ЕЦБ, 01.12: при гипотетическом удорожании отпуска на 5/10/20% экономили бы 35/43/60% участников с поездкой или бронью; при +20% отменили или отложили бы около 5%. По сравнению с 2023–25 снизилась доля перелётов и отелей. Опрос июля, гипотетические ответы, не фактические бронирования.",
+        "reason": "New Eurostat construction production September 2026; compare member states and building segment; site duplicate check pending. | 30.11: #9178 опубликован 25.11; повтор не нужен. | 2026-11-30: Черновик от 01.12: прогноз −0,2% по 31 рынку; прямой выпуск недоступен 03.12. CoStar News 02.12 подтверждает различия городов и курортов, но не заменяет оригинал прогноза. HOLD. | 2026-12-01: ЕЦБ, 01.12: при гипотетическом удорожании отпуска на 5/10/20% экономили бы 35/43/60% участников с поездкой или бронью; при +20% отменили или отложили бы около 5%. По сравнению с 2023–25 снизилась доля перелётов и отелей. Опрос июля, гипотетические ответы, не фактические бронирования. | 2026-12-02: Eurostat 02.12: в 2025 году 8,8% населения ЕС проживали в домохозяйствах, не способных достаточно обогревать жильё. В 21 регионе NUTS2 показатель не ниже 17,5%: Испания 7, Греция 5, Португалия и Болгария по 3, Италия 2, Литва 1. Максимум: Западная Греция 30,4%, Ионические острова 25,8%. В 21 регионе менее 2,5%. Это обследование доступности тепла, не прямые счета или тарифы. Официальный датированный индексированный текст прочитан 04.12; прямое открытие актуального оригинала/таблицы не подтвердилось. Адресный поиск II.biz и сохранённый архив не выявили точного дубля; полные актуальные архивы/CMS недоступны. HOLD до прямого первоисточника, сверки CMS и независимого МИЧ.",
         "topics": [
           {
             "name": "Отели и гостиничный бизнес",
@@ -8442,15 +8920,47 @@
                 "sourceUrl": "https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20261201~7701d71c22.en.html"
               }
             ]
+          },
+          {
+            "name": "Недвижимость",
+            "lastPublished": null,
+            "signals": [
+              {
+                "id": "eurostat-regional-heating-affordability-dec2-2026",
+                "title": "В каких регионах ЕС жители не могут позволить себе отопление",
+                "date": "2026-12-02",
+                "status": "hold_verify",
+                "sourceUrl": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261202-1",
+                "publicationConfirmed": false
+              }
+            ],
+            "coverageStatus": "unverified",
+            "status": "watch",
+            "signalAt": "2026-12-02",
+            "sourceUrl": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261202-1",
+            "editorialStatus": "hold_verify",
+            "editorialScore": 4,
+            "publicationConfirmed": false,
+            "reviewStatus": "review_pending",
+            "relatedRadarIds": [
+              "eurostat-regional-heating-affordability-dec2-2026"
+            ],
+            "seoIntent": [
+              "стоимость содержания жилья Европа",
+              "отопление в Европе 2025",
+              "energy poverty EU regions",
+              "housing costs Greece Spain Portugal"
+            ],
+            "editorialNote": "Eurostat 02.12: в 2025 году 8,8% населения ЕС проживали в домохозяйствах, не способных достаточно обогревать жильё. В 21 регионе NUTS2 показатель не ниже 17,5%: Испания 7, Греция 5, Португалия и Болгария по 3, Италия 2, Литва 1. Максимум: Западная Греция 30,4%, Ионические острова 25,8%. В 21 регионе менее 2,5%. Это обследование доступности тепла, не прямые счета или тарифы. Официальный датированный индексированный текст прочитан 04.12; прямое открытие актуального оригинала/таблицы не подтвердилось. Адресный поиск II.biz и сохранённый архив не выявили точного дубля; полные актуальные архивы/CMS недоступны. HOLD до прямого первоисточника, сверки CMS и независимого МИЧ."
           }
         ],
-        "signalAt": "2026-12-01",
-        "sourceUrl": "https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20261201~7701d71c22.en.html",
-        "decision": "new_article",
-        "latestEditorialSignalDate": "2026-12-01",
-        "editorialTitle": "ЕЦБ: европейцы готовы экономить на отпуске, но не отменять его",
+        "signalAt": "2026-12-02",
+        "sourceUrl": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261202-1",
+        "decision": "hold",
+        "latestEditorialSignalDate": "2026-12-02",
+        "editorialTitle": "В каких регионах ЕС жители не могут позволить себе отопление",
         "editorialScore": 4,
-        "editorialStatus": "new_candidate",
+        "editorialStatus": "hold_verify",
         "publicationConfirmed": false
       },
       {
@@ -8765,6 +9275,54 @@
         "publicationConfirmed": false
       },
       {
+        "country": "Мальта",
+        "lastUpdate": "2026-12-01",
+        "priority": "high",
+        "reason": "Недвижимость #9226 опубликована 01.12. Туризм: страновой архив неполон; отдельный свежий сигнал требует проверки. | 2026-12-01: NSO 01.12: январь–октябрь 4 044 124 въездных туристических поездки (+15,8% г/г), 24,2 млн ночёвок (+9,4%), €3,917 млрд расходов (+13%); расходы на поездку снизились с €993 до €969. Октябрь 444 631 поездка (+6,6%), 2,764 млн ночёвок (+7,8%), €466,5 млн (+6,6%); 86,4% ночёвок в платном размещении. Поездки не уникальные люди; платное размещение не только отели. Официальный датированный индексированный текст прочитан 04.12; прямое открытие актуального оригинала/таблицы не подтвердилось. Адресный поиск II.biz и сохранённый архив не выявили точного дубля; полные актуальные архивы/CMS недоступны. HOLD до прямого первоисточника, сверки CMS и независимого МИЧ.",
+        "topics": [
+          {
+            "name": "Туризм",
+            "lastPublished": null,
+            "status": "watch",
+            "signals": [
+              {
+                "id": "malta-nso-inbound-tourism-oct-dec1-2026",
+                "title": "Мальта приняла более 4 млн туристических поездок за десять месяцев",
+                "date": "2026-12-01",
+                "status": "hold_verify",
+                "sourceUrl": "https://nso.gov.mt/inbound-tourism-october-2026/",
+                "publicationConfirmed": false
+              }
+            ],
+            "coverageStatus": "unverified",
+            "signalAt": "2026-12-01",
+            "sourceUrl": "https://nso.gov.mt/inbound-tourism-october-2026/",
+            "editorialStatus": "hold_verify",
+            "editorialScore": 4,
+            "publicationConfirmed": false,
+            "reviewStatus": "review_pending",
+            "relatedRadarIds": [
+              "malta-nso-inbound-tourism-oct-dec1-2026"
+            ],
+            "seoIntent": [
+              "туризм Мальты 2026",
+              "туристы на Мальте октябрь",
+              "Malta inbound tourism October 2026",
+              "Malta tourist spending"
+            ],
+            "editorialNote": "NSO 01.12: январь–октябрь 4 044 124 въездных туристических поездки (+15,8% г/г), 24,2 млн ночёвок (+9,4%), €3,917 млрд расходов (+13%); расходы на поездку снизились с €993 до €969. Октябрь 444 631 поездка (+6,6%), 2,764 млн ночёвок (+7,8%), €466,5 млн (+6,6%); 86,4% ночёвок в платном размещении. Поездки не уникальные люди; платное размещение не только отели. Официальный датированный индексированный текст прочитан 04.12; прямое открытие актуального оригинала/таблицы не подтвердилось. Адресный поиск II.biz и сохранённый архив не выявили точного дубля; полные актуальные архивы/CMS недоступны. HOLD до прямого первоисточника, сверки CMS и независимого МИЧ."
+          }
+        ],
+        "signalAt": "2026-12-01",
+        "sourceUrl": "https://nso.gov.mt/inbound-tourism-october-2026/",
+        "decision": "hold",
+        "editorialStatus": "hold_verify",
+        "editorialTitle": "Мальта приняла более 4 млн туристических поездок за десять месяцев",
+        "editorialScore": 4,
+        "publicationConfirmed": false,
+        "latestEditorialSignalDate": "2026-12-01"
+      },
+      {
         "country": "Польша",
         "topics": [
           {
@@ -8820,26 +9378,6 @@
         "editorialScore": 2,
         "publicationConfirmed": false,
         "reason": "HOLD: вторичные пересказы GUS приводят за октябрь 18 496 начатых жилых единиц, 20 042 завершённых, 23 572 разрешённых. Январь–октябрь: 192 053 начатых (+3,1%), 169 269 завершённых (+2,7%), 239 578 разрешённых (+10,4%). Отдельный октябрьский оригинал недоступен; первичные цифры не считаются подтверждёнными."
-      },
-      {
-        "country": "Мальта",
-        "lastUpdate": "2026-12-01",
-        "priority": "watch",
-        "reason": "Недвижимость #9226 опубликована 01.12. Туризм: страновой архив неполон; отдельный свежий сигнал требует проверки.",
-        "topics": [
-          {
-            "name": "Туризм",
-            "lastPublished": null,
-            "status": "unverified"
-          }
-        ],
-        "signalAt": "2026-11-20",
-        "sourceUrl": "https://nso.gov.mt/residential-building-permits-q3-2026/",
-        "decision": "watch",
-        "editorialStatus": "watch",
-        "editorialTitle": "Туризм Мальты — поиск свежего первичного релиза",
-        "editorialScore": 4,
-        "publicationConfirmed": false
       }
     ],
     "previousSignalQueue": [
@@ -15089,7 +15627,7 @@
       "uniqueArticleIds": 572,
       "countryScopedArticles": 426,
       "partialCrossCountryArticles": 75,
-      "limitations": "90+ day baseline retained from dated archive scans; 15–16 Nov increment verified directly in EN/RU. Absence from indexed search alone is not treated as proof of no historical coverage. | 25 Nov: reviewed country signals and compared 134 radar cards; direct incremental archives unavailable/stale, so lastPublished and all historical coverage statuses remain unchanged. Country-specific archive labels require recheck for #9048 (Vienna/Italy), #8965 and #8949 (Israel, multi-country classifications); no speculative correction. | 25 Nov second pack: four primary-source drafts verified and Poland held on secondary reports; no newly published CMS articles inferred. | 25 Nov: reconciled archive IDs #9048, #9070, #8997, #8965, #8949; additional observed URLs/titles from user-provided links and Metrica PDF separately marked, exact dates unavailable. Direct dated archives and sitemap unavailable. | 26 Nov: targeted reconciliation of 11 article IDs by indexed public text and explicit dates; direct date archives blocked. Armenia #9116 foreign-buyer thematic classification confirmed by editor; separate exact regulation article not verified. Other historical statuses retain audit basis. | 26 Nov targeted new signals: UK migration and Spain mortgage drafts, Finland lodging HOLD. Publication dates and archive baseline unchanged; full CMS unavailable. Finland residence permit indexed headline suggests newer coverage; canonical article not verified. | 30 Nov: 27 targeted article IDs verified by dated indexed site pages through 29 Nov; 8 social-linked URLs pending full article. Full dated archive remains through 17 Nov. No draft counted. | 03.12.2026: Адресная инкрементальная сверка 30.11–03.12; прямые дневные архивы 01–02.12 недоступны. Сохранён полный исторический baseline 10.08–17.11 и предыдущие сверки; текущий аудит НЕ полный повторный 90-дневный обход. KA/HE не обновлялись. Последняя дата публикации подтверждена в индексированном тексте; черновики не считаются публикациями.",
+      "limitations": "90+ day baseline retained from dated archive scans; 15–16 Nov increment verified directly in EN/RU. Absence from indexed search alone is not treated as proof of no historical coverage. | 25 Nov: reviewed country signals and compared 134 radar cards; direct incremental archives unavailable/stale, so lastPublished and all historical coverage statuses remain unchanged. Country-specific archive labels require recheck for #9048 (Vienna/Italy), #8965 and #8949 (Israel, multi-country classifications); no speculative correction. | 25 Nov second pack: four primary-source drafts verified and Poland held on secondary reports; no newly published CMS articles inferred. | 25 Nov: reconciled archive IDs #9048, #9070, #8997, #8965, #8949; additional observed URLs/titles from user-provided links and Metrica PDF separately marked, exact dates unavailable. Direct dated archives and sitemap unavailable. | 26 Nov: targeted reconciliation of 11 article IDs by indexed public text and explicit dates; direct date archives blocked. Armenia #9116 foreign-buyer thematic classification confirmed by editor; separate exact regulation article not verified. Other historical statuses retain audit basis. | 26 Nov targeted new signals: UK migration and Spain mortgage drafts, Finland lodging HOLD. Publication dates and archive baseline unchanged; full CMS unavailable. Finland residence permit indexed headline suggests newer coverage; canonical article not verified. | 30 Nov: 27 targeted article IDs verified by dated indexed site pages through 29 Nov; 8 social-linked URLs pending full article. Full dated archive remains through 17 Nov. No draft counted. | 03.12.2026: Адресная инкрементальная сверка 30.11–03.12; прямые дневные архивы 01–02.12 недоступны. Сохранён полный исторический baseline 10.08–17.11 и предыдущие сверки; текущий аудит НЕ полный повторный 90-дневный обход. KA/HE не обновлялись. Последняя дата публикации подтверждена в индексированном тексте; черновики не считаются публикациями. | 04.12: адресная проверка пяти новых сигналов; матрица публикаций и прошлый архив сохранены без изменения. Полный аудит и CMS не выполнялись.",
       "seoDataStatus": "GSC/GA4 last-good historical; Yandex Metrica PDF through 25 Nov, partial day; not Webmaster click/position data.",
       "corrections": [
         {
@@ -15121,8 +15659,8 @@
         "ru"
       ],
       "kaHeThrough": "2026-11-08",
-      "signalReviewAt": "2026-12-03",
-      "signalReviewWindow": "2026-11-27/2026-12-03",
+      "signalReviewAt": "2026-12-04",
+      "signalReviewWindow": "2026-11-28/2026-12-04",
       "incrementalArchiveAttempt": {
         "attemptedAt": "2026-11-25",
         "window": "2026-11-18/2026-11-25",
@@ -15437,18 +15975,23 @@
         "note": "Адресная инкрементальная сверка 30.11–03.12; прямые дневные архивы 01–02.12 недоступны. Сохранён полный исторический baseline 10.08–17.11 и предыдущие сверки; текущий аудит НЕ полный повторный 90-дневный обход. KA/HE не обновлялись. Последняя дата публикации подтверждена в индексированном тексте; черновики не считаются публикациями."
       },
       "latestEditorialSignalAudit": {
-        "checkedAt": "2026-11-26",
+        "checkedAt": "2026-12-04",
         "countries": [
-          "Финляндия",
-          "Кипр"
+          "Великобритания",
+          "Австралия",
+          "Мальта",
+          "Ирландия",
+          "ЕС"
         ],
         "articleIds": [
-          "finland-accommodation-oct-nov26-2026",
-          "cyprus-building-permits-aug-nov26-2026",
-          "paphos-winter-accommodation-nov20-2026"
+          "england-landlord-survey-2026-dec3",
+          "australia-abs-dwelling-value-q3-dec1-2026",
+          "malta-nso-inbound-tourism-oct-dec1-2026",
+          "ireland-cso-inbound-tourism-oct-nov30-2026",
+          "eurostat-regional-heating-affordability-dec2-2026"
         ],
         "publicationAuditChanged": false,
-        "note": "Только сверка сигналов и черновиков. Датированный архив публикаций и исторические статусы сохранены; не полный аудит 59 стран."
+        "note": "Официальный датированный индексированный текст прочитан 04.12; прямое открытие актуального оригинала/таблицы не подтвердилось. Адресный поиск II.biz и сохранённый архив не выявили точного дубля; полные актуальные архивы/CMS недоступны. HOLD до прямого первоисточника, сверки CMS и независимого МИЧ."
       },
       "priorTargetedReconciliations": [
         {
@@ -17013,12 +17556,973 @@
             "reason": "HOLD: вторичные пересказы GUS приводят за октябрь 18 496 начатых жилых единиц, 20 042 завершённых, 23 572 разрешённых. Январь–октябрь: 192 053 начатых (+3,1%), 169 269 завершённых (+2,7%), 239 578 разрешённых (+10,4%). Отдельный октябрьский оригинал недоступен; первичные цифры не считаются подтверждёнными."
           }
         ]
+      },
+      {
+        "asOf": "2026-12-03",
+        "description": "Очередь перед добавлением пяти новых сигналов.",
+        "gaps": [
+          {
+            "country": "Финляндия",
+            "lastUpdate": "2026-11-30",
+            "priority": "urgent",
+            "reason": "Недвижимость #9224 опубликована 30.11; гостиничный релиз 26.11 остаётся HOLD, не считать новым покрытием. Черновик RU/EN; HOLD до первоисточника и независимой проверки.",
+            "topics": [
+              {
+                "name": "Отели и гостиничный бизнес",
+                "lastPublished": "2026-09-19",
+                "status": "watch",
+                "lastUrl": "https://internationalinvestment.biz/en/finland/8831-lapland-holiday-home-demand-has-quadrupled.html",
+                "editorialStatus": "hold_verify",
+                "expectedReleaseAt": "2026-11-26",
+                "sourceUrl": "https://stat.fi/en/publication/cmg51epaqn2ye07w0ieeu4w1p",
+                "editorialNote": "Черновик RU/EN; HOLD до первоисточника и независимой проверки.",
+                "publicationConfirmed": false,
+                "signalAt": "2026-11-26",
+                "editorialScore": 5,
+                "relatedRadarIds": [
+                  "finland-accommodation-oct-nov26-2026"
+                ],
+                "reviewStatus": "review_pending",
+                "coverageStatus": "stale",
+                "preparedAt": "2026-11-26",
+                "draftUrl": "https://docs.google.com/document/d/18ZHY6KF28r8DPJvETSKHYcaetU1POX8Yzx9h_EPW74Q/edit"
+              },
+              {
+                "name": "Туризм",
+                "lastPublished": "2026-09-19",
+                "lastUrl": "https://internationalinvestment.biz/en/finland/8831-lapland-holiday-home-demand-has-quadrupled.html",
+                "articleId": "8831",
+                "status": "watch",
+                "signalAt": "2026-11-26",
+                "sourceUrl": "https://stat.fi/en/publication/cmg51epaqn2ye07w0ieeu4w1p",
+                "editorialStatus": "hold_verify",
+                "editorialScore": 5,
+                "relatedRadarIds": [
+                  "finland-accommodation-oct-nov26-2026"
+                ],
+                "publicationConfirmed": false,
+                "reviewStatus": "review_pending",
+                "coverageStatus": "stale",
+                "editorialNote": "Черновик RU/EN; HOLD до первоисточника и независимой проверки.",
+                "preparedAt": "2026-11-26",
+                "draftUrl": "https://docs.google.com/document/d/18ZHY6KF28r8DPJvETSKHYcaetU1POX8Yzx9h_EPW74Q/edit"
+              }
+            ],
+            "signalAt": "2026-11-25",
+            "sourceUrl": "https://stat.fi/en/publication/cmg51epaqn2ye07w0ieeu4w1p",
+            "decision": "hold",
+            "editorialStatus": "hold_verify",
+            "editorialTitle": "Октябрьская статистика гостиниц Финляндии",
+            "editorialScore": 5,
+            "publicationConfirmed": false,
+            "latestEditorialSignalDate": "2026-11-26"
+          },
+          {
+            "country": "Израиль",
+            "lastUpdate": "2026-11-24",
+            "priority": "urgent",
+            "reason": "Bank of Israel: policy rate 3.25%; October CPI +1.1% YoY, Aug–Sep home prices −1.5% YoY, October new mortgages ~NIS10bn seasonally adjusted; CPI housing +4.2% YoY, lease renewals +2.8%, new tenants +5.5%. | 26.11: #9194 от 24.11 подтверждена; рынок недвижимости уже свежий, отдельный сигнал ставки оценивать как новый инфоповод.",
+            "topics": [
+              {
+                "name": "Недвижимость",
+                "lastPublished": "2026-11-24",
+                "status": "new_candidate",
+                "lastUrl": "https://internationalinvestment.biz/business/9194-v-izraile-razorilis-bolee-800-stroitelnyh-kompanij.html",
+                "articleId": "9194",
+                "signalAt": "2026-11-23",
+                "sourceUrl": "https://www.boi.org.il/en/communication-and-publications/press-releases/the-monetary-committee-decides-on-november-23-2026-to-keep-the-interest-rate-unchanged-at-325-percent/",
+                "editorialStatus": "draft_ready",
+                "editorialScore": 5,
+                "preparedAt": "2026-11-25",
+                "publicationConfirmed": false,
+                "seoIntent": [
+                  "ипотека в Израиле",
+                  "цены на недвижимость Израиля",
+                  "Bank of Israel interest rate housing"
+                ],
+                "relatedRadarIds": [
+                  "israel",
+                  "israel-boi-policy-housing-nov23-2026"
+                ],
+                "editorialNote": "RU/EN draft ready; exact CMS duplicate check pending.",
+                "coverageStatus": "fresh",
+                "observedPublications": [
+                  {
+                    "country": "Израиль",
+                    "name": "Недвижимость",
+                    "title": "Строительство в Израиле: кризис и прогноз цен на жилье",
+                    "basis": "Метрика 19–25.11: наблюдаемый заголовок, ID не подтверждён"
+                  }
+                ],
+                "publicationCheck": "related_coverage_verified_not_draft_publication",
+                "coveragePublicationVerified": true
+              },
+              {
+                "name": "Инвестиции",
+                "lastPublished": "2026-10-06",
+                "status": "new_candidate",
+                "lastUrl": "https://internationalinvestment.biz/en/business/8902-israels-gdp-surges-after-early-year-contraction.html",
+                "articleId": "8902",
+                "signalAt": "2026-11-23",
+                "sourceUrl": "https://www.boi.org.il/en/communication-and-publications/press-releases/the-monetary-committee-decides-on-november-23-2026-to-keep-the-interest-rate-unchanged-at-325-percent/",
+                "editorialStatus": "draft_ready",
+                "editorialScore": 5,
+                "preparedAt": "2026-11-25",
+                "publicationConfirmed": false,
+                "seoIntent": [
+                  "ипотека в Израиле",
+                  "цены на недвижимость Израиля",
+                  "Bank of Israel interest rate housing"
+                ],
+                "relatedRadarIds": [
+                  "israel",
+                  "israel-boi-policy-housing-nov23-2026"
+                ],
+                "editorialNote": "RU/EN draft ready; exact CMS duplicate check pending."
+              }
+            ],
+            "signalAt": "2026-11-23",
+            "sourceUrl": "https://www.boi.org.il/en/communication-and-publications/press-releases/the-monetary-committee-decides-on-november-23-2026-to-keep-the-interest-rate-unchanged-at-325-percent/",
+            "decision": "new",
+            "editorialStatus": "draft_ready",
+            "editorialTitle": "Банк Израиля сохранил ставку 3,25%, жильё дешевеет",
+            "editorialScore": 5,
+            "publicationConfirmed": false
+          },
+          {
+            "country": "Франция",
+            "lastUpdate": "2026-11-26",
+            "priority": "urgent",
+            "reason": "CoStar/STR 11 Nov: Paris set a monthly ADR record at EUR474.64 (+13.5% y/y) and second-highest RevPAR EUR406.20 (+15.4%). France migration coverage was refreshed on 15 Nov, but the hotel-investment gap remains. | INSEE/Notaires, Q3 2026 provisional, France excluding Mayotte: existing-home prices -1.2% YoY vs -0.8% Q2 and 0.0% Q1; flats -1.0%, houses -1.3% YoY. Seasonally adjusted quarter-on-quarter -0.3% vs -1.0% Q2. 956,000 transactions in rolling 12 months ending September vs 959,000 ending June. | 30.11 подтверждено: Недвижимость: #9205 2026-11-26. Проверять остальные направления отдельно: публикация одного релиза не закрывает другую тему.",
+            "topics": [
+              {
+                "name": "Отели и гостиничный бизнес",
+                "lastPublished": null,
+                "status": "unverified"
+              }
+            ],
+            "signalAt": "2026-11-24",
+            "sourceUrl": "https://www.insee.fr/en/statistiques/9156671",
+            "decision": "new"
+          },
+          {
+            "country": "Великобритания",
+            "lastUpdate": "2026-11-26",
+            "priority": "urgent",
+            "reason": "18 Nov ONS Inner London house prices -7.2% YoY and UK rents +3.8% official release; new bilingual draft available in weekly report. London hotel pipeline still HOLD pending numeric verification. | Commonhold and Leasehold Reform Bill introduced 19 Nov, Commons first reading. Government proposes £250 annual ground-rent cap, peppercorn after 40 years; 50% qualifying leaseholders threshold for conversion; restriction on new leasehold flats and transition to commonhold. Ground rent cap intended 6 months after Royal Assent, expected in 2028; most new-flat ban planned around 2031 subject to legislation and exemptions. England and Wales only; bill is not law. | 26 Nov: ONS: 77 тыс. чистой миграции за 12 месяцев до июня 2026 против пересмотренных 204 тыс. годом ранее; снижение на 127 тыс. (~62%). Предварительная оценка. Прямой PDF прочитан. | 30.11 подтверждено: Регулирование и правила для иностранных покупателей: #9207 2026-11-26. Проверять остальные направления отдельно: публикация одного релиза не закрывает другую тему. | 2026-11-30: С 30.11: £1 570 в месяц в Лондоне и £1 203 вне Лондона (до 9 месяцев); £14 130 и £10 827 соответственно. GOV.UK и HC 584 открыты. Черновики RU/EN от 01.12; независимый МИЧ/CMS pending. | 2026-12-01: В черновике от 01.12: годовая динамика 0%, средняя цена £273 104. Прямой релиз 03.12 недоступен. HOLD до оригинала, МИЧ и CMS.",
+            "topics": [
+              {
+                "name": "Отели и гостиничный бизнес",
+                "lastPublished": "2026-10-26",
+                "status": "watch",
+                "lastUrl": "https://internationalinvestment.biz/en/business/8996-england-to-introduce-a-short-term-rental-register.html"
+              },
+              {
+                "name": "ВНЖ и миграция",
+                "lastPublished": "2026-11-25",
+                "lastUrl": "https://internationalinvestment.biz/news/9199-velikobritanija-uvelichit-srok-poluchenija-pmzh-do-10-let.html",
+                "articleId": "9199",
+                "status": "new_candidate",
+                "signalAt": "2026-11-30",
+                "sourceUrl": "https://www.gov.uk/student-visa/money",
+                "editorialStatus": "draft_ready",
+                "editorialScore": 5,
+                "relatedRadarIds": [
+                  "uk-ons-net-migration-june-nov26-2026",
+                  "uk-student-visa-maintenance-nov30-2026"
+                ],
+                "publicationConfirmed": false,
+                "reviewStatus": "review_pending",
+                "coverageStatus": "fresh",
+                "editorialNote": "С 30.11: £1 570 в месяц в Лондоне и £1 203 вне Лондона (до 9 месяцев); £14 130 и £10 827 соответственно. GOV.UK и HC 584 открыты. Черновики RU/EN от 01.12; независимый МИЧ/CMS pending.",
+                "seoIntent": [
+                  "студенческая виза Великобритания 2026",
+                  "UK Student visa financial requirements",
+                  "proof of funds"
+                ],
+                "draftUrl": "https://docs.google.com/document/d/1O_2d1amKH9Q1A_nVnfeL4jFUFd3H_erLyK-9izUb1qc/edit",
+                "preparedAt": "2026-11-30",
+                "signals": [
+                  {
+                    "id": "uk-student-visa-maintenance-nov30-2026",
+                    "title": "Великобритания повысила финансовый порог для студенческих виз",
+                    "date": "2026-11-30",
+                    "status": "draft_ready",
+                    "sourceUrl": "https://www.gov.uk/student-visa/money",
+                    "draftUrl": "https://docs.google.com/document/d/1u9QXoPNs_9IfCu-VnNFWdXl5ngwtYmibn3VkQJjpc8c/edit"
+                  }
+                ]
+              },
+              {
+                "name": "Недвижимость",
+                "lastPublished": "2026-11-26",
+                "status": "watch",
+                "lastUrl": "https://internationalinvestment.biz/business/9207-anglija-i-ujels-gotovjatsja-otkazatsja-ot-leasehold.html",
+                "articleId": "9207",
+                "coverageStatus": "fresh",
+                "signalAt": "2026-12-01",
+                "sourceUrl": "https://www.nationwide.co.uk/media/hpi/reports/annual-house-price-growth-stalls-in-november",
+                "editorialStatus": "hold_verify",
+                "editorialScore": 4,
+                "publicationConfirmed": false,
+                "relatedRadarIds": [
+                  "uk-nationwide-house-prices-nov-dec1-2026"
+                ],
+                "reviewStatus": "review_pending",
+                "seoIntent": [
+                  "UK house prices November 2026",
+                  "Nationwide HPI",
+                  "цены на жильё в Великобритании"
+                ],
+                "editorialNote": "В черновике от 01.12: годовая динамика 0%, средняя цена £273 104. Прямой релиз 03.12 недоступен. HOLD до оригинала, МИЧ и CMS.",
+                "draftUrl": "https://docs.google.com/document/d/1u9QXoPNs_9IfCu-VnNFWdXl5ngwtYmibn3VkQJjpc8c/edit",
+                "preparedAt": "2026-12-01",
+                "signals": [
+                  {
+                    "id": "uk-nationwide-house-prices-nov-dec1-2026",
+                    "title": "Рост цен на жильё в Великобритании остановился",
+                    "date": "2026-12-01",
+                    "status": "hold_verify",
+                    "sourceUrl": "https://www.nationwide.co.uk/media/hpi/reports/annual-house-price-growth-stalls-in-november",
+                    "draftUrl": "https://docs.google.com/document/d/1u9QXoPNs_9IfCu-VnNFWdXl5ngwtYmibn3VkQJjpc8c/edit"
+                  }
+                ]
+              }
+            ],
+            "signalAt": "2026-12-01",
+            "sourceUrl": "https://www.nationwide.co.uk/media/hpi/reports/annual-house-price-growth-stalls-in-november",
+            "decision": "hold",
+            "latestEditorialSignalDate": "2026-12-01",
+            "editorialTitle": "Рост цен на жильё в Великобритании остановился",
+            "editorialScore": 4,
+            "editorialStatus": "hold_verify",
+            "publicationConfirmed": false
+          },
+          {
+            "country": "Сингапур",
+            "lastUpdate": null,
+            "priority": "urgent",
+            "reason": "CoStar/STR 11 Nov: Singapore reached all-time monthly ADR SGD400.74 and RevPAR SGD340.49 in October. No exact site duplicate was verified.",
+            "topics": [
+              {
+                "name": "Отели и гостиничный бизнес",
+                "lastPublished": null,
+                "status": "unverified"
+              }
+            ],
+            "signalAt": "2026-11-11",
+            "sourceUrl": "https://www.costar.com/products/str-benchmark/resources/press-releases/formula-1-drove-singapore-hotel-performance-all",
+            "decision": "new"
+          },
+          {
+            "country": "Испания",
+            "lastUpdate": "2026-11-25",
+            "priority": "urgent",
+            "reason": "INE 17 Nov September housing sales -13.4% YoY; new property-market story distinct from published #9152 short-term rental VAT. 23 Nov INE: October hotel ADR EUR130.4 (+7.9%), RevPAR EUR93.9 (+9.0%), 34.7m+ hotel nights (+1.6%). | #9168 и #9177 уже переданы редактором как опубликованные ссылки; не планировать повторную новость по тому же релизу без проверки URL. #9193 наблюдается в Метрике. | 26.11: опубликованные #9177 (23.11) и #9193 (24.11) подтверждены по датированным страницам; не повторять. | 26 Nov: INE: сентябрь 2026 — 46 469 ипотек на жильё (+2,3% г/г), средняя сумма €178 352 (+3,7%), средняя начальная ставка 3,05%, фиксированная ставка 62,5%. Наварра +33,3%, Балеарские острова −34,0%; разрыв 67,3 п.п. Прямой выпуск открыт; исторические абсолютные числа из устаревшего ряда исключены. | 30.11 подтверждено: Недвижимость: #9200 2026-11-25. | 2026-12-02: INE 02.12, предварительно: €13,144 млрд (+2,7% г/г), €207 в день (+2,5%), €1 388 за поездку (+0,3%); 9 471 118 прибытий (+2,34%). Январь–октябрь €127,524 млрд (+7,5%). Расходы гостей отелей 66,2% всех расходов, не выручка отелей. Адресный поиск дублей без подтверждения; сверить CMS. | 2026-12-01: INE 01.12, предварительный октябрь: ночёвки вне отелей +4,4% г/г; в апартаментах +3,6%, кемпингах +4,8%, сельском размещении +9,7%. IPAP +13,8%, IPAC +5,2%, IPTR +2,4%. Отдельный угол от гостиничного RevPAR #9177; проверить CMS.",
+            "topics": [
+              {
+                "name": "Недвижимость",
+                "lastPublished": "2026-11-25",
+                "status": "fresh",
+                "observedPublications": [
+                  {
+                    "country": "Испания",
+                    "name": "Недвижимость",
+                    "title": "Spanish home sales drop 13.4% in September",
+                    "url": "https://internationalinvestment.biz/en/real-estate/9168-spanish-home-sales-drop-134-in-september.html",
+                    "articleId": "9168",
+                    "dateHint": "2026-11-18 (дата в прежней очереди, не подтверждена повторно)",
+                    "basis": "URL предоставлен редактором; прежняя очередь Coverage содержит дату"
+                  },
+                  {
+                    "country": "Испания",
+                    "name": "Недвижимость",
+                    "title": "Жилищные протесты в Испании: цены и новые правила аренды",
+                    "articleId": "9193",
+                    "basis": "Метрика 19–25.11: заголовок и ID страницы, полный URL обрезан"
+                  }
+                ],
+                "publicationCheck": "related_coverage_verified_not_draft_publication",
+                "editorialStatus": "draft_ready",
+                "lastUrl": "https://internationalinvestment.biz/real-estate/9200-v-ispanii-predlagajut-vyseljat-okupasov-za-48-chasov.html",
+                "articleId": "9200",
+                "coverageStatus": "fresh",
+                "publicationConfirmed": false,
+                "coveragePublicationVerified": true,
+                "signalAt": "2026-11-25",
+                "sourceUrl": "https://www.ine.es/dyngs/Prensa/H0926.htm",
+                "editorialScore": 4,
+                "relatedRadarIds": [
+                  "spain-ine-mortgages-sep-nov25-2026"
+                ],
+                "reviewStatus": "review_pending",
+                "editorialNote": "Недвижимость Испании покрыта #9193 от 24.11; новый релиз отличен, актуальная CMS-дедупликация pending.",
+                "draftUrl": "https://docs.google.com/document/d/1O_2d1amKH9Q1A_nVnfeL4jFUFd3H_erLyK-9izUb1qc/edit",
+                "preparedAt": "2026-11-30"
+              },
+              {
+                "name": "Туризм",
+                "lastPublished": "2026-11-23",
+                "status": "new_candidate",
+                "lastUrl": "https://internationalinvestment.biz/tourism/9177-gostinicy-ispanii-revpar-vyros-na-9.html",
+                "articleId": "9177",
+                "coverageStatus": "fresh",
+                "signalAt": "2026-12-01",
+                "sourceUrl": "https://www.ine.es/dyngs/Prensa/es/EOAT1026.htm",
+                "editorialStatus": "new_candidate",
+                "editorialScore": 4,
+                "publicationConfirmed": false,
+                "relatedRadarIds": [
+                  "spain-frontur-egatur-oct-dec2-2026",
+                  "spain-extrahotel-prices-oct-dec1-2026"
+                ],
+                "reviewStatus": "review_pending",
+                "seoIntent": [
+                  "туризм Испании октябрь 2026",
+                  "расходы туристов в Испании",
+                  "Spain tourist spending October 2026",
+                  "туристические апартаменты Испания цены 2026",
+                  "краткосрочная аренда Испания",
+                  "Spain tourist apartment price index"
+                ],
+                "editorialNote": "INE 01.12, предварительный октябрь: ночёвки вне отелей +4,4% г/г; в апартаментах +3,6%, кемпингах +4,8%, сельском размещении +9,7%. IPAP +13,8%, IPAC +5,2%, IPTR +2,4%. Отдельный угол от гостиничного RevPAR #9177; проверить CMS.",
+                "signals": [
+                  {
+                    "id": "spain-frontur-egatur-oct-dec2-2026",
+                    "title": "Испания получила €13,144 млрд туристических расходов в октябре",
+                    "date": "2026-12-02",
+                    "status": "new_candidate",
+                    "sourceUrl": "https://www.ine.es/dyngs/Prensa/EGATUR1026.htm"
+                  },
+                  {
+                    "id": "spain-extrahotel-prices-oct-dec1-2026",
+                    "title": "Цены туристических апартаментов Испании выросли на 13,8%",
+                    "date": "2026-12-01",
+                    "status": "new_candidate",
+                    "sourceUrl": "https://www.ine.es/dyngs/Prensa/es/EOAT1026.htm"
+                  }
+                ]
+              }
+            ],
+            "signalAt": "2026-12-01",
+            "sourceUrl": "https://www.ine.es/dyngs/Prensa/es/EOAT1026.htm",
+            "decision": "new_article",
+            "previousDecision": "new",
+            "latestEditorialSignalDate": "2026-12-01",
+            "editorialTitle": "Цены туристических апартаментов Испании выросли на 13,8%",
+            "editorialScore": 4,
+            "editorialStatus": "new_candidate",
+            "publicationConfirmed": false
+          },
+          {
+            "country": "Ирландия",
+            "lastUpdate": "2026-11-27",
+            "priority": "urgent",
+            "reason": "Январь–сентябрь 26 833 завершённых жилых единицы (+10,6% г/г); III квартал 10 154 (+10,4%), в том числе 3 464 квартиры (+9,8%). Январь–октябрь 29 092 начала строительства по уведомлениям. В октябре частная аренда +5,5% г/г, муниципальная +12,7%. | 30.11 подтверждено: Недвижимость: #9215 2026-11-27; Инвестиции: #9215 2026-11-27.",
+            "topics": [
+              {
+                "name": "Отели и гостиничный бизнес",
+                "lastPublished": "2026-10-19",
+                "status": "watch",
+                "lastUrl": "https://internationalinvestment.biz/en/business/8959-ireland-plans-national-short-term-rental-register.html"
+              },
+              {
+                "name": "Недвижимость",
+                "lastPublished": "2026-11-27",
+                "status": "fresh",
+                "lastUrl": "https://internationalinvestment.biz/en/investments/9215-ireland-changes-tax-rules-for-investors.html",
+                "signalAt": "2026-11-25",
+                "sourceUrl": "https://www.cso.ie/en/csolatestnews/pressreleases/2026pressreleases/pressstatement-highlightsfromthehousinghubnovember2026/",
+                "editorialStatus": "draft_ready",
+                "editorialScore": 5,
+                "preparedAt": "2026-11-30",
+                "publicationConfirmed": false,
+                "seoIntent": [
+                  "рынок жилья Ирландии 2026",
+                  "строительство жилья Ирландия",
+                  "Ireland housing completions Q3 2026"
+                ],
+                "relatedRadarIds": [
+                  "ireland-cooling",
+                  "ireland-housing-hub-nov25-2026"
+                ],
+                "editorialNote": "RU/EN draft ready; exact CMS duplicate check pending.",
+                "articleId": "9215",
+                "coverageStatus": "fresh",
+                "coveragePublicationVerified": true,
+                "draftUrl": "https://docs.google.com/document/d/1O_2d1amKH9Q1A_nVnfeL4jFUFd3H_erLyK-9izUb1qc/edit",
+                "reviewStatus": "review_pending"
+              },
+              {
+                "name": "Инвестиции",
+                "lastPublished": "2026-11-27",
+                "status": "fresh",
+                "lastUrl": "https://internationalinvestment.biz/en/investments/9215-ireland-changes-tax-rules-for-investors.html",
+                "signalAt": "2026-11-25",
+                "sourceUrl": "https://www.cso.ie/en/csolatestnews/pressreleases/2026pressreleases/pressstatement-highlightsfromthehousinghubnovember2026/",
+                "editorialStatus": "draft_ready",
+                "editorialScore": 5,
+                "preparedAt": "2026-11-30",
+                "publicationConfirmed": false,
+                "seoIntent": [
+                  "рынок жилья Ирландии 2026",
+                  "строительство жилья Ирландия",
+                  "Ireland housing completions Q3 2026"
+                ],
+                "relatedRadarIds": [
+                  "ireland-cooling",
+                  "ireland-housing-hub-nov25-2026"
+                ],
+                "editorialNote": "RU/EN draft ready; exact CMS duplicate check pending.",
+                "articleId": "9215",
+                "coverageStatus": "fresh",
+                "coveragePublicationVerified": true,
+                "draftUrl": "https://docs.google.com/document/d/1O_2d1amKH9Q1A_nVnfeL4jFUFd3H_erLyK-9izUb1qc/edit",
+                "reviewStatus": "review_pending"
+              }
+            ],
+            "signalAt": "2026-11-25",
+            "sourceUrl": "https://www.cso.ie/en/csolatestnews/pressreleases/2026pressreleases/pressstatement-highlightsfromthehousinghubnovember2026/",
+            "decision": "new",
+            "editorialStatus": "draft_ready",
+            "editorialTitle": "В Ирландии завершили строительство 26,8 тыс. домов за девять месяцев",
+            "editorialScore": 5,
+            "publicationConfirmed": false
+          },
+          {
+            "country": "Словения",
+            "topics": [
+              {
+                "name": "Туризм",
+                "lastPublished": "2026-09-11",
+                "status": "urgent",
+                "lastUrl": "https://internationalinvestment.biz/en/slovenia/8787-foreign-tourist-arrivals-to-slovenia-rise-74.html",
+                "signalAt": "2026-11-25",
+                "sourceUrl": "https://www.stat.si/StatWeb/en/News/Index/14756",
+                "editorialStatus": "draft_ready",
+                "editorialScore": 5,
+                "preparedAt": "2026-11-30",
+                "publicationConfirmed": false,
+                "seoIntent": [
+                  "туризм Словении 2026",
+                  "ночёвки в Словении",
+                  "Slovenia tourism October 2026"
+                ],
+                "relatedRadarIds": [
+                  "slovenia-tourism-oct-nov25-2026"
+                ],
+                "editorialNote": "RU/EN draft ready; exact CMS duplicate check pending.",
+                "draftUrl": "https://docs.google.com/document/d/1O_2d1amKH9Q1A_nVnfeL4jFUFd3H_erLyK-9izUb1qc/edit",
+                "reviewStatus": "review_pending"
+              },
+              {
+                "name": "Отели и гостиничный бизнес",
+                "lastPublished": null,
+                "status": "unverified",
+                "signalAt": "2026-11-25",
+                "sourceUrl": "https://www.stat.si/StatWeb/en/News/Index/14756",
+                "editorialStatus": "draft_ready",
+                "editorialScore": 5,
+                "preparedAt": "2026-11-30",
+                "publicationConfirmed": false,
+                "seoIntent": [
+                  "туризм Словении 2026",
+                  "ночёвки в Словении",
+                  "Slovenia tourism October 2026"
+                ],
+                "relatedRadarIds": [
+                  "slovenia-tourism-oct-nov25-2026"
+                ],
+                "editorialNote": "RU/EN draft ready; exact CMS duplicate check pending.",
+                "draftUrl": "https://docs.google.com/document/d/1O_2d1amKH9Q1A_nVnfeL4jFUFd3H_erLyK-9izUb1qc/edit",
+                "reviewStatus": "review_pending"
+              }
+            ],
+            "lastUpdate": "2026-09-11",
+            "priority": "urgent",
+            "signalAt": "2026-11-25",
+            "sourceUrl": "https://www.stat.si/StatWeb/en/News/Index/14756",
+            "decision": "new",
+            "editorialStatus": "draft_ready",
+            "editorialTitle": "Число туристических ночёвок в Словении выросло на 7,1%",
+            "editorialScore": 5,
+            "publicationConfirmed": false,
+            "reason": "Окончательные данные: январь–октябрь 17 390 094 ночёвки (+7,1% г/г); октябрь 1 317 490 (+7,1%). Горные курорты 299 855 (+17,1%), термальные 275 655 (+1,0%), Любляна 262 441 (+3,2%), побережье 260 665 (+9,8%)."
+          },
+          {
+            "country": "ЕС",
+            "lastUpdate": "2026-11-23",
+            "priority": "high",
+            "reason": "New Eurostat construction production September 2026; compare member states and building segment; site duplicate check pending. | 30.11: #9178 опубликован 25.11; повтор не нужен. | 2026-11-30: Черновик от 01.12: прогноз −0,2% по 31 рынку; прямой выпуск недоступен 03.12. CoStar News 02.12 подтверждает различия городов и курортов, но не заменяет оригинал прогноза. HOLD. | 2026-12-01: ЕЦБ, 01.12: при гипотетическом удорожании отпуска на 5/10/20% экономили бы 35/43/60% участников с поездкой или бронью; при +20% отменили или отложили бы около 5%. По сравнению с 2023–25 снизилась доля перелётов и отелей. Опрос июля, гипотетические ответы, не фактические бронирования.",
+            "topics": [
+              {
+                "name": "Отели и гостиничный бизнес",
+                "lastPublished": null,
+                "status": "watch",
+                "coverageStatus": "unverified",
+                "signalAt": "2026-11-30",
+                "sourceUrl": "https://www.costar.com/products/str-benchmark/resources/data-insights-blog/global-hotel-market-forecast-assumptions-q4",
+                "editorialStatus": "hold_verify",
+                "editorialScore": 4,
+                "publicationConfirmed": false,
+                "relatedRadarIds": [
+                  "str-europe-hotel-forecast-2027-nov30-2026"
+                ],
+                "reviewStatus": "review_pending",
+                "seoIntent": [
+                  "Europe hotel forecast 2027",
+                  "прогноз гостиничного рынка Европы",
+                  "RevPAR"
+                ],
+                "editorialNote": "Черновик от 01.12: прогноз −0,2% по 31 рынку; прямой выпуск недоступен 03.12. CoStar News 02.12 подтверждает различия городов и курортов, но не заменяет оригинал прогноза. HOLD.",
+                "draftUrl": "https://docs.google.com/document/d/1u9QXoPNs_9IfCu-VnNFWdXl5ngwtYmibn3VkQJjpc8c/edit",
+                "preparedAt": "2026-12-01",
+                "signals": [
+                  {
+                    "id": "str-europe-hotel-forecast-2027-nov30-2026",
+                    "title": "STR прогнозирует снижение RevPAR европейских отелей в 2027-м",
+                    "date": "2026-11-30",
+                    "status": "hold_verify",
+                    "sourceUrl": "https://www.costar.com/products/str-benchmark/resources/data-insights-blog/global-hotel-market-forecast-assumptions-q4",
+                    "draftUrl": "https://docs.google.com/document/d/1u9QXoPNs_9IfCu-VnNFWdXl5ngwtYmibn3VkQJjpc8c/edit"
+                  }
+                ]
+              },
+              {
+                "name": "Туризм",
+                "lastPublished": null,
+                "status": "new_candidate",
+                "coverageStatus": "unverified",
+                "signalAt": "2026-12-01",
+                "sourceUrl": "https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20261201~7701d71c22.en.html",
+                "editorialStatus": "new_candidate",
+                "editorialScore": 4,
+                "publicationConfirmed": false,
+                "relatedRadarIds": [
+                  "ecb-holiday-budget-ces-dec1-2026"
+                ],
+                "reviewStatus": "review_pending",
+                "seoIntent": [
+                  "расходы на отпуск Европа 2026",
+                  "спрос на отели",
+                  "ECB Consumer Expectations Survey holiday costs"
+                ],
+                "editorialNote": "ЕЦБ, 01.12: при гипотетическом удорожании отпуска на 5/10/20% экономили бы 35/43/60% участников с поездкой или бронью; при +20% отменили или отложили бы около 5%. По сравнению с 2023–25 снизилась доля перелётов и отелей. Опрос июля, гипотетические ответы, не фактические бронирования.",
+                "signals": [
+                  {
+                    "id": "ecb-holiday-budget-ces-dec1-2026",
+                    "title": "ЕЦБ: европейцы готовы экономить на отпуске, но не отменять его",
+                    "date": "2026-12-01",
+                    "status": "new_candidate",
+                    "sourceUrl": "https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20261201~7701d71c22.en.html"
+                  }
+                ]
+              }
+            ],
+            "signalAt": "2026-12-01",
+            "sourceUrl": "https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20261201~7701d71c22.en.html",
+            "decision": "new_article",
+            "latestEditorialSignalDate": "2026-12-01",
+            "editorialTitle": "ЕЦБ: европейцы готовы экономить на отпуске, но не отменять его",
+            "editorialScore": 4,
+            "editorialStatus": "new_candidate",
+            "publicationConfirmed": false
+          },
+          {
+            "country": "Кипр",
+            "lastUpdate": "2026-12-02",
+            "priority": "high",
+            "reason": "Туристические прибытия #9245 опубликованы 02.12. Расходы за сентябрь — отдельный HOLD; Пафос и разрешения остаются HOLD до первичных источников. Черновик от 01.12: €554,1 млн, +10,8% г/г. Прямой первичный релиз недоступен 03.12. Отдельная статья о прибытиях #9245 уже опубликована; расходы — другой показатель. HOLD.",
+            "topics": [
+              {
+                "name": "Туризм",
+                "lastPublished": "2026-12-02",
+                "status": "watch",
+                "signalAt": "2026-11-30",
+                "sourceUrl": "https://www.gov.cy/en/tourism/revenue-from-tourism-september-2026/",
+                "editorialStatus": "hold_verify",
+                "editorialScore": 4,
+                "preparedAt": "2026-12-01",
+                "publicationConfirmed": false,
+                "seoIntent": [
+                  "туризм Кипра 2026",
+                  "отельный рынок Кипра",
+                  "Cyprus tourist arrivals October 2026",
+                  "туристические расходы Кипр 2026",
+                  "Cyprus tourism revenue September 2026"
+                ],
+                "relatedRadarIds": [
+                  "cyprus-arrivals-oct-nov17-2026",
+                  "cyprus-revenue-sep-nov30-2026"
+                ],
+                "editorialNote": "Черновик от 01.12: €554,1 млн, +10,8% г/г. Прямой первичный релиз недоступен 03.12. Отдельная статья о прибытиях #9245 уже опубликована; расходы — другой показатель. HOLD.",
+                "lastUrl": "https://internationalinvestment.biz/en/tourism/9245-cyprus-tourist-arrivals-fall-56-in-first-ten-months.html",
+                "articleId": "9245",
+                "coverageStatus": "fresh",
+                "coverageCheckedAt": "2026-12-03",
+                "sitePublishedAt": "2026-12-02",
+                "publicationArticleId": "9245",
+                "reviewStatus": "review_pending",
+                "draftUrl": "https://docs.google.com/document/d/1u9QXoPNs_9IfCu-VnNFWdXl5ngwtYmibn3VkQJjpc8c/edit",
+                "signals": [
+                  {
+                    "id": "cyprus-revenue-sep-nov30-2026",
+                    "title": "Туристы потратили на Кипре €554 млн за сентябрь",
+                    "date": "2026-11-30",
+                    "status": "hold_verify",
+                    "sourceUrl": "https://www.gov.cy/en/tourism/revenue-from-tourism-september-2026/",
+                    "draftUrl": "https://docs.google.com/document/d/1u9QXoPNs_9IfCu-VnNFWdXl5ngwtYmibn3VkQJjpc8c/edit"
+                  }
+                ]
+              },
+              {
+                "name": "Отели и гостиничный бизнес",
+                "lastPublished": null,
+                "status": "watch",
+                "signalAt": "2026-11-20",
+                "sourceUrl": "https://www.ant1live.com/kypros/koinonia/705545_i-pafos-enishyei-ton-heimerino-toyrismo-kai-periorizei-tin-epohikotita-12500",
+                "editorialStatus": "hold_verify",
+                "editorialScore": 4,
+                "preparedAt": "2026-11-26",
+                "publicationConfirmed": false,
+                "seoIntent": [
+                  "туризм Кипра 2026",
+                  "отельный рынок Кипра",
+                  "Cyprus tourist arrivals October 2026"
+                ],
+                "relatedRadarIds": [
+                  "paphos-winter-accommodation-nov20-2026"
+                ],
+                "editorialNote": "Черновик RU/EN; HOLD до первоисточника и независимой проверки.",
+                "priorSignal": {
+                  "signalAt": "2026-11-17",
+                  "editorialStatus": "draft_ready",
+                  "sourceUrl": "https://www.gov.cy/en/economy-and-finance/tourist-arrivals-and-returns-of-residents-of-cyprus-from-trips-abroad-october-2026/",
+                  "relatedRadarIds": [
+                    "cyprus-arrivals-oct-nov17-2026"
+                  ],
+                  "editorialNote": "RU/EN draft ready; exact CMS duplicate check pending."
+                },
+                "coverageStatus": "unverified",
+                "draftUrl": "https://docs.google.com/document/d/18ZHY6KF28r8DPJvETSKHYcaetU1POX8Yzx9h_EPW74Q/edit",
+                "reviewStatus": "review_pending"
+              },
+              {
+                "name": "Недвижимость",
+                "lastPublished": null,
+                "status": "watch",
+                "editorialStatus": "hold_verify",
+                "expectedReleaseAt": "2026-11-26",
+                "sourceUrl": "https://www.cystat.gov.cy/el/PressRelease?id=73483",
+                "editorialNote": "Черновик RU/EN; HOLD до первоисточника и независимой проверки.",
+                "publicationConfirmed": false,
+                "coverageStatus": "unverified",
+                "signalAt": "2026-11-26",
+                "editorialScore": 4,
+                "preparedAt": "2026-11-26",
+                "relatedRadarIds": [
+                  "cyprus-building-permits-aug-nov26-2026"
+                ],
+                "draftUrl": "https://docs.google.com/document/d/18ZHY6KF28r8DPJvETSKHYcaetU1POX8Yzx9h_EPW74Q/edit",
+                "reviewStatus": "review_pending"
+              }
+            ],
+            "signalAt": "2026-11-30",
+            "sourceUrl": "https://www.gov.cy/en/tourism/revenue-from-tourism-september-2026/",
+            "decision": "hold",
+            "editorialStatus": "hold_verify",
+            "editorialTitle": "Туристы потратили на Кипре €554 млн за сентябрь",
+            "editorialScore": 4,
+            "publicationConfirmed": false,
+            "latestEditorialSignalDate": "2026-11-30"
+          },
+          {
+            "country": "Австрия",
+            "lastUpdate": "2026-11-17",
+            "priority": "high",
+            "reason": "Летний сезон май–октябрь: более 85 млн ночёвок. В октябре предварительно 9,2477 млн ночёвок (примерно без изменений), 3,3903 млн прибытий (+0,5%). Тироль: 2,2858 млн ночёвок (−2,8%). Вена: 1,8738 млн — подстановка прошлогодних данных из-за сбоя VIETOUR, не новое наблюдение.",
+            "topics": [
+              {
+                "name": "Туризм",
+                "lastPublished": "2026-11-05",
+                "status": "watch",
+                "lastUrl": "https://internationalinvestment.biz/business/9048-vena-naraschivaet-turpotok-no-vyruchka-otelej-prosedaet.html",
+                "editorialStatus": "draft_ready",
+                "expectedReleaseAt": "2026-11-25",
+                "sourceUrl": "https://www.statistik.at/statistiken/tourismus-und-verkehr/tourismus/beherbergung/ankuenfte-naechtigungen",
+                "editorialNote": "RU/EN draft ready; exact CMS duplicate check pending.",
+                "publicationConfirmed": false,
+                "signalAt": "2026-11-25",
+                "editorialScore": 4,
+                "preparedAt": "2026-11-30",
+                "seoIntent": [
+                  "туризм Австрии 2026",
+                  "летний туристический сезон Австрии",
+                  "Austria tourism October 2026"
+                ],
+                "relatedRadarIds": [
+                  "austria-tourism",
+                  "austria-summer-tourism-oct-nov25-2026"
+                ],
+                "coverageStatus": "fresh",
+                "draftUrl": "https://docs.google.com/document/d/1O_2d1amKH9Q1A_nVnfeL4jFUFd3H_erLyK-9izUb1qc/edit",
+                "reviewStatus": "review_pending"
+              },
+              {
+                "name": "Отели и гостиничный бизнес",
+                "lastPublished": "2026-11-05",
+                "status": "urgent",
+                "lastUrl": "https://internationalinvestment.biz/business/9048-vena-naraschivaet-turpotok-no-vyruchka-otelej-prosedaet.html",
+                "signalAt": "2026-11-25",
+                "sourceUrl": "https://www.statistik.at/statistiken/tourismus-und-verkehr/tourismus/beherbergung/ankuenfte-naechtigungen",
+                "editorialStatus": "draft_ready",
+                "editorialScore": 4,
+                "preparedAt": "2026-11-30",
+                "publicationConfirmed": false,
+                "seoIntent": [
+                  "туризм Австрии 2026",
+                  "летний туристический сезон Австрии",
+                  "Austria tourism October 2026"
+                ],
+                "relatedRadarIds": [
+                  "austria-tourism",
+                  "austria-summer-tourism-oct-nov25-2026"
+                ],
+                "editorialNote": "RU/EN draft ready; exact CMS duplicate check pending.",
+                "coverageStatus": "fresh",
+                "draftUrl": "https://docs.google.com/document/d/1O_2d1amKH9Q1A_nVnfeL4jFUFd3H_erLyK-9izUb1qc/edit",
+                "reviewStatus": "review_pending"
+              }
+            ],
+            "decision": "new",
+            "signalAt": "2026-11-25",
+            "sourceUrl": "https://www.statistik.at/statistiken/tourismus-und-verkehr/tourismus/beherbergung/ankuenfte-naechtigungen",
+            "editorialStatus": "draft_ready",
+            "editorialTitle": "В Австрии за летний сезон — более 85 млн ночёвок",
+            "editorialScore": 4,
+            "publicationConfirmed": false
+          },
+          {
+            "country": "Япония",
+            "topics": [
+              {
+                "name": "Туризм",
+                "lastPublished": null,
+                "status": "unverified",
+                "signalAt": "2026-11-18",
+                "sourceUrl": "https://www.jnto.go.jp/news/press/20261118_monthly.html",
+                "editorialStatus": "draft_ready",
+                "editorialScore": 4,
+                "preparedAt": "2026-11-25",
+                "publicationConfirmed": false,
+                "seoIntent": [
+                  "туризм Японии 2026",
+                  "турпоток Японии октябрь",
+                  "Japan visitor arrivals October 2026"
+                ],
+                "relatedRadarIds": [
+                  "jnto-japan-arrivals-oct-nov18-2026"
+                ],
+                "editorialNote": "RU/EN draft ready; exact CMS duplicate check pending."
+              },
+              {
+                "name": "Отели и гостиничный бизнес",
+                "lastPublished": null,
+                "status": "unverified",
+                "signalAt": "2026-11-18",
+                "sourceUrl": "https://www.jnto.go.jp/news/press/20261118_monthly.html",
+                "editorialStatus": "draft_ready",
+                "editorialScore": 4,
+                "preparedAt": "2026-11-25",
+                "publicationConfirmed": false,
+                "seoIntent": [
+                  "туризм Японии 2026",
+                  "турпоток Японии октябрь",
+                  "Japan visitor arrivals October 2026"
+                ],
+                "relatedRadarIds": [
+                  "jnto-japan-arrivals-oct-nov18-2026"
+                ],
+                "editorialNote": "RU/EN draft ready; exact CMS duplicate check pending."
+              }
+            ],
+            "lastUpdate": null,
+            "priority": "high",
+            "signalAt": "2026-11-18",
+            "sourceUrl": "https://www.jnto.go.jp/news/press/20261118_monthly.html",
+            "decision": "new",
+            "editorialStatus": "draft_ready",
+            "editorialTitle": "Япония зафиксировала рекордные 3,91 млн въездов в октябре",
+            "editorialScore": 4,
+            "publicationConfirmed": false,
+            "reason": "Октябрь 3 912 500 въездов (+0,4% г/г), новый месячный максимум. Январь–октябрь 34 643 000 (−2,5%). Южная Корея 1 035 800 (+19,4%), материковый Китай 379 500 (−47%), Тайвань 634 600 (+6,5%)."
+          },
+          {
+            "country": "Исландия",
+            "lastUpdate": "2026-11-30",
+            "priority": "high",
+            "reason": "2026-11-26: Черновик от 01.12: номера +4,1%, ночёвки +1,0%, загрузка юга 78,2% и столицы 76,1%. Прямой релиз 03.12 недоступен. HOLD; #9233 относится к рынку жилья, не отелям. Инфоповод на день старше нового окна.",
+            "topics": [
+              {
+                "name": "Туризм",
+                "lastPublished": null,
+                "status": "watch",
+                "coverageStatus": "unverified",
+                "signalAt": "2026-11-26",
+                "sourceUrl": "https://old.statice.is/publications/news-archive/tourism/overnight-stays-in-october-2026/",
+                "editorialStatus": "hold_verify",
+                "editorialScore": 4,
+                "publicationConfirmed": false,
+                "relatedRadarIds": [
+                  "iceland-hotels-oct-nov26-2026"
+                ],
+                "reviewStatus": "review_pending",
+                "seoIntent": [
+                  "Iceland hotel occupancy October 2026",
+                  "отели Исландии"
+                ],
+                "editorialNote": "Черновик от 01.12: номера +4,1%, ночёвки +1,0%, загрузка юга 78,2% и столицы 76,1%. Прямой релиз 03.12 недоступен. HOLD; #9233 относится к рынку жилья, не отелям. Инфоповод на день старше нового окна.",
+                "draftUrl": "https://docs.google.com/document/d/1u9QXoPNs_9IfCu-VnNFWdXl5ngwtYmibn3VkQJjpc8c/edit",
+                "preparedAt": "2026-12-01",
+                "signals": [
+                  {
+                    "id": "iceland-hotels-oct-nov26-2026",
+                    "title": "Номерной фонд Исландии растёт быстрее гостиничного спроса",
+                    "date": "2026-11-26",
+                    "status": "hold_verify",
+                    "sourceUrl": "https://old.statice.is/publications/news-archive/tourism/overnight-stays-in-october-2026/",
+                    "draftUrl": "https://docs.google.com/document/d/1u9QXoPNs_9IfCu-VnNFWdXl5ngwtYmibn3VkQJjpc8c/edit"
+                  }
+                ]
+              },
+              {
+                "name": "Отели и гостиничный бизнес",
+                "lastPublished": "2026-08-21",
+                "status": "watch",
+                "lastUrl": "https://internationalinvestment.biz/en/iceland/8658-reykjavik-airbnb-supply-falls-nearly-20-as-revenue-slips.html",
+                "articleId": "8658",
+                "coverageStatus": "urgent",
+                "signalAt": "2026-11-26",
+                "sourceUrl": "https://old.statice.is/publications/news-archive/tourism/overnight-stays-in-october-2026/",
+                "editorialStatus": "hold_verify",
+                "editorialScore": 4,
+                "publicationConfirmed": false,
+                "relatedRadarIds": [
+                  "iceland-hotels-oct-nov26-2026"
+                ],
+                "reviewStatus": "review_pending",
+                "seoIntent": [
+                  "Iceland hotel occupancy October 2026",
+                  "отели Исландии"
+                ],
+                "editorialNote": "Черновик от 01.12: номера +4,1%, ночёвки +1,0%, загрузка юга 78,2% и столицы 76,1%. Прямой релиз 03.12 недоступен. HOLD; #9233 относится к рынку жилья, не отелям. Инфоповод на день старше нового окна.",
+                "draftUrl": "https://docs.google.com/document/d/1u9QXoPNs_9IfCu-VnNFWdXl5ngwtYmibn3VkQJjpc8c/edit",
+                "preparedAt": "2026-12-01",
+                "signals": [
+                  {
+                    "id": "iceland-hotels-oct-nov26-2026",
+                    "title": "Номерной фонд Исландии растёт быстрее гостиничного спроса",
+                    "date": "2026-11-26",
+                    "status": "hold_verify",
+                    "sourceUrl": "https://old.statice.is/publications/news-archive/tourism/overnight-stays-in-october-2026/",
+                    "draftUrl": "https://docs.google.com/document/d/1u9QXoPNs_9IfCu-VnNFWdXl5ngwtYmibn3VkQJjpc8c/edit"
+                  }
+                ]
+              }
+            ],
+            "latestEditorialSignalDate": "2026-11-26",
+            "signalAt": "2026-11-26",
+            "sourceUrl": "https://old.statice.is/publications/news-archive/tourism/overnight-stays-in-october-2026/",
+            "editorialTitle": "Номерной фонд Исландии растёт быстрее гостиничного спроса",
+            "editorialScore": 4,
+            "editorialStatus": "hold_verify",
+            "decision": "hold",
+            "publicationConfirmed": false
+          },
+          {
+            "country": "Польша",
+            "topics": [
+              {
+                "name": "Недвижимость",
+                "lastPublished": "2026-09-09",
+                "status": "urgent",
+                "lastUrl": "https://internationalinvestment.biz/en/poland/8784-poland-poised-to-hold-rates-at-375.html",
+                "signalAt": "2026-11-23",
+                "sourceUrl": "https://ssgk.stat.gov.pl/",
+                "editorialStatus": "hold_verify",
+                "editorialScore": 2,
+                "preparedAt": "2026-11-25",
+                "publicationConfirmed": false,
+                "seoIntent": [
+                  "строительство жилья Польша 2026",
+                  "рынок новостроек Польши",
+                  "Poland housing construction October 2026"
+                ],
+                "relatedRadarIds": [
+                  "poland-housing-construction-oct-nov23-2026"
+                ],
+                "editorialNote": "HOLD: сверить первичный релиз GUS."
+              },
+              {
+                "name": "Инвестиции",
+                "lastPublished": "2026-09-09",
+                "status": "urgent",
+                "lastUrl": "https://internationalinvestment.biz/en/poland/8784-poland-poised-to-hold-rates-at-375.html",
+                "signalAt": "2026-11-23",
+                "sourceUrl": "https://ssgk.stat.gov.pl/",
+                "editorialStatus": "hold_verify",
+                "editorialScore": 2,
+                "preparedAt": "2026-11-25",
+                "publicationConfirmed": false,
+                "seoIntent": [
+                  "строительство жилья Польша 2026",
+                  "рынок новостроек Польши",
+                  "Poland housing construction October 2026"
+                ],
+                "relatedRadarIds": [
+                  "poland-housing-construction-oct-nov23-2026"
+                ],
+                "editorialNote": "HOLD: сверить первичный релиз GUS."
+              }
+            ],
+            "lastUpdate": "2026-09-09",
+            "priority": "medium",
+            "signalAt": "2026-11-23",
+            "sourceUrl": "https://ssgk.stat.gov.pl/",
+            "decision": "hold",
+            "editorialStatus": "hold_verify",
+            "editorialTitle": "В Польше в октябре начали строить меньше жилья",
+            "editorialScore": 2,
+            "publicationConfirmed": false,
+            "reason": "HOLD: вторичные пересказы GUS приводят за октябрь 18 496 начатых жилых единиц, 20 042 завершённых, 23 572 разрешённых. Январь–октябрь: 192 053 начатых (+3,1%), 169 269 завершённых (+2,7%), 239 578 разрешённых (+10,4%). Отдельный октябрьский оригинал недоступен; первичные цифры не считаются подтверждёнными."
+          },
+          {
+            "country": "Мальта",
+            "lastUpdate": "2026-12-01",
+            "priority": "watch",
+            "reason": "Недвижимость #9226 опубликована 01.12. Туризм: страновой архив неполон; отдельный свежий сигнал требует проверки.",
+            "topics": [
+              {
+                "name": "Туризм",
+                "lastPublished": null,
+                "status": "unverified"
+              }
+            ],
+            "signalAt": "2026-11-20",
+            "sourceUrl": "https://nso.gov.mt/residential-building-permits-q3-2026/",
+            "decision": "watch",
+            "editorialStatus": "watch",
+            "editorialTitle": "Туризм Мальты — поиск свежего первичного релиза",
+            "editorialScore": 4,
+            "publicationConfirmed": false
+          }
+        ]
       }
     ],
     "trendRadarComparison": {
-      "reviewedAt": "2026-12-03",
-      "period": "27 ноября – 3 декабря 2026",
-      "radarCardCount": 183,
+      "reviewedAt": "2026-12-04",
+      "period": "28 ноября – 4 декабря 2026",
+      "radarCardCount": 188,
       "previousPack": {
         "status": "draft_ready",
         "topics": [
@@ -17184,7 +18688,7 @@
           "note": "Statistics Finland October accommodation statistics scheduled 26 Nov; confirm release, then assess regional hotel demand."
         }
       ],
-      "note": "Черновики, опубликованные страницы и свежие сигналы учитываются отдельно. Данные SEO от 10.10.2026 не обновлены.",
+      "note": "Добавлено пять сигналов; даты публикаций и матрица сохранены. Независимый МИЧ не выполнен.",
       "secondPack": {
         "status": "4 draft_ready, 1 hold_verify",
         "count": 5,
@@ -17307,6 +18811,19 @@
         "docUrl": "https://docs.google.com/document/d/1u9QXoPNs_9IfCu-VnNFWdXl5ngwtYmibn3VkQJjpc8c/edit",
         "reviewStatus": "review_pending",
         "holdCount": 4
+      },
+      "additionalSignals": {
+        "date": "2026-12-04",
+        "count": 5,
+        "holdCount": 5,
+        "ids": [
+          "england-landlord-survey-2026-dec3",
+          "australia-abs-dwelling-value-q3-dec1-2026",
+          "malta-nso-inbound-tourism-oct-dec1-2026",
+          "ireland-cso-inbound-tourism-oct-nov30-2026",
+          "eurostat-regional-heating-affordability-dec2-2026"
+        ],
+        "draftsCreated": 0
       }
     },
     "publicationEvidence": {
@@ -17896,8 +19413,63 @@
     }
   },
   "dailyUpdate": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "items": [
+      {
+        "label": "5/5 — HOLD / первоисточник",
+        "title": "41% арендодателей Англии намерены сократить портфель",
+        "source": "MHCLG — English Private Landlord Survey 2026",
+        "url": "https://www.gov.uk/government/statistics/english-private-landlord-survey-2026-main-report/english-private-landlord-survey-2026-main-report",
+        "priority": "urgent",
+        "signal": "MHCLG 03.12: 41% опрошенных прямых арендодателей намерены за два года сократить портфель или продать всё (31% в 2024); 23% намерены выйти полностью (16% в 2024); 14% фактически продали объект за прошедшие два года. Более 11 тыс. респондентов; выборка 2026 исключила депозиты, зарегистрированные агентами. Полевой этап до вступления Renters’ Rights Act в силу в мае 2026. Намерения не равны продажам и сокращению предложения.",
+        "action": "Отделить планы от фактических продаж; сравнить 41% и 14% с оговоркой о разных периодах/вопросах, раскрыть изменение выборки. Не приписывать весь эффект принятому закону. Официальный датированный индексированный текст прочитан 04.12; прямое открытие актуального оригинала/таблицы не подтвердилось. Адресный поиск II.biz и сохранённый архив не выявили точного дубля; полные актуальные архивы/CMS недоступны. HOLD до прямого первоисточника, сверки CMS и независимого МИЧ.",
+        "status": "hold_verify",
+        "reviewStatus": "review_pending"
+      },
+      {
+        "label": "5/5 — HOLD / первоисточник",
+        "title": "Жильё Австралии потеряло A$397 млрд стоимости за квартал",
+        "source": "Australian Bureau of Statistics — Total Value of Dwellings",
+        "url": "https://www.abs.gov.au/media-centre/media-releases/value-dwellings-falls-32-september-quarter",
+        "priority": "urgent",
+        "signal": "ABS 01.12: в III квартале 2026 стоимость жилищного фонда снизилась на A$397 млрд (−3,2%) до A$12,1555 трлн, максимальный квартальный спад с начала ряда в сентябре 2011. Средняя стоимость жилья A$1 050 200 (−A$39 400), число жилых единиц +54 600 до 11 574 400. Новый Южный Уэльс: стоимость фонда −A$172 млрд; общая стоимость +1,5% г/г. Предварительные оценки, включают землю; это переоценка запаса, не объём сделок.",
+        "action": "Самостоятельный официальный выпуск по стоимости всего фонда, а не повтор ноябрьского обзора цен #9079; перед выпуском проверить его полный текст. Сравнить среднюю оценочную стоимость по штатам. Официальный датированный индексированный текст прочитан 04.12; прямое открытие актуального оригинала/таблицы не подтвердилось. Адресный поиск II.biz и сохранённый архив не выявили точного дубля; полные актуальные архивы/CMS недоступны. HOLD до прямого первоисточника, сверки CMS и независимого МИЧ.",
+        "status": "hold_verify",
+        "reviewStatus": "review_pending"
+      },
+      {
+        "label": "4/5 — HOLD / первоисточник",
+        "title": "Мальта приняла более 4 млн туристических поездок за десять месяцев",
+        "source": "NSO Malta — Inbound Tourism: October 2026 (NR 221/2026)",
+        "url": "https://nso.gov.mt/inbound-tourism-october-2026/",
+        "priority": "high",
+        "signal": "NSO 01.12: январь–октябрь 4 044 124 въездных туристических поездки (+15,8% г/г), 24,2 млн ночёвок (+9,4%), €3,917 млрд расходов (+13%); расходы на поездку снизились с €993 до €969. Октябрь 444 631 поездка (+6,6%), 2,764 млн ночёвок (+7,8%), €466,5 млн (+6,6%); 86,4% ночёвок в платном размещении. Поездки не уникальные люди; платное размещение не только отели.",
+        "action": "Страновой туристический пробел: октябрьский релиз отдельный от материала о разрешениях и старого обзора туристической нагрузки. Сопоставить темпы роста поездок, ночёвок и расходов. Официальный датированный индексированный текст прочитан 04.12; прямое открытие актуального оригинала/таблицы не подтвердилось. Адресный поиск II.biz и сохранённый архив не выявили точного дубля; полные актуальные архивы/CMS недоступны. HOLD до прямого первоисточника, сверки CMS и независимого МИЧ.",
+        "status": "hold_verify",
+        "reviewStatus": "review_pending"
+      },
+      {
+        "label": "4/5 — HOLD / первоисточник",
+        "title": "В Ирландию приехало больше туристов, но их траты упали",
+        "source": "CSO Ireland — Inbound Tourism October 2026",
+        "url": "https://www.cso.ie/en/releasesandpublications/ep/p-ibt/inboundtourismoctober2026/",
+        "priority": "high",
+        "signal": "CSO 30.11: октябрь 607 600 иностранных гостей с ночёвкой (+7% г/г), 3,8565 млн ночей (−4%), €519,1 млн расходов без билетов (−2%); средняя длительность 6,3 против 7,1 ночи; средний расход €854 против €929. 305 100 (50%) назвали гостиницу основным типом размещения. Январь–октябрь €5,2 млрд (+10%). Опрос выезжающих пассажиров, не гостиничная выручка/загрузка; не охватывает жителей Северной Ирландии и выезд через её порты.",
+        "action": "Показать расхождение роста гостей и снижения ночёвок/расходов, распределение по размещению. Уточнить связь с гостиничным бизнесом без подмены показателей. Официальный датированный индексированный текст прочитан 04.12; прямое открытие актуального оригинала/таблицы не подтвердилось. Адресный поиск II.biz и сохранённый архив не выявили точного дубля; полные актуальные архивы/CMS недоступны. HOLD до прямого первоисточника, сверки CMS и независимого МИЧ.",
+        "status": "hold_verify",
+        "reviewStatus": "review_pending"
+      },
+      {
+        "label": "4/5 — HOLD / первоисточник",
+        "title": "В каких регионах ЕС жители не могут позволить себе отопление",
+        "source": "Eurostat — Where in the EU do people struggle to afford heating?",
+        "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261202-1",
+        "priority": "high",
+        "signal": "Eurostat 02.12: в 2025 году 8,8% населения ЕС проживали в домохозяйствах, не способных достаточно обогревать жильё. В 21 регионе NUTS2 показатель не ниже 17,5%: Испания 7, Греция 5, Португалия и Болгария по 3, Италия 2, Литва 1. Максимум: Западная Греция 30,4%, Ионические острова 25,8%. В 21 регионе менее 2,5%. Это обследование доступности тепла, не прямые счета или тарифы.",
+        "action": "Региональное сравнение расходов на содержание жилья и доступности тепла. Не считать средний показатель тарифом, доходностью недвижимости или страновым покрытием. Официальный датированный индексированный текст прочитан 04.12; прямое открытие актуального оригинала/таблицы не подтвердилось. Адресный поиск II.biz и сохранённый архив не выявили точного дубля; полные актуальные архивы/CMS недоступны. HOLD до прямого первоисточника, сверки CMS и независимого МИЧ.",
+        "status": "hold_verify",
+        "reviewStatus": "review_pending"
+      },
       {
         "label": "5/5 — 24 часа",
         "title": "Испания получила €13,144 млрд туристических расходов в октябре",
@@ -18463,8 +20035,350 @@
         "action": "Получить полный оригинальный выпуск, затем писать."
       }
     ],
-    "previousDate": "2026-11-30",
+    "previousDate": "2026-12-03",
     "previousItems": [
+      {
+        "label": "5/5 — 24 часа",
+        "title": "Испания получила €13,144 млрд туристических расходов в октябре",
+        "source": "INE — EGATUR / FRONTUR",
+        "url": "https://www.ine.es/dyngs/Prensa/EGATUR1026.htm",
+        "priority": "urgent",
+        "signal": "INE 02.12, предварительно: €13,144 млрд (+2,7% г/г), €207 в день (+2,5%), €1 388 за поездку (+0,3%); 9 471 118 прибытий (+2,34%). Январь–октябрь €127,524 млрд (+7,5%). Расходы гостей отелей 66,2% всех расходов, не выручка отелей. Адресный поиск дублей без подтверждения; сверить CMS.",
+        "action": "Новый материал или обновление только после CMS-сверки.",
+        "status": "new_candidate"
+      },
+      {
+        "label": "5/5 — 24 часа",
+        "title": "Великобритания повысила финансовый порог для студенческих виз",
+        "source": "Home Office / GOV.UK",
+        "url": "https://www.gov.uk/student-visa/money",
+        "priority": "urgent",
+        "signal": "С 30.11: £1 570 в месяц в Лондоне и £1 203 вне Лондона (до 9 месяцев); £14 130 и £10 827 соответственно. GOV.UK и HC 584 открыты. Черновики RU/EN от 01.12; независимый МИЧ/CMS pending.",
+        "action": "Новый материал или обновление только после CMS-сверки.",
+        "status": "draft_ready",
+        "draftUrl": "https://docs.google.com/document/d/1u9QXoPNs_9IfCu-VnNFWdXl5ngwtYmibn3VkQJjpc8c/edit",
+        "reviewStatus": "review_pending"
+      },
+      {
+        "label": "4/5 — 24–48 часов",
+        "title": "Цены туристических апартаментов Испании выросли на 13,8%",
+        "source": "INE — EOAT",
+        "url": "https://www.ine.es/dyngs/Prensa/es/EOAT1026.htm",
+        "priority": "high",
+        "signal": "INE 01.12, предварительный октябрь: ночёвки вне отелей +4,4% г/г; в апартаментах +3,6%, кемпингах +4,8%, сельском размещении +9,7%. IPAP +13,8%, IPAC +5,2%, IPTR +2,4%. Отдельный угол от гостиничного RevPAR #9177; проверить CMS.",
+        "action": "Новый материал или обновление только после CMS-сверки.",
+        "status": "new_candidate"
+      },
+      {
+        "label": "4/5 — 24–48 часов",
+        "title": "ЕЦБ: европейцы готовы экономить на отпуске, но не отменять его",
+        "source": "ЕЦБ — Consumer Expectations Survey (July 2026)",
+        "url": "https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20261201~7701d71c22.en.html",
+        "priority": "high",
+        "signal": "ЕЦБ, 01.12: при гипотетическом удорожании отпуска на 5/10/20% экономили бы 35/43/60% участников с поездкой или бронью; при +20% отменили или отложили бы около 5%. По сравнению с 2023–25 снизилась доля перелётов и отелей. Опрос июля, гипотетические ответы, не фактические бронирования.",
+        "action": "Новый материал или обновление только после CMS-сверки.",
+        "status": "new_candidate"
+      },
+      {
+        "label": "4/5 — HOLD / первоисточник",
+        "title": "Рост цен на жильё в Великобритании остановился",
+        "source": "Nationwide HPI",
+        "url": "https://www.nationwide.co.uk/media/hpi/reports/annual-house-price-growth-stalls-in-november",
+        "priority": "high",
+        "signal": "В черновике от 01.12: годовая динамика 0%, средняя цена £273 104. Прямой релиз 03.12 недоступен. HOLD до оригинала, МИЧ и CMS.",
+        "action": "Не публиковать до открытия оригинала и МИЧ.",
+        "status": "hold_verify",
+        "draftUrl": "https://docs.google.com/document/d/1u9QXoPNs_9IfCu-VnNFWdXl5ngwtYmibn3VkQJjpc8c/edit",
+        "reviewStatus": "review_pending"
+      },
+      {
+        "label": "4/5 — HOLD / первоисточник",
+        "title": "Туристы потратили на Кипре €554 млн за сентябрь",
+        "source": "CYSTAT",
+        "url": "https://www.gov.cy/en/tourism/revenue-from-tourism-september-2026/",
+        "priority": "high",
+        "signal": "Черновик от 01.12: €554,1 млн, +10,8% г/г. Прямой первичный релиз недоступен 03.12. Отдельная статья о прибытиях #9245 уже опубликована; расходы — другой показатель. HOLD.",
+        "action": "Не публиковать до открытия оригинала и МИЧ.",
+        "status": "hold_verify",
+        "draftUrl": "https://docs.google.com/document/d/1u9QXoPNs_9IfCu-VnNFWdXl5ngwtYmibn3VkQJjpc8c/edit",
+        "reviewStatus": "review_pending"
+      },
+      {
+        "label": "4/5 — HOLD / первоисточник",
+        "title": "STR прогнозирует снижение RevPAR европейских отелей в 2027-м",
+        "source": "CoStar / STR, Tourism Economics",
+        "url": "https://www.costar.com/products/str-benchmark/resources/data-insights-blog/global-hotel-market-forecast-assumptions-q4",
+        "priority": "high",
+        "signal": "Черновик от 01.12: прогноз −0,2% по 31 рынку; прямой выпуск недоступен 03.12. CoStar News 02.12 подтверждает различия городов и курортов, но не заменяет оригинал прогноза. HOLD.",
+        "action": "Не публиковать до открытия оригинала и МИЧ.",
+        "status": "hold_verify",
+        "draftUrl": "https://docs.google.com/document/d/1u9QXoPNs_9IfCu-VnNFWdXl5ngwtYmibn3VkQJjpc8c/edit",
+        "reviewStatus": "review_pending"
+      },
+      {
+        "label": "4/5 — HOLD / первоисточник",
+        "title": "Номерной фонд Исландии растёт быстрее гостиничного спроса",
+        "source": "Statistics Iceland",
+        "url": "https://old.statice.is/publications/news-archive/tourism/overnight-stays-in-october-2026/",
+        "priority": "high",
+        "signal": "Черновик от 01.12: номера +4,1%, ночёвки +1,0%, загрузка юга 78,2% и столицы 76,1%. Прямой релиз 03.12 недоступен. HOLD; #9233 относится к рынку жилья, не отелям. Инфоповод на день старше нового окна.",
+        "action": "Не публиковать до открытия оригинала и МИЧ.",
+        "status": "hold_verify",
+        "draftUrl": "https://docs.google.com/document/d/1u9QXoPNs_9IfCu-VnNFWdXl5ngwtYmibn3VkQJjpc8c/edit",
+        "reviewStatus": "review_pending"
+      },
+      {
+        "label": "2/5 — наблюдать",
+        "title": "Eurostat: новые ряды разрешений на стройку и туристических ночёвок",
+        "source": "Eurostat release calendar",
+        "url": "https://ec.europa.eu/eurostat/news/release-calendar?theme=4",
+        "priority": "medium",
+        "signal": "Календарь указывает 01.12 обновление разрешений (август) и ночёвок (сентябрь). Цифры не извлечены из нового ряда; не использовать данные II квартала как свежие.",
+        "action": "Открыть обновлённый ряд, проверить период и дубли.",
+        "status": "watch"
+      },
+      {
+        "label": "УЖЕ ОПУБЛИКОВАНО",
+        "title": "Иностранцы обеспечивают 87% безналичных расходов в отелях Грузии",
+        "source": "International Investment",
+        "url": "https://internationalinvestment.biz/en/business/9253-foreigners-hotel-spending-georgia-restaurant-growth.html",
+        "priority": "medium",
+        "signal": "Статья 03.12; TBC Capital, выборка транзакций через TBC Bank.",
+        "action": "Не дублировать. Новая публикация только при отдельном инфоповоде; действующий URL сохранять.",
+        "status": "covered",
+        "articleId": "9253"
+      },
+      {
+        "label": "УЖЕ ОПУБЛИКОВАНО",
+        "title": "Иностранные инвестиции в Казахстане сокращаются",
+        "source": "International Investment",
+        "url": "https://internationalinvestment.biz/en/investments/9249-foreign-investment-in-kazakhstan-declines.html",
+        "priority": "medium",
+        "signal": "Опубликовано 02.12; валовые и чистые ПИИ различать.",
+        "action": "Не дублировать. Новая публикация только при отдельном инфоповоде; действующий URL сохранять.",
+        "status": "covered",
+        "articleId": "9249"
+      },
+      {
+        "label": "УЖЕ ОПУБЛИКОВАНО",
+        "title": "Словакия установила рекорд по числу гостей",
+        "source": "International Investment",
+        "url": "https://internationalinvestment.biz/en/tourism/9246-slovakias-accommodation-sector-sets-september-guest-record.html",
+        "priority": "medium",
+        "signal": "Почти 604 тыс. гостей размещения в сентябре, +7%; опубликовано 02.12.",
+        "action": "Не дублировать. Новая публикация только при отдельном инфоповоде; действующий URL сохранять.",
+        "status": "covered",
+        "articleId": "9246"
+      },
+      {
+        "label": "УЖЕ ОПУБЛИКОВАНО",
+        "title": "Кипр потерял 5,6% туристов за десять месяцев",
+        "source": "International Investment",
+        "url": "https://internationalinvestment.biz/en/tourism/9245-cyprus-tourist-arrivals-fall-56-in-first-ten-months.html",
+        "priority": "medium",
+        "signal": "CYSTAT: 3,91 млн прибытий за 10 месяцев, −5,6%; опубликовано 02.12.",
+        "action": "Не дублировать. Новая публикация только при отдельном инфоповоде; действующий URL сохранять.",
+        "status": "covered",
+        "articleId": "9245"
+      },
+      {
+        "label": "УЖЕ ОПУБЛИКОВАНО",
+        "title": "Вторичное жильё подешевело в 99 из 100 городов Китая",
+        "source": "International Investment",
+        "url": "https://internationalinvestment.biz/real-estate/9244-vtorichnoe-zhile-podeshevelo-v-99-iz-100-gorodov-kitaja.html",
+        "priority": "medium",
+        "signal": "Индекс цен предложения China Index Academy; опубликовано 02.12.",
+        "action": "Не дублировать. Новая публикация только при отдельном инфоповоде; действующий URL сохранять.",
+        "status": "covered",
+        "articleId": "9244"
+      },
+      {
+        "label": "УЖЕ ОПУБЛИКОВАНО",
+        "title": "В Тбилиси построят новые мосты, дороги и третью линию метро",
+        "source": "International Investment",
+        "url": "https://internationalinvestment.biz/en/investments/9243-tbilisi-transport-infrastructure-bridges-roads-metro.html",
+        "priority": "medium",
+        "signal": "Статья 01.12; планы, не завершённые проекты.",
+        "action": "Не дублировать. Новая публикация только при отдельном инфоповоде; действующий URL сохранять.",
+        "status": "covered",
+        "articleId": "9243"
+      },
+      {
+        "label": "УЖЕ ОПУБЛИКОВАНО",
+        "title": "Грузия упростит лицензирование иностранных банков",
+        "source": "International Investment",
+        "url": "https://internationalinvestment.biz/business/9242-gruziya-uproshchaet-licenzirovanie-inostrannyh-bankov.html",
+        "priority": "medium",
+        "signal": "Статья 01.12; поправки прошли второе чтение, не вступивший в силу закон.",
+        "action": "Не дублировать. Новая публикация только при отдельном инфоповоде; действующий URL сохранять.",
+        "status": "covered",
+        "articleId": "9242"
+      },
+      {
+        "label": "УЖЕ ОПУБЛИКОВАНО",
+        "title": "Рынок недвижимости Дубая: от ажиотажа к стабилизации",
+        "source": "International Investment",
+        "url": "https://internationalinvestment.biz/en/real-estate/9241-dubais-real-estate-market-from-boom-to-stabilisation.html",
+        "priority": "medium",
+        "signal": "Опубликовано 01.12; региональный обзор Дубая.",
+        "action": "Не дублировать. Новая публикация только при отдельном инфоповоде; действующий URL сохранять.",
+        "status": "covered",
+        "articleId": "9241"
+      },
+      {
+        "label": "УЖЕ ОПУБЛИКОВАНО",
+        "title": "Продажи новостроек Киева упали в 10 раз",
+        "source": "International Investment",
+        "url": "https://internationalinvestment.biz/en/real-estate/9240-kyiv-new-build-home-sales-fall-by-90.html",
+        "priority": "medium",
+        "signal": "Статья 01.12; снижение стоимости сделок к среднемесячному уровню 2021, не годовое число сделок.",
+        "action": "Не дублировать. Новая публикация только при отдельном инфоповоде; действующий URL сохранять.",
+        "status": "covered",
+        "articleId": "9240"
+      },
+      {
+        "label": "УЖЕ ОПУБЛИКОВАНО",
+        "title": "Эстония закрыла границу с Россией",
+        "source": "International Investment",
+        "url": "https://internationalinvestment.biz/en/news/9239-estonia-closes-its-border-with-russia.html",
+        "priority": "medium",
+        "signal": "Опубликовано 01.12; статус транспортных ограничений проверять по официальным источникам перед обновлением.",
+        "action": "Не дублировать. Новая публикация только при отдельном инфоповоде; действующий URL сохранять.",
+        "status": "covered",
+        "articleId": "9239"
+      },
+      {
+        "label": "УЖЕ ОПУБЛИКОВАНО",
+        "title": "Вьетнам меняет правила посуточной аренды квартир",
+        "source": "International Investment",
+        "url": "https://internationalinvestment.biz/en/real-estate/9238-vietnam-changes-short-term-apartment-rental-rules.html",
+        "priority": "medium",
+        "signal": "Статья 02.12: изменения в законодательстве ожидаются с 01.07.2027; детальный порядок ещё требуется сверить.",
+        "action": "Не дублировать. Новая публикация только при отдельном инфоповоде; действующий URL сохранять.",
+        "status": "covered",
+        "articleId": "9238"
+      },
+      {
+        "label": "УЖЕ ОПУБЛИКОВАНО",
+        "title": "В аэропорту Телави начали строить новый терминал",
+        "source": "International Investment",
+        "url": "https://internationalinvestment.biz/en/business/9236-telavi-airport-new-terminal-construction.html",
+        "priority": "medium",
+        "signal": "Статья 30.11, проект свыше GEL 13,7 млн; отслеживать этапы.",
+        "action": "Не дублировать. Новая публикация только при отдельном инфоповоде; действующий URL сохранять.",
+        "status": "covered",
+        "articleId": "9236"
+      },
+      {
+        "label": "УЖЕ ОПУБЛИКОВАНО",
+        "title": "Расходы иностранцев в отелях Аджарии выросли на 59%",
+        "source": "International Investment",
+        "url": "https://internationalinvestment.biz/en/business/9235-adjara-tourist-hotel-spending-surges-restaurant-decline.html",
+        "priority": "medium",
+        "signal": "Опубликовано 30.11; TBC Capital, безналичные расходы, не выручка всего рынка.",
+        "action": "Не дублировать. Новая публикация только при отдельном инфоповоде; действующий URL сохранять.",
+        "status": "covered",
+        "articleId": "9235"
+      },
+      {
+        "label": "УЖЕ ОПУБЛИКОВАНО",
+        "title": "Продажи жилья в Исландии упали на 20%",
+        "source": "International Investment",
+        "url": "https://internationalinvestment.biz/en/real-estate/9233-icelandic-home-sales-fall-by-20.html",
+        "priority": "medium",
+        "signal": "Страновой обзор жилищного рынка; опубликовано 30.11. Отдельный гостиничный черновик не дублирует этот материал.",
+        "action": "Не дублировать. Новая публикация только при отдельном инфоповоде; действующий URL сохранять.",
+        "status": "covered",
+        "articleId": "9233"
+      },
+      {
+        "label": "УЖЕ ОПУБЛИКОВАНО",
+        "title": "Бренд повышает стоимость недвижимости на 44%",
+        "source": "International Investment",
+        "url": "https://internationalinvestment.biz/en/real-estate/9232-brands-increase-residential-property-values-by-44.html",
+        "priority": "medium",
+        "signal": "Глобальный обзор, не страновое покрытие; опубликовано 01.12.",
+        "action": "Не дублировать. Новая публикация только при отдельном инфоповоде; действующий URL сохранять.",
+        "status": "covered",
+        "articleId": "9232"
+      },
+      {
+        "label": "УЖЕ ОПУБЛИКОВАНО",
+        "title": "Румыния может отменить гражданство по корням",
+        "source": "International Investment",
+        "url": "https://internationalinvestment.biz/en/migration/9231-romania-may-abolish-citizenship-by-descent.html",
+        "priority": "medium",
+        "signal": "Законопроект L607/2026; окончательного решения нет. Статья 30.11.",
+        "action": "Не дублировать. Новая публикация только при отдельном инфоповоде; действующий URL сохранять.",
+        "status": "covered",
+        "articleId": "9231"
+      },
+      {
+        "label": "УЖЕ ОПУБЛИКОВАНО",
+        "title": "На Мальте одобрили на 37% меньше новых домов и квартир",
+        "source": "International Investment",
+        "url": "https://internationalinvestment.biz/en/real-estate/9226-malta-approves-37-fewer-new-homes-in-third-quarter.html",
+        "priority": "medium",
+        "signal": "NSO: 2 298 разрешённых жилых единиц, −37,4% г/г; опубликовано 01.12.",
+        "action": "Не дублировать. Новая публикация только при отдельном инфоповоде; действующий URL сохранять.",
+        "status": "covered",
+        "articleId": "9226"
+      },
+      {
+        "label": "УЖЕ ОПУБЛИКОВАНО",
+        "title": "Жильё в Финляндии подешевело на 1,9% в октябре",
+        "source": "International Investment",
+        "url": "https://internationalinvestment.biz/en/real-estate/9224-finnish-existing-home-prices-fall-19-in-october.html",
+        "priority": "medium",
+        "signal": "Цены старых квартир в жилищных компаниях −1,9% г/г; опубликовано 30.11.",
+        "action": "Не дублировать. Новая публикация только при отдельном инфоповоде; действующий URL сохранять.",
+        "status": "covered",
+        "articleId": "9224"
+      },
+      {
+        "label": "УЖЕ ОПУБЛИКОВАНО",
+        "title": "Рынок жилой недвижимости Тбилиси вырос в октябре",
+        "source": "International Investment",
+        "url": "https://internationalinvestment.biz/en/real-estate/9222-tbilisi-residential-real-estate-market-october-growth.html",
+        "priority": "medium",
+        "signal": "Colliers: 4 562 сделки, +10,9% г/г; статья 30.11.",
+        "action": "Не дублировать. Новая публикация только при отдельном инфоповоде; действующий URL сохранять.",
+        "status": "covered",
+        "articleId": "9222"
+      },
+      {
+        "label": "УЖЕ ОПУБЛИКОВАНО",
+        "title": "Расходы на внутренний туризм в Грузии выросли на 11,5%",
+        "source": "International Investment",
+        "url": "https://internationalinvestment.biz/en/tourism/9221-domestic-tourism-spending-growth-georgia-q3.html",
+        "priority": "medium",
+        "signal": "Geostat, среднемесячные расходы III квартала GEL 445,4 млн; статья 01.12.",
+        "action": "Не дублировать. Новая публикация только при отдельном инфоповоде; действующий URL сохранять.",
+        "status": "covered",
+        "articleId": "9221"
+      },
+      {
+        "label": "УЖЕ ОПУБЛИКОВАНО",
+        "title": "Португалия одобрила отмену налоговой льготы на аренду",
+        "source": "International Investment",
+        "url": "https://internationalinvestment.biz/en/real-estate/9220-portugal-approves-an-end-to-its-10-rental-tax-relief.html",
+        "priority": "medium",
+        "signal": "Бюджет принят парламентом 24.11; поправка 1852C, доходы с 01.01.2027; финальный опубликованный закон требует отдельной сверки. Статья 02.12.",
+        "action": "Не дублировать. Новая публикация только при отдельном инфоповоде; действующий URL сохранять.",
+        "status": "covered",
+        "articleId": "9220"
+      },
+      {
+        "label": "УЖЕ ОПУБЛИКОВАНО",
+        "title": "Туризм принёс Португалии €24,3 млрд за девять месяцев",
+        "source": "International Investment",
+        "url": "https://internationalinvestment.biz/en/tourism/9218-portugal-earns-243-billion-from-tourism-in-nine-months.html",
+        "priority": "medium",
+        "signal": "TravelBI: €24,3 млрд за январь–сентябрь; опубликовано 30.11.",
+        "action": "Не дублировать. Новая публикация только при отдельном инфоповоде; действующий URL сохранять.",
+        "status": "covered",
+        "articleId": "9218"
+      },
       {
         "label": "3/5 — сверить таблицы и CMS",
         "title": "Eurostat: в каждой шестой области ЕС более 40% ночёвок за два месяца",
