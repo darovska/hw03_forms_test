@@ -9263,7 +9263,7 @@
     }
   },
   "coverageMonitoring": {
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-09",
     "auditWindowDays": 90,
     "freshnessRules": {
       "freshMaxDays": 14,
@@ -9288,6 +9288,45 @@
       "Не предлагать материал только ради частоты публикаций, если существенного обновления рынка нет."
     ],
     "gaps": [
+      {
+        "country": "Грузия",
+        "lastUpdate": "2026-12-07",
+        "priority": "urgent",
+        "reason": "Новый релиз GeoStat 09.12: $425,9 млн ПИИ, −23,7% г/г; недвижимость $122,8 млн. Новый инфоповод при свежем покрытии; проверить первичную таблицу и CMS.",
+        "topics": [
+          {
+            "name": "Недвижимость",
+            "lastPublished": "2026-12-07",
+            "lastUrl": "https://internationalinvestment.biz/en/real-estate/9282-construction-costs-rise-by-6-percent-in-october.html",
+            "status": "fresh",
+            "coverageStatus": "fresh",
+            "sourceUrl": "https://www.geostat.ge/index.php/en/single-news/3924/foreign-direct-investments-q3-2026",
+            "signalAt": "2026-12-09",
+            "editorialStatus": "hold_verify",
+            "editorialScore": 5,
+            "publicationConfirmed": false
+          },
+          {
+            "name": "Инвестиции",
+            "lastPublished": "2026-12-07",
+            "lastUrl": "https://internationalinvestment.biz/en/business/9288-pasanauri-bypass-bridges-tunnels-georgia-construction.html",
+            "status": "fresh",
+            "coverageStatus": "fresh",
+            "sourceUrl": "https://www.geostat.ge/index.php/en/single-news/3924/foreign-direct-investments-q3-2026",
+            "signalAt": "2026-12-09",
+            "editorialStatus": "hold_verify",
+            "editorialScore": 5,
+            "publicationConfirmed": false
+          }
+        ],
+        "signalAt": "2026-12-09",
+        "sourceUrl": "https://www.geostat.ge/index.php/en/single-news/3924/foreign-direct-investments-q3-2026",
+        "decision": "hold",
+        "editorialStatus": "hold_verify",
+        "editorialTitle": "ПИИ в Грузию снизились на 23,7%; недвижимость привлекла $122,8 млн",
+        "editorialScore": 5,
+        "publicationConfirmed": false
+      },
       {
         "country": "Финляндия",
         "lastUpdate": "2026-11-30",
@@ -12686,7 +12725,21 @@
               }
             ],
             "coverageCheckedAt": "2026-12-08",
-            "publicationConfirmed": true
+            "publicationConfirmed": true,
+            "editorialSignal": {
+              "signalAt": "2026-12-09",
+              "title": "ПИИ в Грузию снизились на 23,7%; недвижимость привлекла $122,8 млн",
+              "sourceUrl": "https://www.geostat.ge/index.php/en/single-news/3924/foreign-direct-investments-q3-2026",
+              "editorialStatus": "hold_verify",
+              "editorialScore": 5,
+              "publicationConfirmed": false,
+              "editorialNote": "Официальная датированная страница GeoStat подтверждает релиз; цифры сверены с 1TV и BM.GE. Прямой файл первичной таблицы не проверен. CMS недоступна, перед публикацией проверить дубли. Предварительные данные III квартала 2026.",
+              "seoIntent": [
+                "ПИИ Грузия 2026",
+                "инвестиции в недвижимость Грузии",
+                "Georgia FDI Q3 2026"
+              ]
+            }
           },
           {
             "name": "Инвестиции",
@@ -12773,7 +12826,21 @@
             ],
             "needsPublicationDateCheck": true,
             "coverageCheckedAt": "2026-12-08",
-            "publicationConfirmed": true
+            "publicationConfirmed": true,
+            "editorialSignal": {
+              "signalAt": "2026-12-09",
+              "title": "ПИИ в Грузию снизились на 23,7%; недвижимость привлекла $122,8 млн",
+              "sourceUrl": "https://www.geostat.ge/index.php/en/single-news/3924/foreign-direct-investments-q3-2026",
+              "editorialStatus": "hold_verify",
+              "editorialScore": 5,
+              "publicationConfirmed": false,
+              "editorialNote": "Официальная датированная страница GeoStat подтверждает релиз; цифры сверены с 1TV и BM.GE. Прямой файл первичной таблицы не проверен. CMS недоступна, перед публикацией проверить дубли. Предварительные данные III квартала 2026.",
+              "seoIntent": [
+                "ПИИ Грузия 2026",
+                "инвестиции в недвижимость Грузии",
+                "Georgia FDI Q3 2026"
+              ]
+            }
           },
           {
             "name": "Туризм",
@@ -17247,7 +17314,7 @@
       "uniqueArticleIds": 588,
       "countryScopedArticles": 426,
       "partialCrossCountryArticles": 75,
-      "limitations": "90+ day baseline retained from dated archive scans; 15–16 Nov increment verified directly in EN/RU. Absence from indexed search alone is not treated as proof of no historical coverage. | 25 Nov: reviewed country signals and compared 134 radar cards; direct incremental archives unavailable/stale, so lastPublished and all historical coverage statuses remain unchanged. Country-specific archive labels require recheck for #9048 (Vienna/Italy), #8965 and #8949 (Israel, multi-country classifications); no speculative correction. | 25 Nov second pack: four primary-source drafts verified and Poland held on secondary reports; no newly published CMS articles inferred. | 25 Nov: reconciled archive IDs #9048, #9070, #8997, #8965, #8949; additional observed URLs/titles from user-provided links and Metrica PDF separately marked, exact dates unavailable. Direct dated archives and sitemap unavailable. | 26 Nov: targeted reconciliation of 11 article IDs by indexed public text and explicit dates; direct date archives blocked. Armenia #9116 foreign-buyer thematic classification confirmed by editor; separate exact regulation article not verified. Other historical statuses retain audit basis. | 26 Nov targeted new signals: UK migration and Spain mortgage drafts, Finland lodging HOLD. Publication dates and archive baseline unchanged; full CMS unavailable. Finland residence permit indexed headline suggests newer coverage; canonical article not verified. | 30 Nov: 27 targeted article IDs verified by dated indexed site pages through 29 Nov; 8 social-linked URLs pending full article. Full dated archive remains through 17 Nov. No draft counted. | 03.12.2026: Адресная инкрементальная сверка 30.11–03.12; прямые дневные архивы 01–02.12 недоступны. Сохранён полный исторический baseline 10.08–17.11 и предыдущие сверки; текущий аудит НЕ полный повторный 90-дневный обход. KA/HE не обновлялись. Последняя дата публикации подтверждена в индексированном тексте; черновики не считаются публикациями. | 04.12: адресная проверка пяти новых сигналов; матрица публикаций и прошлый архив сохранены без изменения. Полный аудит и CMS не выполнялись. | 07.12.2026: Адресная сверка индексированных датированных страниц 03–05.12; 06–07.12 не подтверждены текущим архивом. Прямые RU/EN дневные архивы и актуальная главная недоступны или устарели; одна KA-публикация подтверждена отдельно. Полный baseline 10.08–17.11 и прежние сверки сохранены. Не новый сплошной 90-дневный обход; непроверенные статусы не переопределены. | 08.12: Адресная сверка: 4 датированных EN-публикации 07.12; обновление #8910 не новое ID. Точные дубли карточек Iceland hotels и Cyprus permits сняты. 08.12 новые публикации не подтверждены поиском; это не доказательство отсутствия публикаций. Полный baseline и прежние сверки сохранены. Не сплошной 90-дневный аудит.",
+      "limitations": "90+ day baseline retained from dated archive scans; 15–16 Nov increment verified directly in EN/RU. Absence from indexed search alone is not treated as proof of no historical coverage. | 25 Nov: reviewed country signals and compared 134 radar cards; direct incremental archives unavailable/stale, so lastPublished and all historical coverage statuses remain unchanged. Country-specific archive labels require recheck for #9048 (Vienna/Italy), #8965 and #8949 (Israel, multi-country classifications); no speculative correction. | 25 Nov second pack: four primary-source drafts verified and Poland held on secondary reports; no newly published CMS articles inferred. | 25 Nov: reconciled archive IDs #9048, #9070, #8997, #8965, #8949; additional observed URLs/titles from user-provided links and Metrica PDF separately marked, exact dates unavailable. Direct dated archives and sitemap unavailable. | 26 Nov: targeted reconciliation of 11 article IDs by indexed public text and explicit dates; direct date archives blocked. Armenia #9116 foreign-buyer thematic classification confirmed by editor; separate exact regulation article not verified. Other historical statuses retain audit basis. | 26 Nov targeted new signals: UK migration and Spain mortgage drafts, Finland lodging HOLD. Publication dates and archive baseline unchanged; full CMS unavailable. Finland residence permit indexed headline suggests newer coverage; canonical article not verified. | 30 Nov: 27 targeted article IDs verified by dated indexed site pages through 29 Nov; 8 social-linked URLs pending full article. Full dated archive remains through 17 Nov. No draft counted. | 03.12.2026: Адресная инкрементальная сверка 30.11–03.12; прямые дневные архивы 01–02.12 недоступны. Сохранён полный исторический baseline 10.08–17.11 и предыдущие сверки; текущий аудит НЕ полный повторный 90-дневный обход. KA/HE не обновлялись. Последняя дата публикации подтверждена в индексированном тексте; черновики не считаются публикациями. | 04.12: адресная проверка пяти новых сигналов; матрица публикаций и прошлый архив сохранены без изменения. Полный аудит и CMS не выполнялись. | 07.12.2026: Адресная сверка индексированных датированных страниц 03–05.12; 06–07.12 не подтверждены текущим архивом. Прямые RU/EN дневные архивы и актуальная главная недоступны или устарели; одна KA-публикация подтверждена отдельно. Полный baseline 10.08–17.11 и прежние сверки сохранены. Не новый сплошной 90-дневный обход; непроверенные статусы не переопределены. | 08.12: Адресная сверка: 4 датированных EN-публикации 07.12; обновление #8910 не новое ID. Точные дубли карточек Iceland hotels и Cyprus permits сняты. 08.12 новые публикации не подтверждены поиском; это не доказательство отсутствия публикаций. Полный baseline и прежние сверки сохранены. Не сплошной 90-дневный аудит. | 09.12: адресная проверка RU/EN главных страниц выявила устаревшие снимки августа; поиск публикаций 08–09.12 не дал подтвержденных результатов. Даты и исторические статусы матрицы сохранены. Новый сигнал GeoStat 09.12 добавлен отдельно; первичная таблица и CMS не проверены. Не полный 90-дневный аудит.",
       "seoDataStatus": "GSC/GA4 last-good historical; Yandex Metrica PDF through 25 Nov, partial day; not Webmaster click/position data.",
       "corrections": [
         {
@@ -17279,8 +17346,8 @@
         "ru"
       ],
       "kaHeThrough": "2026-11-08",
-      "signalReviewAt": "2026-12-08",
-      "signalReviewWindow": "2026-12-02/2026-12-08",
+      "signalReviewAt": "2026-12-09",
+      "signalReviewWindow": "2026-12-03/2026-12-09",
       "incrementalArchiveAttempt": {
         "attemptedAt": "2026-11-25",
         "window": "2026-11-18/2026-11-25",
@@ -17371,23 +17438,13 @@
         "note": "Адресная сверка: 4 датированных EN-публикации 07.12; обновление #8910 не новое ID. Точные дубли карточек Iceland hotels и Cyprus permits сняты. 08.12 новые публикации не подтверждены поиском; это не доказательство отсутствия публикаций. Полный baseline и прежние сверки сохранены. Не сплошной 90-дневный аудит."
       },
       "latestEditorialSignalAudit": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-09",
         "countries": [
-          "Великобритания",
-          "Австралия",
-          "Мальта",
-          "Ирландия",
-          "ЕС"
+          "Грузия"
         ],
-        "articleIds": [
-          "england-landlord-survey-2026-dec3",
-          "australia-abs-dwelling-value-q3-dec1-2026",
-          "malta-nso-inbound-tourism-oct-dec1-2026",
-          "ireland-cso-inbound-tourism-oct-nov30-2026",
-          "eurostat-regional-heating-affordability-dec2-2026"
-        ],
+        "articleIds": [],
         "publicationAuditChanged": false,
-        "note": "Официальный датированный индексированный текст прочитан 04.12; прямое открытие актуального оригинала/таблицы не подтвердилось. Адресный поиск II.biz и сохранённый архив не выявили точного дубля; полные актуальные архивы/CMS недоступны. HOLD до прямого первоисточника, сверки CMS и независимого МИЧ."
+        "note": "Официальная датированная страница GeoStat подтверждает релиз; цифры сверены с 1TV и BM.GE. Прямой файл первичной таблицы не проверен. CMS недоступна, перед публикацией проверить дубли. Предварительные данные III квартала 2026."
       },
       "priorTargetedReconciliations": [
         {
@@ -18239,7 +18296,7 @@
       "gscLastMeasured": "10.10.2026",
       "ga4LastMeasured": "12.10.2026",
       "seoMetricsSource": "archive-only first-party snapshot; not current",
-      "sitePublicationsAudit": "Сверка 08.12: 4 ID, 4 вариантов, последняя дата 07.12; +1 обновлённый evergreen."
+      "sitePublicationsAudit": "09.12: актуальные RU/EN архивы недоступны; последняя подтвержденная дата 07.12, исторические статусы сохранены."
     },
     "gapHistory": [
       {
