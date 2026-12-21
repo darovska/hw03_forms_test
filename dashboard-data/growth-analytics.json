@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "refreshed_at": "2026-11-30",
-  "data_through": "2026-11-29",
+  "refreshed_at": "2026-12-21",
+  "data_through": "2026-12-17",
   "provenance": {
     "sheet_url": "https://docs.google.com/spreadsheets/d/1muqgWqpVMpyKBxs0Cu6UoPMSq1h5xybKEdrYzNJWD-4/edit",
     "source_status": {
@@ -9,7 +9,7 @@
       "ga4": "last_good_2026-10-12; GSC Wizard subscription_required 2026-11-30",
       "gsc": "last_good_2026-10-10; GSC Wizard subscription_required 2026-11-30",
       "yandex_webmaster": "last_good_2026-09-24",
-      "yandex_metrica_pdf": "PDF snapshots through 2026-11-25 (partial current day); previous snapshots retained; daily subset only",
+      "yandex_metrica_pdf": "PDF 18.11–17.12.2026 (30 days, final day may be partial); 7/90-day snapshots remain through 25.11; daily history unchanged.",
       "yandex_search_phrases_pdf": "PDF 2026-11-25, known phrases only; not Webmaster clicks",
       "editorial": "addressed dated RU/EN publications checked 2026-11-30 through 2026-11-29; full archive baseline 2026-11-17"
     },
@@ -23,7 +23,7 @@
       "LinkedIn and instagram.com are site referrers, not owned-channel metrics without account exports",
       "Yandex Metrica PDF has 7/30/90 aggregate snapshots only; never interpolate daily views/visitors from screenshot graphs"
     ],
-    "last_review": "2026-11-30",
+    "last_review": "2026-12-21",
     "reconciliation": {
       "checked": "2026-11-30",
       "window": "2026-11-16/2026-11-29",
@@ -3836,6 +3836,20 @@
       "Сверка сайта 30.11: 27 ID, 30 новых языковых версий, 27 уникальных ячеек обновлено; 6 трендов уже опубликованы. Последняя подтверждённая дата статьи 29.11; 8 ссылок ожидают подтверждения. Полный архив RU/EN по 17.11, KA/HE по 08.11.",
       "Пересверено 14 дней и 64 постов Metricool Evolution + Feed Posts, 12 ранее сохранённых значений уточнены; 5 новых дней. Сравнение недель использует уточнённые данные.",
       "Не дублировать опубликованные новости; проверять 8 неподтверждённых URL и первичные источники новых сигналов; восстановить GSC/GA4, получить выгрузки Метрики и Вебмастера; тестировать CTA и UTM, отслеживать link clicks."
+    ],
+    [
+      "2026-12-14",
+      "2026-12-20",
+      "Аудит 21.12, неделя 14–20.12: отдельного измерения за неделю нет. Данные исключительно за 30 дней 18.11–17.12. Метрика 18.11–17.12: просмотры ≈30,3 тыс. (+11,98%), визиты ≈22,4 тыс. (+19,18%), посетители ≈21,4 тыс. (+21,26%). Сравнения из PDF.",
+      "GSC/GA4 last-good 10.10/12.10; Webmaster 24.09; новых измерений запросов нет.",
+      "1 076 визитов из соцсетей за месяц, не нативный охват.",
+      "Новых нативных данных нет.",
+      "Новых AI referrals нет.",
+      "Метрика 18.11–17.12: просмотры ≈30,3 тыс. (+11,98%), визиты ≈22,4 тыс. (+19,18%), посетители ≈21,4 тыс. (+21,26%). Сравнения из PDF.",
+      "Время 51 с (−8,36%), глубина 1,35 (−6,04%), отказы 52,53% (+5,14% относительно сравнения отчёта).",
+      "Поиск 8 674 визита (~38,7%); прямые ≈10,8 тыс. (~48,2%); соцсети 1 076, рекомендации 824, переходы с сайтов 761. Всплеск 18.11 требует проверки; причина не установлена.",
+      "Добавлен месячный PDF; дневные и прежние недельные ряды сохранены. Аудит 21.12, неделя 14–20.12: отдельного измерения за неделю нет. Данные исключительно за 30 дней 18.11–17.12.",
+      "Запросить точные дни и страницы входа; проверить аномалию 18.11; проверить evergreen #1048 и #2651 после получения месячного топа; восстановить GSC/GA4 и Вебмастер; измерять UTM и вовлечённость."
     ]
   ],
   "ai_visibility": [
@@ -8274,8 +8288,8 @@
   ],
   "yandex_metrica_pdf": {
     "source": "Яндекс Метрика, счетчик 51465680, Page 335139 (internationalinvestment.biz)",
-    "received_date": "2026-11-25",
-    "scope": "100% sample; source charts are screenshots, NOT downloadable per-day records",
+    "received_date": "2026-12-21",
+    "scope": "100% sample; period snapshots from first-party PDFs; no complete numeric daily series; final day may be partial.",
     "snapshots": [
       {
         "start": "2026-11-03",
@@ -8492,6 +8506,98 @@
           "Панели URL повторяются в разных периодах; не использовать как независимые месячные рейтинги.",
           "Сводка по источникам: 61,0 тыс. визитов, 83,3 тыс. просмотров, 57,6 тыс. посетителей; детальный отчёт посещаемости даёт другие итоги. Не смешивать знаменатели."
         ]
+      },
+      {
+        "start": "2026-11-18",
+        "end": "2026-12-17",
+        "period_label": "30 дней · 18.11–17.12",
+        "views_rounded": 30300,
+        "visits_rounded": 22400,
+        "visitors_rounded": 21400,
+        "duration_seconds": 51,
+        "depth": 1.35,
+        "bounce_pct": 52.53,
+        "comparisons_pct": {
+          "views": 11.98,
+          "visits": 19.18,
+          "visitors": 21.26,
+          "duration": -8.36,
+          "depth": -6.04,
+          "bounce": 5.14
+        },
+        "sources": {
+          "search": 8674,
+          "direct_rounded": 10800,
+          "social": 1076,
+          "referral": 761,
+          "recommendations": 824
+        },
+        "behavior_panel": {
+          "scope": "Период отдельного виджета не подтверждён: почасовая ось. Не считать месячным рейтингом или сегментами месячной аудитории.",
+          "new_visitors": 570,
+          "returning_visitors": 29,
+          "top_url_views": [
+            [
+              "/real-estate/1048-9-kompaniy-so-vsego-mira-vystupili-na-zakry…",
+              81
+            ],
+            [
+              "/analytics/2651-indeks-iphone-v-kakih-stranah-mira-samye-dor…",
+              77
+            ],
+            [
+              "/ka/",
+              36
+            ],
+            [
+              "/",
+              33
+            ],
+            [
+              "/business/9344-denezhnye-perevody-v-gruziyu-noyabr-2026.ht…",
+              11
+            ],
+            [
+              "/ka/business/9345-65.html",
+              10
+            ],
+            [
+              "/ka/lastnews/",
+              10
+            ],
+            [
+              "/real-estate/",
+              10
+            ],
+            [
+              "/business/9349-zimnie-rasprodazhi-v-ispanii-v-2027-godu-daty…",
+              9
+            ],
+            [
+              "/ka/georgia/",
+              9
+            ]
+          ]
+        },
+        "quality_flags": [
+          "17.12 может быть неполным днём; 100% выборка, итоги с «тыс.» округлены.",
+          "Сравнения из PDF, не с перекрывающимся архивным окном 26.10–25.11.",
+          "Новые/вернувшиеся 570/29 не сопоставимы с итогом 21,4 тыс.; период виджета не подтверждён.",
+          "Стр. 3: таблицы заголовков и страниц входа не загрузились. Точные дневные значения не извлекались из линии."
+        ],
+        "provenance": {
+          "type": "first-party uploaded PDF",
+          "counter": 51465680,
+          "report": "Page 335139 (internationalinvestment.biz) — Обзо(2).pdf",
+          "pages": [
+            1,
+            2,
+            3
+          ],
+          "sample_pct": 100,
+          "processed_at": "2026-12-21",
+          "partial_day_possible": true
+        }
       }
     ],
     "daily_observations_partial": [
@@ -9251,5 +9357,103 @@
       "costar-canada-hotels-oct-nov19-2026"
     ],
     "source": "Датированная индексированная страница самого International Investment с полным текстом, заголовком и canonical URL; сверено 30.11.2026. Не проверка CMS или первичной статистики."
+  },
+  "latest_site_snapshot": {
+    "start": "2026-11-18",
+    "end": "2026-12-17",
+    "period_label": "30 дней · 18.11–17.12",
+    "views_rounded": 30300,
+    "visits_rounded": 22400,
+    "visitors_rounded": 21400,
+    "duration_seconds": 51,
+    "depth": 1.35,
+    "bounce_pct": 52.53,
+    "comparisons_pct": {
+      "views": 11.98,
+      "visits": 19.18,
+      "visitors": 21.26,
+      "duration": -8.36,
+      "depth": -6.04,
+      "bounce": 5.14
+    },
+    "sources": {
+      "search": 8674,
+      "direct_rounded": 10800,
+      "social": 1076,
+      "referral": 761,
+      "recommendations": 824
+    },
+    "behavior_panel": {
+      "scope": "Период отдельного виджета не подтверждён: почасовая ось. Не считать месячным рейтингом или сегментами месячной аудитории.",
+      "new_visitors": 570,
+      "returning_visitors": 29,
+      "top_url_views": [
+        [
+          "/real-estate/1048-9-kompaniy-so-vsego-mira-vystupili-na-zakry…",
+          81
+        ],
+        [
+          "/analytics/2651-indeks-iphone-v-kakih-stranah-mira-samye-dor…",
+          77
+        ],
+        [
+          "/ka/",
+          36
+        ],
+        [
+          "/",
+          33
+        ],
+        [
+          "/business/9344-denezhnye-perevody-v-gruziyu-noyabr-2026.ht…",
+          11
+        ],
+        [
+          "/ka/business/9345-65.html",
+          10
+        ],
+        [
+          "/ka/lastnews/",
+          10
+        ],
+        [
+          "/real-estate/",
+          10
+        ],
+        [
+          "/business/9349-zimnie-rasprodazhi-v-ispanii-v-2027-godu-daty…",
+          9
+        ],
+        [
+          "/ka/georgia/",
+          9
+        ]
+      ]
+    },
+    "quality_flags": [
+      "17.12 может быть неполным днём; 100% выборка, итоги с «тыс.» округлены.",
+      "Сравнения из PDF, не с перекрывающимся архивным окном 26.10–25.11.",
+      "Новые/вернувшиеся 570/29 не сопоставимы с итогом 21,4 тыс.; период виджета не подтверждён.",
+      "Стр. 3: таблицы заголовков и страниц входа не загрузились. Точные дневные значения не извлекались из линии."
+    ],
+    "provenance": {
+      "type": "first-party uploaded PDF",
+      "counter": 51465680,
+      "report": "Page 335139 (internationalinvestment.biz) — Обзо(2).pdf",
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "sample_pct": 100,
+      "processed_at": "2026-12-21",
+      "partial_day_possible": true
+    },
+    "analysis": {
+      "improved": "Метрика 18.11–17.12: просмотры ≈30,3 тыс. (+11,98%), визиты ≈22,4 тыс. (+19,18%), посетители ≈21,4 тыс. (+21,26%). Сравнения из PDF.",
+      "worsened": "Время 51 с (−8,36%), глубина 1,35 (−6,04%), отказы 52,53% (+5,14% относительно сравнения отчёта).",
+      "trend": "Поиск 8 674 визита (~38,7%); прямые ≈10,8 тыс. (~48,2%); соцсети 1 076, рекомендации 824, переходы с сайтов 761. Всплеск 18.11 требует проверки; причина не установлена.",
+      "focus": "Запросить точные дни и страницы входа; проверить аномалию 18.11; проверить evergreen #1048 и #2651 после получения месячного топа; восстановить GSC/GA4 и Вебмастер; измерять UTM и вовлечённость."
+    }
   }
 }
