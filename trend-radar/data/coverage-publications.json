@@ -15517,6 +15517,1654 @@
       ],
       "auditCorrection": "21.12.2026: RU full article and date verified directly; language alternate link observed, translation not separately reread; title is RU original.",
       "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "9406",
+      "date": "2026-12-24",
+      "title": "Accor планирует открыть TRIBE в бывшем отеле Kyjev",
+      "url": "https://internationalinvestment.biz/tourism/9406-accor-planiruet-otkryt-tribe-v-byvshem-otele-kyjev.html",
+      "lang": "ru",
+      "countries": [
+        "Словакия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Отели и гостиничный бизнес",
+        "Инвестиции"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9406",
+      "date": "2026-12-24",
+      "title": "Accor планирует открыть TRIBE в бывшем отеле Kyjev",
+      "url": "https://internationalinvestment.biz/en/tourism/9406-accors-tribe-planned-for-bratislavas-former-hotel-kyjev.html",
+      "lang": "en",
+      "countries": [
+        "Словакия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Отели и гостиничный бизнес",
+        "Инвестиции"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9405",
+      "date": "2026-12-24",
+      "title": "Финляндия продлила особый режим на границе с Россией",
+      "url": "https://internationalinvestment.biz/news/9405-finljandija-prodlila-osobyj-rezhim-na-granice-s-rossiej.html",
+      "lang": "ru",
+      "countries": [
+        "Финляндия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "ВНЖ и миграция"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9405",
+      "date": "2026-12-24",
+      "title": "Финляндия продлила особый режим на границе с Россией",
+      "url": "https://internationalinvestment.biz/en/news/9405-finland-extends-special-border-measures-with-russia.html",
+      "lang": "en",
+      "countries": [
+        "Финляндия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "ВНЖ и миграция"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9405",
+      "date": "2026-12-24",
+      "title": "Финляндия продлила особый режим на границе с Россией",
+      "url": "https://internationalinvestment.biz/he/news/9405-finland-heerikha-et-mishtar-hagevul-im-rusya.html",
+      "lang": "he",
+      "countries": [
+        "Финляндия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "ВНЖ и миграция"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9405",
+      "date": "2026-12-24",
+      "title": "Финляндия продлила особый режим на границе с Россией",
+      "url": "https://internationalinvestment.biz/ka/news/9405-finetma-rusetis-sazgvarze-specialuri-rejimi-gaakhangrdzliva.html",
+      "lang": "ka",
+      "countries": [
+        "Финляндия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "ВНЖ и миграция"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9397",
+      "date": "2026-12-24",
+      "title": "В Чехии ускорилось жилищное строительство",
+      "url": "https://internationalinvestment.biz/real-estate/9397-v-chehii-uskorilos-zhilischnoe-stroitelstvo.html",
+      "lang": "ru",
+      "countries": [
+        "Чехия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9397",
+      "date": "2026-12-24",
+      "title": "В Чехии ускорилось жилищное строительство",
+      "url": "https://internationalinvestment.biz/en/real-estate/9397-czech-housing-construction-accelerates-in-october.html",
+      "lang": "en",
+      "countries": [
+        "Чехия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9397",
+      "date": "2026-12-24",
+      "title": "В Чехии ускорилось жилищное строительство",
+      "url": "https://internationalinvestment.biz/he/real-estate/9397-haatza-be-vniyat-megurim-be-tshekhya.html",
+      "lang": "he",
+      "countries": [
+        "Чехия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9397",
+      "date": "2026-12-24",
+      "title": "В Чехии ускорилось жилищное строительство",
+      "url": "https://internationalinvestment.biz/ka/real-estate/9397-chekhetshi-satskhovrebeli-mshenebloba-dachkarda.html",
+      "lang": "ka",
+      "countries": [
+        "Чехия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9404",
+      "date": "2026-12-23",
+      "title": "В Тбилиси планируют заменить около 300 нежилых зданий: проект затронет более 14 000 семей",
+      "url": "https://internationalinvestment.biz/business/9404-300-14-000.html",
+      "lang": "ru",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9404",
+      "date": "2026-12-23",
+      "title": "В Тбилиси планируют заменить около 300 нежилых зданий: проект затронет более 14 000 семей",
+      "url": "https://internationalinvestment.biz/en/business/9404-tbilisi-to-replace-300-buildings-with-new-builds.html",
+      "lang": "en",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9404",
+      "date": "2026-12-23",
+      "title": "В Тбилиси планируют заменить около 300 нежилых зданий: проект затронет более 14 000 семей",
+      "url": "https://internationalinvestment.biz/he/business/9404-betbilisi-metakhnenim-lehakhilf-mivnim.html",
+      "lang": "he",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9404",
+      "date": "2026-12-23",
+      "title": "В Тбилиси планируют заменить около 300 нежилых зданий: проект затронет более 14 000 семей",
+      "url": "https://internationalinvestment.biz/ka/business/9404-300-14-000.html",
+      "lang": "ka",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9403",
+      "date": "2026-12-23",
+      "title": "Экономика Аджарии в 2025 году превысила 10 млрд лари: какова роль строительства и недвижимости?",
+      "url": "https://internationalinvestment.biz/business/9403-2025-10.html",
+      "lang": "ru",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость",
+        "Инвестиции"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9403",
+      "date": "2026-12-23",
+      "title": "Экономика Аджарии в 2025 году превысила 10 млрд лари: какова роль строительства и недвижимости?",
+      "url": "https://internationalinvestment.biz/en/business/9403-adjara-economy-surpasses-10-billion-gel.html",
+      "lang": "en",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость",
+        "Инвестиции"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9403",
+      "date": "2026-12-23",
+      "title": "Экономика Аджарии в 2025 году превысила 10 млрд лари: какова роль строительства и недвижимости?",
+      "url": "https://internationalinvestment.biz/he/business/9403-kalkalat-adjara-chastsa-et-refe-ha-10-miliard-lari.html",
+      "lang": "he",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость",
+        "Инвестиции"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9403",
+      "date": "2026-12-23",
+      "title": "Экономика Аджарии в 2025 году превысила 10 млрд лари: какова роль строительства и недвижимости?",
+      "url": "https://internationalinvestment.biz/ka/business/9403-2025-10.html",
+      "lang": "ka",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость",
+        "Инвестиции"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9402",
+      "date": "2026-12-23",
+      "title": "\"Beautiful Georgia still on my mind\" — Грузия вошла в список лучших направлений 2026 года по версии The Guardian",
+      "url": "https://internationalinvestment.biz/tourism/9402-beautiful-georgia-still-on-my-mind-the-guardian-2026.html",
+      "lang": "ru",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Туризм"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9402",
+      "date": "2026-12-23",
+      "title": "\"Beautiful Georgia still on my mind\" — Грузия вошла в список лучших направлений 2026 года по версии The Guardian",
+      "url": "https://internationalinvestment.biz/en/tourism/9402-georgia-top-destinations-2026-the-guardian.html",
+      "lang": "en",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Туризм"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9402",
+      "date": "2026-12-23",
+      "title": "\"Beautiful Georgia still on my mind\" — Грузия вошла в список лучших направлений 2026 года по версии The Guardian",
+      "url": "https://internationalinvestment.biz/he/tourism/9402-georgia-bereshimat-hayeadim-hamovilim-2026.html",
+      "lang": "he",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Туризм"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9402",
+      "date": "2026-12-23",
+      "title": "\"Beautiful Georgia still on my mind\" — Грузия вошла в список лучших направлений 2026 года по версии The Guardian",
+      "url": "https://internationalinvestment.biz/ka/tourism/9402-beautiful-georgia-still-on-my-mind-the-guardian-2026.html",
+      "lang": "ka",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Туризм"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9401",
+      "date": "2026-12-23",
+      "title": "Таиланд пересмотрит миграционные правила и квоты на ПМЖ",
+      "url": "https://internationalinvestment.biz/migration/9401-tailand-peresmotrit-migracionnye-pravila-i-kvoty-na-pmzh.html",
+      "lang": "ru",
+      "countries": [
+        "Таиланд"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "ВНЖ и миграция"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9401",
+      "date": "2026-12-23",
+      "title": "Таиланд пересмотрит миграционные правила и квоты на ПМЖ",
+      "url": "https://internationalinvestment.biz/en/migration/9401-thailand-to-revise-immigration-rules-and-permanent-residency-quotas.html",
+      "lang": "en",
+      "countries": [
+        "Таиланд"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "ВНЖ и миграция"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9401",
+      "date": "2026-12-23",
+      "title": "Таиланд пересмотрит миграционные правила и квоты на ПМЖ",
+      "url": "https://internationalinvestment.biz/he/migration/9401-thailand-tivhon-mehadas-et-hukei-hahagira.html",
+      "lang": "he",
+      "countries": [
+        "Таиланд"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "ВНЖ и миграция"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9401",
+      "date": "2026-12-23",
+      "title": "Таиланд пересмотрит миграционные правила и квоты на ПМЖ",
+      "url": "https://internationalinvestment.biz/ka/migration/9401-tailandi-saimigracio-tsesebsa-da-kvotebs-gadakhedavs.html",
+      "lang": "ka",
+      "countries": [
+        "Таиланд"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "ВНЖ и миграция"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9400",
+      "date": "2026-12-23",
+      "title": "Дорогое жилье и слабый спрос: итоги 2026 года в Румынии",
+      "url": "https://internationalinvestment.biz/real-estate/9400-dorogoe-zhile-i-slabyj-spros-itogi-2026-goda-v-rumynii.html",
+      "lang": "ru",
+      "countries": [
+        "Румыния"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9400",
+      "date": "2026-12-23",
+      "title": "Дорогое жилье и слабый спрос: итоги 2026 года в Румынии",
+      "url": "https://internationalinvestment.biz/en/real-estate/9400-high-housing-prices-and-weak-demand-romanias-2026-property-market-review.html",
+      "lang": "en",
+      "countries": [
+        "Румыния"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9400",
+      "date": "2026-12-23",
+      "title": "Дорогое жилье и слабый спрос: итоги 2026 года в Румынии",
+      "url": "https://internationalinvestment.biz/he/real-estate/9400-diyur-yakar-ve-bikush-chalash-romania-2026.html",
+      "lang": "he",
+      "countries": [
+        "Румыния"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9400",
+      "date": "2026-12-23",
+      "title": "Дорогое жилье и слабый спрос: итоги 2026 года в Румынии",
+      "url": "https://internationalinvestment.biz/ka/real-estate/9400-dzviri-satskhovrebeli-da-susti-motkhovna-ruminetshi.html",
+      "lang": "ka",
+      "countries": [
+        "Румыния"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9396",
+      "date": "2026-12-23",
+      "title": "Черногория приняла 2,87 млн туристов за десять месяцев",
+      "url": "https://internationalinvestment.biz/tourism/9396-chernogorija-prinjala-287-mln-turistov-za-desjat-mesjacev.html",
+      "lang": "ru",
+      "countries": [
+        "Черногория"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Туризм"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9396",
+      "date": "2026-12-23",
+      "title": "Черногория приняла 2,87 млн туристов за десять месяцев",
+      "url": "https://internationalinvestment.biz/en/tourism/9396-montenegro-records-287-million-tourist-arrivals-in-ten-months.html",
+      "lang": "en",
+      "countries": [
+        "Черногория"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Туризм"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9396",
+      "date": "2026-12-23",
+      "title": "Черногория приняла 2,87 млн туристов за десять месяцев",
+      "url": "https://internationalinvestment.biz/he/tourism/9396-montenegro-kibla-2-87-milyon-tayarim.html",
+      "lang": "he",
+      "countries": [
+        "Черногория"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Туризм"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9396",
+      "date": "2026-12-23",
+      "title": "Черногория приняла 2,87 млн туристов за десять месяцев",
+      "url": "https://internationalinvestment.biz/ka/tourism/9396-chernogoriam-at-tveshi-turistebs-umaspindzla.html",
+      "lang": "ka",
+      "countries": [
+        "Черногория"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Туризм"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9399",
+      "date": "2026-12-23",
+      "title": "В России вдвое сократился ввод новых гостиничных номеров",
+      "url": "https://internationalinvestment.biz/real-estate/9399-v-rossii-vdvoe-sokratilsja-vvod-novyh-gostinichnyh-nomerov.html",
+      "lang": "ru",
+      "countries": [
+        "Россия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Отели и гостиничный бизнес",
+        "Инвестиции"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9399",
+      "date": "2026-12-23",
+      "title": "В России вдвое сократился ввод новых гостиничных номеров",
+      "url": "https://internationalinvestment.biz/en/real-estate/9399-russia-halves-the-number-of-new-hotel-rooms-opened-in-2026.html",
+      "lang": "en",
+      "countries": [
+        "Россия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Отели и гостиничный бизнес",
+        "Инвестиции"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9399",
+      "date": "2026-12-23",
+      "title": "В России вдвое сократился ввод новых гостиничных номеров",
+      "url": "https://internationalinvestment.biz/he/real-estate/9399-be-rusya-heikef-hadrey-malon-hadashim-nehtakh.html",
+      "lang": "he",
+      "countries": [
+        "Россия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Отели и гостиничный бизнес",
+        "Инвестиции"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9399",
+      "date": "2026-12-23",
+      "title": "В России вдвое сократился ввод новых гостиничных номеров",
+      "url": "https://internationalinvestment.biz/ka/real-estate/9399-rusetshi-akhali-sastumro-nomrebis-gaeshva-ganakhevarda.html",
+      "lang": "ka",
+      "countries": [
+        "Россия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Отели и гостиничный бизнес",
+        "Инвестиции"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9398",
+      "date": "2026-12-23",
+      "title": "Польша: 190 млн злотых на арендное жильё в Гданьске",
+      "url": "https://internationalinvestment.biz/investments/9398-polsha-190-mln-zlotyh-na-arendnoe-zhile-v-gdanske.html",
+      "lang": "ru",
+      "countries": [
+        "Польша"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость",
+        "Инвестиции"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9398",
+      "date": "2026-12-23",
+      "title": "Польша: 190 млн злотых на арендное жильё в Гданьске",
+      "url": "https://internationalinvestment.biz/en/investments/9398-urban-partners-secures-pln-190m-for-gdask-rental-housing.html",
+      "lang": "en",
+      "countries": [
+        "Польша"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость",
+        "Инвестиции"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9398",
+      "date": "2026-12-23",
+      "title": "Польша: 190 млн злотых на арендное жильё в Гданьске",
+      "url": "https://internationalinvestment.biz/he/investments/9398-polin-190-milyon-zloti-lediyur-lehaskara-begdansk.html",
+      "lang": "he",
+      "countries": [
+        "Польша"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость",
+        "Инвестиции"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9398",
+      "date": "2026-12-23",
+      "title": "Польша: 190 млн злотых на арендное жильё в Гданьске",
+      "url": "https://internationalinvestment.biz/ka/investments/9398-poloneti-190-mln-zloti-gasaqiravebel-satskhovrebelze-gdanskshi.html",
+      "lang": "ka",
+      "countries": [
+        "Польша"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость",
+        "Инвестиции"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9395",
+      "date": "2026-12-23",
+      "title": "Кипр лидирует в ЕС по инвестициям в жилье",
+      "url": "https://internationalinvestment.biz/investments/9395-kipr-lidiruet-v-es-po-investicijam-v-zhile.html",
+      "lang": "ru",
+      "countries": [
+        "Кипр"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость",
+        "Инвестиции"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9395",
+      "date": "2026-12-23",
+      "title": "Кипр лидирует в ЕС по инвестициям в жилье",
+      "url": "https://internationalinvestment.biz/en/investments/9395-cyprus-leads-eu-in-housing-investment-as-a-share-of-gdp.html",
+      "lang": "en",
+      "countries": [
+        "Кипр"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость",
+        "Инвестиции"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9395",
+      "date": "2026-12-23",
+      "title": "Кипр лидирует в ЕС по инвестициям в жилье",
+      "url": "https://internationalinvestment.biz/he/investments/9395-kafrisin-movila-baichud-haeropi-behashkaot-badiyur.html",
+      "lang": "he",
+      "countries": [
+        "Кипр"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость",
+        "Инвестиции"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9395",
+      "date": "2026-12-23",
+      "title": "Кипр лидирует в ЕС по инвестициям в жилье",
+      "url": "https://internationalinvestment.biz/ka/investments/9395-kviprosi-udzrav-konebashi-investitsiebit-evrokavshirshi-liderobs.html",
+      "lang": "ka",
+      "countries": [
+        "Кипр"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость",
+        "Инвестиции"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9390",
+      "date": "2026-12-23",
+      "title": "Гостиничный рынок Греции: инвестиции и перспективы на 2027 год",
+      "url": "https://internationalinvestment.biz/tourism/9390-gostinichnyj-rynok-grecii-investicii-i-perspektivy-na-2027-god.html",
+      "lang": "ru",
+      "countries": [
+        "Греция"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Отели и гостиничный бизнес",
+        "Инвестиции"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9390",
+      "date": "2026-12-23",
+      "title": "Гостиничный рынок Греции: инвестиции и перспективы на 2027 год",
+      "url": "https://internationalinvestment.biz/en/tourism/9390-greeces-hotel-market-investment-and-outlook-for-2027.html",
+      "lang": "en",
+      "countries": [
+        "Греция"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Отели и гостиничный бизнес",
+        "Инвестиции"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9390",
+      "date": "2026-12-23",
+      "title": "Гостиничный рынок Греции: инвестиции и перспективы на 2027 год",
+      "url": "https://internationalinvestment.biz/he/tourism/9390-shuk-hamelonot-shel-yavan-hashkaot-vetachziyot-2027.html",
+      "lang": "he",
+      "countries": [
+        "Греция"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Отели и гостиничный бизнес",
+        "Инвестиции"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9390",
+      "date": "2026-12-23",
+      "title": "Гостиничный рынок Греции: инвестиции и перспективы на 2027 год",
+      "url": "https://internationalinvestment.biz/ka/tourism/9390-saberdznetis-sastumroebis-bazari-investiciebi-perspeqtivebi-2027.html",
+      "lang": "ka",
+      "countries": [
+        "Греция"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Отели и гостиничный бизнес",
+        "Инвестиции"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9394",
+      "date": "2026-12-22",
+      "title": "Охраняемые территории Грузии посетили более 1,1 млн человек",
+      "url": "https://internationalinvestment.biz/business/9394-11-62.html",
+      "lang": "ru",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Туризм"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9394",
+      "date": "2026-12-22",
+      "title": "Охраняемые территории Грузии посетили более 1,1 млн человек",
+      "url": "https://internationalinvestment.biz/en/business/9394-georgia-protected-areas-over-1-million-visitors.html",
+      "lang": "en",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Туризм"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9394",
+      "date": "2026-12-22",
+      "title": "Охраняемые территории Грузии посетили более 1,1 млн человек",
+      "url": "https://internationalinvestment.biz/he/business/9394-mispar-mevakrim-be-shmurot-hateva-shel-georgia-2026.html",
+      "lang": "he",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Туризм"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9394",
+      "date": "2026-12-22",
+      "title": "Охраняемые территории Грузии посетили более 1,1 млн человек",
+      "url": "https://internationalinvestment.biz/ka/business/9394-11-62.html",
+      "lang": "ka",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Туризм"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9393",
+      "date": "2026-12-22",
+      "title": "Услуги гостиниц и общепита в Грузии подорожали за год на 7,8%",
+      "url": "https://internationalinvestment.biz/business/9393-78.html",
+      "lang": "ru",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Отели и гостиничный бизнес"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9393",
+      "date": "2026-12-22",
+      "title": "Услуги гостиниц и общепита в Грузии подорожали за год на 7,8%",
+      "url": "https://internationalinvestment.biz/en/business/9393-georgia-hotel-restaurant-prices-hit-record-high.html",
+      "lang": "en",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Отели и гостиничный бизнес"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9393",
+      "date": "2026-12-22",
+      "title": "Услуги гостиниц и общепита в Грузии подорожали за год на 7,8%",
+      "url": "https://internationalinvestment.biz/he/business/9393-sherutei-hamlonaut-ve-hahasaada-be-georgia-hityakru.html",
+      "lang": "he",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Отели и гостиничный бизнес"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9393",
+      "date": "2026-12-22",
+      "title": "Услуги гостиниц и общепита в Грузии подорожали за год на 7,8%",
+      "url": "https://internationalinvestment.biz/ka/business/9393-78.html",
+      "lang": "ka",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Отели и гостиничный бизнес"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9392",
+      "date": "2026-12-22",
+      "title": "Грузия продолжает привлекать состоятельных туристов из стран Персидского залива",
+      "url": "https://internationalinvestment.biz/tourism/9392-gruziya-prodolzhaet-privlekat-turistov-iz-stran-zaliva.html",
+      "lang": "ru",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Туризм"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9392",
+      "date": "2026-12-22",
+      "title": "Грузия продолжает привлекать состоятельных туристов из стран Персидского залива",
+      "url": "https://internationalinvestment.biz/en/tourism/9392-georgia-attracts-affluent-tourists-from-gulf-countries.html",
+      "lang": "en",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Туризм"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9392",
+      "date": "2026-12-22",
+      "title": "Грузия продолжает привлекать состоятельных туристов из стран Персидского залива",
+      "url": "https://internationalinvestment.biz/he/tourism/9392-georgia-mamshikha-limshokh-tayarim-amiyim-mimdinot-hamifrats.html",
+      "lang": "he",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Туризм"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9392",
+      "date": "2026-12-22",
+      "title": "Грузия продолжает привлекать состоятельных туристов из стран Персидского залива",
+      "url": "https://internationalinvestment.biz/ka/tourism/9392-gruziya-prodolzhaet-privlekat-turistov-iz-stran-zaliva.html",
+      "lang": "ka",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Туризм"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9391",
+      "date": "2026-12-22",
+      "title": "Иностранцы купили 48% квартир в Батуми",
+      "url": "https://internationalinvestment.biz/real-estate/9391-48.html",
+      "lang": "ru",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость",
+        "Инвестиции"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9391",
+      "date": "2026-12-22",
+      "title": "Иностранцы купили 48% квартир в Батуми",
+      "url": "https://internationalinvestment.biz/en/real-estate/9391-foreigners-account-for-batumi-apartments-november.html",
+      "lang": "en",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость",
+        "Инвестиции"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9391",
+      "date": "2026-12-22",
+      "title": "Иностранцы купили 48% квартир в Батуми",
+      "url": "https://internationalinvestment.biz/he/real-estate/9391-benovember-arba-im-ushmoneh-ahuz-midirot-batumi-nekne-al-yedei-zarim.html",
+      "lang": "he",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость",
+        "Инвестиции"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9391",
+      "date": "2026-12-22",
+      "title": "Иностранцы купили 48% квартир в Батуми",
+      "url": "https://internationalinvestment.biz/ka/real-estate/9391-48.html",
+      "lang": "ka",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость",
+        "Инвестиции"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9387",
+      "date": "2026-12-22",
+      "title": "Инвестиции в отели Казахстана: доходность и риски",
+      "url": "https://internationalinvestment.biz/tourism/9387-investicii-v-oteli-kazahstana-dohodnost-i-riski.html",
+      "lang": "ru",
+      "countries": [
+        "Казахстан"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Отели и гостиничный бизнес",
+        "Инвестиции"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9387",
+      "date": "2026-12-22",
+      "title": "Инвестиции в отели Казахстана: доходность и риски",
+      "url": "https://internationalinvestment.biz/en/tourism/9387-hotel-investment-in-kazakhstan-returns-and-risks.html",
+      "lang": "en",
+      "countries": [
+        "Казахстан"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Отели и гостиничный бизнес",
+        "Инвестиции"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9387",
+      "date": "2026-12-22",
+      "title": "Инвестиции в отели Казахстана: доходность и риски",
+      "url": "https://internationalinvestment.biz/he/tourism/9387-hashkaot-bemlonot-bekazakhstan-tsua-vesikonim.html",
+      "lang": "he",
+      "countries": [
+        "Казахстан"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Отели и гостиничный бизнес",
+        "Инвестиции"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9387",
+      "date": "2026-12-22",
+      "title": "Инвестиции в отели Казахстана: доходность и риски",
+      "url": "https://internationalinvestment.biz/ka/tourism/9387-investiciebi-qazaqetis-sastumroebshi-shemosavlianoba-da-riskebi.html",
+      "lang": "ka",
+      "countries": [
+        "Казахстан"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Отели и гостиничный бизнес",
+        "Инвестиции"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9389",
+      "date": "2026-12-22",
+      "title": "США вводят проверку соцсетей при получении гражданства",
+      "url": "https://internationalinvestment.biz/migration/9389-ssha-vvodjat-proverku-socsetej-pri-poluchenii-grazhdanstva.html",
+      "lang": "ru",
+      "countries": [
+        "США"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "ВНЖ и миграция"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9389",
+      "date": "2026-12-22",
+      "title": "США вводят проверку соцсетей при получении гражданства",
+      "url": "https://internationalinvestment.biz/en/migration/9389-us-introduces-social-media-screening-for-citizenship-applicants.html",
+      "lang": "en",
+      "countries": [
+        "США"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "ВНЖ и миграция"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9389",
+      "date": "2026-12-22",
+      "title": "США вводят проверку соцсетей при получении гражданства",
+      "url": "https://internationalinvestment.biz/he/migration/9389-arhab-manhiga-bdikat-reshatot-hevratiyot.html",
+      "lang": "he",
+      "countries": [
+        "США"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "ВНЖ и миграция"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9389",
+      "date": "2026-12-22",
+      "title": "США вводят проверку соцсетей при получении гражданства",
+      "url": "https://internationalinvestment.biz/ka/migration/9389-ashsh-mokalakeobis-mighebisas-sotsialuri-kselebis-shemotsmebas-itskebs.html",
+      "lang": "ka",
+      "countries": [
+        "США"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "ВНЖ и миграция"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9388",
+      "date": "2026-12-22",
+      "title": "Италия меняет правила покупки жилья: что нужно знать иностранцам в 2027 году",
+      "url": "https://internationalinvestment.biz/real-estate/9388-italija-menjaet-pravila-pokupki-zhilja-chto-nuzhno-znat-inostrancam-v-2027-godu.html",
+      "lang": "ru",
+      "countries": [
+        "Италия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость",
+        "Налоги для инвесторов",
+        "Регулирование и правила для иностранных покупателей"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9388",
+      "date": "2026-12-22",
+      "title": "Италия меняет правила покупки жилья: что нужно знать иностранцам в 2027 году",
+      "url": "https://internationalinvestment.biz/en/real-estate/9388-italy-plans-to-change-home-buying-rules-what-foreign-buyers-need-to-know-in-2027.html",
+      "lang": "en",
+      "countries": [
+        "Италия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость",
+        "Налоги для инвесторов",
+        "Регулирование и правила для иностранных покупателей"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9388",
+      "date": "2026-12-22",
+      "title": "Италия меняет правила покупки жилья: что нужно знать иностранцам в 2027 году",
+      "url": "https://internationalinvestment.biz/he/real-estate/9388-italya-meshana-et-klalei-rekhishat-hadiur-2027.html",
+      "lang": "he",
+      "countries": [
+        "Италия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость",
+        "Налоги для инвесторов",
+        "Регулирование и правила для иностранных покупателей"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9388",
+      "date": "2026-12-22",
+      "title": "Италия меняет правила покупки жилья: что нужно знать иностранцам в 2027 году",
+      "url": "https://internationalinvestment.biz/ka/real-estate/9388-italia-satskhovreblis-shedzenis-tsesebs-tsvlis-2027.html",
+      "lang": "ka",
+      "countries": [
+        "Италия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость",
+        "Налоги для инвесторов",
+        "Регулирование и правила для иностранных покупателей"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9381",
+      "date": "2026-12-22",
+      "title": "Продажи квартир в Тбилиси выросли на 17,4% в ноябре 2026 года",
+      "url": "https://internationalinvestment.biz/en/real-estate/9381-tbilisi-records-4353-apartment-deals-november-2026.html",
+      "lang": "en",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость",
+        "Инвестиции"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9381",
+      "date": "2026-12-22",
+      "title": "Продажи квартир в Тбилиси выросли на 17,4% в ноябре 2026 года",
+      "url": "https://internationalinvestment.biz/he/real-estate/9381-benovember-2026-nirshemu-betbilisi-4353-iskaot-dirot.html",
+      "lang": "he",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость",
+        "Инвестиции"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9386",
+      "date": "2026-12-22",
+      "title": "Израиль планирует принять миллион репатриантов за 10 лет",
+      "url": "https://internationalinvestment.biz/migration/9386-izrail-planiruet-prinjat-million-repatriantov-za-10-let.html",
+      "lang": "ru",
+      "countries": [
+        "Израиль"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "ВНЖ и миграция"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9386",
+      "date": "2026-12-22",
+      "title": "Израиль планирует принять миллион репатриантов за 10 лет",
+      "url": "https://internationalinvestment.biz/en/migration/9386-israel-plans-to-welcome-one-million-new-immigrants-in-10-years.html",
+      "lang": "en",
+      "countries": [
+        "Израиль"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "ВНЖ и миграция"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9386",
+      "date": "2026-12-22",
+      "title": "Израиль планирует принять миллион репатриантов за 10 лет",
+      "url": "https://internationalinvestment.biz/he/migration/9386-yisrael-metakhnenet-liklot-milyon-olim-betokh-asor.html",
+      "lang": "he",
+      "countries": [
+        "Израиль"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "ВНЖ и миграция"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9386",
+      "date": "2026-12-22",
+      "title": "Израиль планирует принять миллион репатриантов за 10 лет",
+      "url": "https://internationalinvestment.biz/ka/migration/9386-israeli-at-tselitsadshi-milion-repatriants-miighebs.html",
+      "lang": "ka",
+      "countries": [
+        "Израиль"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "ВНЖ и миграция"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9383",
+      "date": "2026-12-22",
+      "title": "Жилье в Испании дорожает вдвое быстрее зарплат",
+      "url": "https://internationalinvestment.biz/real-estate/9383-zhile-v-ispanii-dorozhaet-vdvoe-bystree-zarplat.html",
+      "lang": "ru",
+      "countries": [
+        "Испания"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9383",
+      "date": "2026-12-22",
+      "title": "Жилье в Испании дорожает вдвое быстрее зарплат",
+      "url": "https://internationalinvestment.biz/en/real-estate/9383-housing-prices-in-spain-are-rising-twice-as-fast-as-wages.html",
+      "lang": "en",
+      "countries": [
+        "Испания"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9383",
+      "date": "2026-12-22",
+      "title": "Жилье в Испании дорожает вдвое быстрее зарплат",
+      "url": "https://internationalinvestment.biz/he/real-estate/9383-mehirei-hadiyur-bisfarad-mezankim-beketzev-kaful.html",
+      "lang": "he",
+      "countries": [
+        "Испания"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9383",
+      "date": "2026-12-22",
+      "title": "Жилье в Испании дорожает вдвое быстрее зарплат",
+      "url": "https://internationalinvestment.biz/ka/real-estate/9383-espanetshi-satskhovrebeli-khelfasebze-ortsjer-swrafad-dzvirdeba.html",
+      "lang": "ka",
+      "countries": [
+        "Испания"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9380",
+      "date": "2026-12-22",
+      "title": "Греция начинает масштабную ревизию недвижимости",
+      "url": "https://internationalinvestment.biz/real-estate/9380-grecija-nachinaet-masshtabnuju-reviziju-nedvizhimosti.html",
+      "lang": "ru",
+      "countries": [
+        "Греция"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость",
+        "Налоги для инвесторов"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9380",
+      "date": "2026-12-22",
+      "title": "Греция начинает масштабную ревизию недвижимости",
+      "url": "https://internationalinvestment.biz/en/real-estate/9380-greece-begins-a-sweeping-review-of-property-records.html",
+      "lang": "en",
+      "countries": [
+        "Греция"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость",
+        "Налоги для инвесторов"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9380",
+      "date": "2026-12-22",
+      "title": "Греция начинает масштабную ревизию недвижимости",
+      "url": "https://internationalinvestment.biz/he/real-estate/9380-yavan-matchila-bebdika-mekifa-shel-nadlan.html",
+      "lang": "he",
+      "countries": [
+        "Греция"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость",
+        "Налоги для инвесторов"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9380",
+      "date": "2026-12-22",
+      "title": "Греция начинает масштабную ревизию недвижимости",
+      "url": "https://internationalinvestment.biz/ka/real-estate/9380-saberdzneti-udzravi-konebis-masshtabur-revizias-itskhebs.html",
+      "lang": "ka",
+      "countries": [
+        "Греция"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость",
+        "Налоги для инвесторов"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9385",
+      "date": "2026-12-21",
+      "title": "На обновление «Тбилиси Централ» выделят 10 миллионов лари",
+      "url": "https://internationalinvestment.biz/business/9385-10-2027.html",
+      "lang": "ru",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость",
+        "Инвестиции"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9385",
+      "date": "2026-12-21",
+      "title": "На обновление «Тбилиси Централ» выделят 10 миллионов лари",
+      "url": "https://internationalinvestment.biz/en/business/9385-tbilisi-central-renovation-project-2027.html",
+      "lang": "en",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость",
+        "Инвестиции"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9385",
+      "date": "2026-12-21",
+      "title": "На обновление «Тбилиси Централ» выделят 10 миллионов лари",
+      "url": "https://internationalinvestment.biz/he/business/9385-chidush-tbilisi-central-asara-milyon-lari.html",
+      "lang": "he",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость",
+        "Инвестиции"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9385",
+      "date": "2026-12-21",
+      "title": "На обновление «Тбилиси Централ» выделят 10 миллионов лари",
+      "url": "https://internationalinvestment.biz/ka/business/9385-10-2027.html",
+      "lang": "ka",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость",
+        "Инвестиции"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9384",
+      "date": "2026-12-21",
+      "title": "Цены на стройматериалы в Грузии достигли исторического максимума",
+      "url": "https://internationalinvestment.biz/business/9384-2026.html",
+      "lang": "ru",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9384",
+      "date": "2026-12-21",
+      "title": "Цены на стройматериалы в Грузии достигли исторического максимума",
+      "url": "https://internationalinvestment.biz/en/business/9384-georgia-construction-material-prices-hit-record-high-2026.html",
+      "lang": "en",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9384",
+      "date": "2026-12-21",
+      "title": "Цены на стройматериалы в Грузии достигли исторического максимума",
+      "url": "https://internationalinvestment.biz/he/business/9384-mehirei-homrei-habniya-be-georgia-higiou-lesi.html",
+      "lang": "he",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "9384",
+      "date": "2026-12-21",
+      "title": "Цены на стройматериалы в Грузии достигли исторического максимума",
+      "url": "https://internationalinvestment.biz/ka/business/9384-2026.html",
+      "lang": "ka",
+      "countries": [
+        "Грузия"
+      ],
+      "scope": "country-specific",
+      "themes": [
+        "Недвижимость"
+      ],
+      "auditCorrection": "24.12: direct RU article and date verified; alternate links observed; translations not independently reread.",
+      "verifiedAt": "2026-12-24"
     }
   ],
   "errors": [
@@ -15608,7 +17256,7 @@
       }
     }
   ],
-  "limitations": "90+ day baseline retained from dated archive scans; 15–16 Nov increment verified directly in EN/RU. Absence from indexed search alone is not treated as proof of no historical coverage. | 25 Nov: cross-language ID and archived headline corrections #9048, #9070, #8997, #8965, #8949; no new dated archive pages verified. | 26 Nov: targeted indexed article verification through 25.11; full archive baseline remains 17.11. | 30 Nov: dated indexed site reconciliation through 29.11; complete archive baseline remains 17.11. | 03.12.2026: Адресная инкрементальная сверка 30.11–03.12; прямые дневные архивы 01–02.12 недоступны. Сохранён полный исторический baseline 10.08–17.11 и предыдущие сверки; текущий аудит НЕ полный повторный 90-дневный обход. KA/HE не обновлялись. Последняя дата публикации подтверждена в индексированном тексте; черновики не считаются публикациями. | 07.12.2026: Адресная сверка индексированных датированных страниц 03–05.12; 06–07.12 не подтверждены текущим архивом. Прямые RU/EN дневные архивы и актуальная главная недоступны или устарели; одна KA-публикация подтверждена отдельно. Полный baseline 10.08–17.11 и прежние сверки сохранены. Не новый сплошной 90-дневный обход; непроверенные статусы не переопределены. | 08.12: Адресная сверка: 4 датированных EN-публикации 07.12; обновление #8910 не новое ID. Точные дубли карточек Iceland hotels и Cyprus permits сняты. 08.12 новые публикации не подтверждены поиском; это не доказательство отсутствия публикаций. Полный baseline и прежние сверки сохранены. Не сплошной 90-дневный аудит. | 21.12: 17–21.12 адресная сверка, 24 ID и 92 новых языковых записей; полный архивный baseline сохранён.",
+  "limitations": "90+ day baseline retained from dated archive scans; 15–16 Nov increment verified directly in EN/RU. Absence from indexed search alone is not treated as proof of no historical coverage. | 25 Nov: cross-language ID and archived headline corrections #9048, #9070, #8997, #8965, #8949; no new dated archive pages verified. | 26 Nov: targeted indexed article verification through 25.11; full archive baseline remains 17.11. | 30 Nov: dated indexed site reconciliation through 29.11; complete archive baseline remains 17.11. | 03.12.2026: Адресная инкрементальная сверка 30.11–03.12; прямые дневные архивы 01–02.12 недоступны. Сохранён полный исторический baseline 10.08–17.11 и предыдущие сверки; текущий аудит НЕ полный повторный 90-дневный обход. KA/HE не обновлялись. Последняя дата публикации подтверждена в индексированном тексте; черновики не считаются публикациями. | 07.12.2026: Адресная сверка индексированных датированных страниц 03–05.12; 06–07.12 не подтверждены текущим архивом. Прямые RU/EN дневные архивы и актуальная главная недоступны или устарели; одна KA-публикация подтверждена отдельно. Полный baseline 10.08–17.11 и прежние сверки сохранены. Не новый сплошной 90-дневный обход; непроверенные статусы не переопределены. | 08.12: Адресная сверка: 4 датированных EN-публикации 07.12; обновление #8910 не новое ID. Точные дубли карточек Iceland hotels и Cyprus permits сняты. 08.12 новые публикации не подтверждены поиском; это не доказательство отсутствия публикаций. Полный baseline и прежние сверки сохранены. Не сплошной 90-дневный аудит. | 21.12: 17–21.12 адресная сверка, 24 ID и 92 новых языковых записей; полный архивный baseline сохранён. | 24.12: targeted audit 21–24.12; 26 verified IDs, 100 new locale records; historical baseline retained.",
   "archiveYears": [
     "2026"
   ],
@@ -15628,45 +17276,399 @@
   ],
   "kaHeThrough": "2026-11-08",
   "targetedReconciliation": {
-    "checkedAt": "2026-12-21",
-    "window": "2026-12-17/2026-12-21",
+    "checkedAt": "2026-12-24",
+    "window": "2026-12-21/2026-12-24",
     "archiveBaselineThrough": "2026-11-17",
-    "latestConfirmedDate": "2026-12-21",
+    "latestConfirmedDate": "2026-12-24",
     "articleIds": [
+      "9406",
+      "9405",
+      "9397",
+      "9404",
+      "9403",
+      "9402",
+      "9401",
+      "9400",
+      "9396",
+      "9399",
+      "9398",
+      "9395",
+      "9390",
+      "9394",
+      "9393",
+      "9392",
+      "9391",
+      "9387",
+      "9389",
+      "9388",
       "9381",
-      "9378",
-      "9379",
-      "9377",
-      "9376",
-      "9368",
-      "9372",
-      "9375",
-      "9374",
-      "9382",
-      "9373",
-      "9371",
-      "9369",
-      "9370",
-      "9367",
-      "9366",
-      "9365",
-      "9364",
-      "9363",
-      "9362",
-      "9361",
-      "9357",
-      "9360",
-      "9358"
+      "9386",
+      "9383",
+      "9380",
+      "9385",
+      "9384"
     ],
-    "articleCount": 24,
-    "newVariants": 92,
-    "source": "Three RU lastnews pages; EN/KA/HE latest archives and EN page 2; 24 full RU article pages checked; language alternate links retained, translations deduplicated by ID.",
-    "note": "Incremental targeted audit; historical 90+ day baseline preserved. No new complete 90-day scan. Multi-country/global items not assigned to country cells. New Sri Lanka country evidence comes from #9357; remaining cells require recheck.",
+    "articleCount": 26,
+    "newUniqueIds": 25,
+    "newVariants": 100,
+    "updatedExisting": [
+      "9381"
+    ],
+    "source": "Three RU lastnews pages, EN/KA/HE latest pages and direct RU articles; alternate links deduplicated by ID.",
+    "note": "Incremental audit over historical baseline; not a new complete 90-day scan. #9381 appears with changed date; prior archive records retained; no new event counted.",
     "publications": [
       {
+        "id": "9406",
+        "date": "2026-12-24",
+        "title": "Accor планирует открыть TRIBE в бывшем отеле Kyjev",
+        "country": "Словакия",
+        "themes": [
+          "Отели и гостиничный бизнес",
+          "Инвестиции"
+        ],
+        "url": "https://internationalinvestment.biz/tourism/9406-accor-planiruet-otkryt-tribe-v-byvshem-otele-kyjev.html",
+        "urls": {
+          "ru": "https://internationalinvestment.biz/tourism/9406-accor-planiruet-otkryt-tribe-v-byvshem-otele-kyjev.html",
+          "en": "https://internationalinvestment.biz/en/tourism/9406-accors-tribe-planned-for-bratislavas-former-hotel-kyjev.html"
+        },
+        "excerpt": "# Accor планирует открыть TRIBE в бывшем отеле Kyjev\n\n24 декабрь 2026\n\n\n\nДевелопер Lordship заключил договор управления с гостиничной группой Accor для реконструируемого отеля Kyjev в центре Братиславы, сообщило 8 декабря издание Property Forum. После восстановления здание планируют открыть под брендом TRIBE в 2029 году. В отеле предусмотрено 263 номера, ресторан, бар, общественные пространства и подземная парковка примерно на 70 автомобилей. Сумма инвестиций в сообщении не указана.\n\n### Модернистское здание вновь станет отелем\n\nЗдание, завершённое в 1973 году по проекту архитектора Ивана Матушика, имеет статус национального памятника культуры. По информации отраслевого издания ASB, Lordship владеет объектом с 2004 года. Компания рассчитывает приступить к масштабным работам летом 2027-го. Проект предусматривает восстановление архитектурны"
+      },
+      {
+        "id": "9405",
+        "date": "2026-12-24",
+        "title": "Финляндия продлила особый режим на границе с Россией",
+        "country": "Финляндия",
+        "themes": [
+          "ВНЖ и миграция"
+        ],
+        "url": "https://internationalinvestment.biz/news/9405-finljandija-prodlila-osobyj-rezhim-na-granice-s-rossiej.html",
+        "urls": {
+          "ru": "https://internationalinvestment.biz/news/9405-finljandija-prodlila-osobyj-rezhim-na-granice-s-rossiej.html",
+          "en": "https://internationalinvestment.biz/en/news/9405-finland-extends-special-border-measures-with-russia.html",
+          "he": "https://internationalinvestment.biz/he/news/9405-finland-heerikha-et-mishtar-hagevul-im-rusya.html",
+          "ka": "https://internationalinvestment.biz/ka/news/9405-finetma-rusetis-sazgvarze-specialuri-rejimi-gaakhangrdzliva.html"
+        },
+        "excerpt": "# Финляндия продлила особый режим на границе с Россией\n\n24 декабрь 2026\n\n\n\nФинляндия продлила до конца 2028 года специальные меры по противодействию нелегальной миграции через границу с Россией. Решение вступило в силу 1 декабря. Все восемь автомобильных пунктов пропуска остаются закрытыми на неопределенный срок, несмотря на растущие экономические потери приграничных регионов.\n\n## Закон о пограничной безопасности\n\nПарламент Финляндии одобрил продление временного закона о пограничной безопасности 18 ноября 2026 года. За проголосовали 170 депутатов, против — 19. Документ впервые вступил в силу в июле 2024 года, а в 2025-м срок его действия увеличили до конца 2026-го.\n\nСодержание закона не изменилось. Правительство может ограничить прием заявлений о предоставлении убежища на отдельных участках границы, если другие способы защиты национальной"
+      },
+      {
+        "id": "9397",
+        "date": "2026-12-24",
+        "title": "В Чехии ускорилось жилищное строительство",
+        "country": "Чехия",
+        "themes": [
+          "Недвижимость"
+        ],
+        "url": "https://internationalinvestment.biz/real-estate/9397-v-chehii-uskorilos-zhilischnoe-stroitelstvo.html",
+        "urls": {
+          "ru": "https://internationalinvestment.biz/real-estate/9397-v-chehii-uskorilos-zhilischnoe-stroitelstvo.html",
+          "en": "https://internationalinvestment.biz/en/real-estate/9397-czech-housing-construction-accelerates-in-october.html",
+          "he": "https://internationalinvestment.biz/he/real-estate/9397-haatza-be-vniyat-megurim-be-tshekhya.html",
+          "ka": "https://internationalinvestment.biz/ka/real-estate/9397-chekhetshi-satskhovrebeli-mshenebloba-dachkarda.html"
+        },
+        "excerpt": "# В Чехии ускорилось жилищное строительство\n\n24 декабрь 2026\n\n\n\nВ октябре 2026 года строительное производство в Чехии выросло на 5,6% в годовом выражении, а число завершённых жилых единиц — на 10,9%. Национальное статистическое управление CZSO опубликовало данные 7 декабря. За месяц началось строительство 3 656 квартир и домов, завершено 3 143 жилых единицы. Восстановление отрасли имеет значение для рынка жилья: растущий объём строительства способен расширить предложение, хотя реакция цен будет зависеть от того, где именно строятся объекты и насколько они доступны покупателям.\n\n### Подъём обеспечило строительство зданий\n\nОбъём работ в сегменте зданий увеличился на 9% к октябрю 2025-го, тогда как гражданское инженерное строительство осталось примерно на прежнем уровне. К сентябрю общий показатель вырос на 0,8%. За месяц было выдано 5 425 р"
+      },
+      {
+        "id": "9404",
+        "date": "2026-12-23",
+        "title": "В Тбилиси планируют заменить около 300 нежилых зданий: проект затронет более 14 000 семей",
+        "country": "Грузия",
+        "themes": [
+          "Недвижимость"
+        ],
+        "url": "https://internationalinvestment.biz/business/9404-300-14-000.html",
+        "urls": {
+          "ru": "https://internationalinvestment.biz/business/9404-300-14-000.html",
+          "en": "https://internationalinvestment.biz/en/business/9404-tbilisi-to-replace-300-buildings-with-new-builds.html",
+          "he": "https://internationalinvestment.biz/he/business/9404-betbilisi-metakhnenim-lehakhilf-mivnim.html",
+          "ka": "https://internationalinvestment.biz/ka/business/9404-300-14-000.html"
+        },
+        "excerpt": "# В Тбилиси планируют заменить около 300 нежилых зданий: проект затронет более 14 000 семей\n\n23 декабрь 2026\n\n\n\n**В Тбилиси планируется реновация и замена новыми жилыми проектами около 300 зданий различного назначения, используемых в настоящее время для проживания. Инициатива коснется более 14 000 семей, которые годами живут в бывших гостиницах, офисных и других зданиях. В рамках новой программы мэрии Тбилиси муниципалитет предложит инвесторам и собственникам недвижимости различные механизмы содействия для реализации инвестиционных проектов.**\n\nКак заявил мэр Тбилиси Каха Каладзе на заседании правительства столицы, цель программы — улучшение жилищных условий граждан, которые до сих пор размещены в зданиях нежилого назначения. По его пояснению, речь идет примерно о 300 зданиях и сооружениях, изначально имевших другое назначение. В их числе"
+      },
+      {
+        "id": "9403",
+        "date": "2026-12-23",
+        "title": "Экономика Аджарии в 2025 году превысила 10 млрд лари: какова роль строительства и недвижимости?",
+        "country": "Грузия",
+        "themes": [
+          "Недвижимость",
+          "Инвестиции"
+        ],
+        "url": "https://internationalinvestment.biz/business/9403-2025-10.html",
+        "urls": {
+          "ru": "https://internationalinvestment.biz/business/9403-2025-10.html",
+          "en": "https://internationalinvestment.biz/en/business/9403-adjara-economy-surpasses-10-billion-gel.html",
+          "he": "https://internationalinvestment.biz/he/business/9403-kalkalat-adjara-chastsa-et-refe-ha-10-miliard-lari.html",
+          "ka": "https://internationalinvestment.biz/ka/business/9403-2025-10.html"
+        },
+        "excerpt": "# Экономика Аджарии в 2025 году превысила 10 млрд лари: какова роль строительства и недвижимости?\n\n23 декабрь 2026\n\n\n\n**В 2025 году объем экономики Аджарии в рыночных ценах впервые превысил 10 млрд лари. Крупнейшей отраслью экономики региона остается строительство, доля которого еще больше увеличилась. Доля же операций с недвижимостью, несмотря на номинальный рост добавленной стоимости, снизилась. В структуре экономики также особенно заметно усиление информационно-коммуникационного сектора и перерабатывающей промышленности.**\n\nПо данным о региональном валовом внутреннем продукте, опубликованным Национальной службой статистики Грузии 23 декабря 2026 года, в 2025 году объем экономики Аджарии в базовых ценах составил 8,9 млрд лари. В 2024 году этот показатель равнялся 7,5 млрд лари. Соответственно, за один год созданная в регионе общая добав"
+      },
+      {
+        "id": "9402",
+        "date": "2026-12-23",
+        "title": "\"Beautiful Georgia still on my mind\" — Грузия вошла в список лучших направлений 2026 года по версии The Guardian",
+        "country": "Грузия",
+        "themes": [
+          "Туризм"
+        ],
+        "url": "https://internationalinvestment.biz/tourism/9402-beautiful-georgia-still-on-my-mind-the-guardian-2026.html",
+        "urls": {
+          "ru": "https://internationalinvestment.biz/tourism/9402-beautiful-georgia-still-on-my-mind-the-guardian-2026.html",
+          "en": "https://internationalinvestment.biz/en/tourism/9402-georgia-top-destinations-2026-the-guardian.html",
+          "he": "https://internationalinvestment.biz/he/tourism/9402-georgia-bereshimat-hayeadim-hamovilim-2026.html",
+          "ka": "https://internationalinvestment.biz/ka/tourism/9402-beautiful-georgia-still-on-my-mind-the-guardian-2026.html"
+        },
+        "excerpt": "# \"Beautiful Georgia still on my mind\" — Грузия вошла в список лучших направлений 2026 года по версии The Guardian\n\n23 декабрь 2026\n\n\n\n«Прекрасная Грузия снова в моих мыслях» — под таким заголовком британское издание The Guardian опубликовало статью о путешествиях по Грузии и включило страну в число выдающихся туристических открытий 2026 года.\n\nАвтор статьи делится с читателями впечатлениями от путешествия по Сванетии, обращая особое внимание на село Адиши. Автор описывает сложный треккинговый маршрут, преодолев который он оказался в селе, где аутентичная атмосфера, древние каменные башни и ущелье произвели на него неизгладимое впечатление.\n\nВ публикации подчеркивается исторический облик Адиши и то, что, в отличие от других поселений региона, селу удалось сохранить свое старинное очарование и подлинность.\n\nПо оценке автора, Адиши выделяет"
+      },
+      {
+        "id": "9401",
+        "date": "2026-12-23",
+        "title": "Таиланд пересмотрит миграционные правила и квоты на ПМЖ",
+        "country": "Таиланд",
+        "themes": [
+          "ВНЖ и миграция"
+        ],
+        "url": "https://internationalinvestment.biz/migration/9401-tailand-peresmotrit-migracionnye-pravila-i-kvoty-na-pmzh.html",
+        "urls": {
+          "ru": "https://internationalinvestment.biz/migration/9401-tailand-peresmotrit-migracionnye-pravila-i-kvoty-na-pmzh.html",
+          "en": "https://internationalinvestment.biz/en/migration/9401-thailand-to-revise-immigration-rules-and-permanent-residency-quotas.html",
+          "he": "https://internationalinvestment.biz/he/migration/9401-thailand-tivhon-mehadas-et-hukei-hahagira.html",
+          "ka": "https://internationalinvestment.biz/ka/migration/9401-tailandi-saimigracio-tsesebsa-da-kvotebs-gadakhedavs.html"
+        },
+        "excerpt": "# Таиланд пересмотрит миграционные правила и квоты на ПМЖ\n\n23 декабрь 2026\n\nUnsplash\n\n**Таиланд готовит реформу миграционного законодательства, которая затронет иностранцев, планирующих длительное проживание в стране. В декабре 2026 года Сенат одобрил законопроект, предусматривающий сокращение административных требований к зарубежным резидентам и пересмотр порядка распределения квот на ПМЖ. Поправки еще не вступили в силу.**\n\n## Регистрация иностранцев в Таиланде\n\nВласти намерены изменить правила регистрации иностранцев в Таиланде. Сейчас большинство зарубежных резидентов с временным разрешением на проживание должны каждые 90 дней подавать уведомление об адресе (форма TM47). Законопроект позволяет отменить эту обязанность или изменить периодичность процедуры по решению главы национальной полиции.\n\nИностранцам больше не придется сообщать о"
+      },
+      {
+        "id": "9400",
+        "date": "2026-12-23",
+        "title": "Дорогое жилье и слабый спрос: итоги 2026 года в Румынии",
+        "country": "Румыния",
+        "themes": [
+          "Недвижимость"
+        ],
+        "url": "https://internationalinvestment.biz/real-estate/9400-dorogoe-zhile-i-slabyj-spros-itogi-2026-goda-v-rumynii.html",
+        "urls": {
+          "ru": "https://internationalinvestment.biz/real-estate/9400-dorogoe-zhile-i-slabyj-spros-itogi-2026-goda-v-rumynii.html",
+          "en": "https://internationalinvestment.biz/en/real-estate/9400-high-housing-prices-and-weak-demand-romanias-2026-property-market-review.html",
+          "he": "https://internationalinvestment.biz/he/real-estate/9400-diyur-yakar-ve-bikush-chalash-romania-2026.html",
+          "ka": "https://internationalinvestment.biz/ka/real-estate/9400-dzviri-satskhovrebeli-da-susti-motkhovna-ruminetshi.html"
+        },
+        "excerpt": "# Дорогое жилье и слабый спрос: итоги 2026 года в Румынии\n\n23 декабрь 2026\n\nColliers\n\nВ 2026 году рынок недвижимости Румынии замедлился, однако сокращение продаж не привело к существенному снижению цен на жилье. Даже удешевление ипотеки пока не смогло оживить спрос. В последние месяцы собственники во многих городах начали снижать запрашиваемые за квартиры суммы.\n\n## Продажи недвижимости в Румынии\n\nЗа январь – октябрь 2026 года продажи жилья в Румынии сократились на 15,5% по сравнению с аналогичным периодом 2025-го, подсчитала Colliers. В Бухаресте спад составил 11%, в уезде Яссы — 15%, в Клуже — 21%. Среди регионов, которые изучили аналитики компании, рост отмечен только в Тимише (+6%).\n\nЛетом на статистику повлияла кибератака, нарушившая работу электронной системы кадастра. Из-за технических проблем оформление части сделок пришлось отлож"
+      },
+      {
+        "id": "9396",
+        "date": "2026-12-23",
+        "title": "Черногория приняла 2,87 млн туристов за десять месяцев",
+        "country": "Черногория",
+        "themes": [
+          "Туризм"
+        ],
+        "url": "https://internationalinvestment.biz/tourism/9396-chernogorija-prinjala-287-mln-turistov-za-desjat-mesjacev.html",
+        "urls": {
+          "ru": "https://internationalinvestment.biz/tourism/9396-chernogorija-prinjala-287-mln-turistov-za-desjat-mesjacev.html",
+          "en": "https://internationalinvestment.biz/en/tourism/9396-montenegro-records-287-million-tourist-arrivals-in-ten-months.html",
+          "he": "https://internationalinvestment.biz/he/tourism/9396-montenegro-kibla-2-87-milyon-tayarim.html",
+          "ka": "https://internationalinvestment.biz/ka/tourism/9396-chernogoriam-at-tveshi-turistebs-umaspindzla.html"
+        },
+        "excerpt": "# Черногория приняла 2,87 млн туристов за десять месяцев\n\n23 декабрь 2026\n\n\n\nЗа первые десять месяцев 2026 года Черногория зарегистрировала 2,87 млн туристических прибытий — на 10,6% больше, чем годом ранее. Число ночёвок увеличилось на 9%, до 15,83 млн. Такие предварительные данные приводит новая интерактивная платформа национального статистического ведомства MONSTAT, представленная 7 декабря. В расчёт входят коллективные и индивидуальные средства размещения. Страна завершила большую часть туристического года с ростом спроса, причём две трети ночёвок пришлись на частный сектор размещения.\n\n### На иностранцев приходится 96% ночёвок\n\nИз 15,83 млн ночёвок 15,23 млн обеспечили иностранные гости. Это 96,2% общего показателя. Внутренние туристы провели в средствах размещения около 602 тыс. ночей. Внешний спрос определяет работу туристической и"
+      },
+      {
+        "id": "9399",
+        "date": "2026-12-23",
+        "title": "В России вдвое сократился ввод новых гостиничных номеров",
+        "country": "Россия",
+        "themes": [
+          "Отели и гостиничный бизнес",
+          "Инвестиции"
+        ],
+        "url": "https://internationalinvestment.biz/real-estate/9399-v-rossii-vdvoe-sokratilsja-vvod-novyh-gostinichnyh-nomerov.html",
+        "urls": {
+          "ru": "https://internationalinvestment.biz/real-estate/9399-v-rossii-vdvoe-sokratilsja-vvod-novyh-gostinichnyh-nomerov.html",
+          "en": "https://internationalinvestment.biz/en/real-estate/9399-russia-halves-the-number-of-new-hotel-rooms-opened-in-2026.html",
+          "he": "https://internationalinvestment.biz/he/real-estate/9399-be-rusya-heikef-hadrey-malon-hadashim-nehtakh.html",
+          "ka": "https://internationalinvestment.biz/ka/real-estate/9399-rusetshi-akhali-sastumro-nomrebis-gaeshva-ganakhevarda.html"
+        },
+        "excerpt": "# В России вдвое сократился ввод новых гостиничных номеров\n\n23 декабрь 2026\n\nCore-xp\n\nГостиничный рынок России завершает 2026 год с резким снижением темпов строительства. За пределами Москвы и Санкт-Петербурга особенно заметно сокращение ввода, уменьшаются и вложения в отрасль. При этом в столице растет предложение, хотя действующие гостиницы испытывают давление из-за снижения загрузки и тарифов.\n\n## Строительство гостиниц в России\n\nК середине декабря 2026 года в России появилось 17 отелей на 2900 номеров. До конца месяца ожидается открытие еще трех комплексов. С учетом этих проектов аналитики IBC Real Estate оценивают объем нового предложения в 3300 номеров — на 54% меньше, чем в 2025-м.\n\nВ Москве открылись пять гостиниц, объем ввода увеличился на 30%. В Санкт-Петербурге заработали три отеля (+3%). На эти два города приходится около 45% "
+      },
+      {
+        "id": "9398",
+        "date": "2026-12-23",
+        "title": "Польша: 190 млн злотых на арендное жильё в Гданьске",
+        "country": "Польша",
+        "themes": [
+          "Недвижимость",
+          "Инвестиции"
+        ],
+        "url": "https://internationalinvestment.biz/investments/9398-polsha-190-mln-zlotyh-na-arendnoe-zhile-v-gdanske.html",
+        "urls": {
+          "ru": "https://internationalinvestment.biz/investments/9398-polsha-190-mln-zlotyh-na-arendnoe-zhile-v-gdanske.html",
+          "en": "https://internationalinvestment.biz/en/investments/9398-urban-partners-secures-pln-190m-for-gdask-rental-housing.html",
+          "he": "https://internationalinvestment.biz/he/investments/9398-polin-190-milyon-zloti-lediyur-lehaskara-begdansk.html",
+          "ka": "https://internationalinvestment.biz/ka/investments/9398-poloneti-190-mln-zloti-gasaqiravebel-satskhovrebelze-gdanskshi.html"
+        },
+        "excerpt": "# Польша: 190 млн злотых на арендное жильё в Гданьске\n\n23 декабрь 2026\n\nWikimedia\n\nИнвестиционная группа Urban Partners привлекла около 190 млн злотых банковского финансирования для двух проектов арендного жилья в Гданьске. Об этом 7 декабря сообщил юридический консультант сделки Addleshaw Goddard. Кредит предоставил Erste Bank Polska. После завершения строительства под управлением платформы Lett появятся 646 квартир в районе Młode Miasto, на территории бывшей Гданьской судоверфи.\n\n### Два дома вместо промышленной территории\n\nПроекты реализует Cavare, компания группы Cavatina. Первый корпус рассчитан на 336 меблированных квартир, второй — на 310. По данным отраслевого CIJ.World, площадь квартир первого корпуса составит около 10,2 тыс. м², второго — около 10 тыс. м². В первом предусмотрены коммерческие помещения, спортивная и рабочая зоны,"
+      },
+      {
+        "id": "9395",
+        "date": "2026-12-23",
+        "title": "Кипр лидирует в ЕС по инвестициям в жилье",
+        "country": "Кипр",
+        "themes": [
+          "Недвижимость",
+          "Инвестиции"
+        ],
+        "url": "https://internationalinvestment.biz/investments/9395-kipr-lidiruet-v-es-po-investicijam-v-zhile.html",
+        "urls": {
+          "ru": "https://internationalinvestment.biz/investments/9395-kipr-lidiruet-v-es-po-investicijam-v-zhile.html",
+          "en": "https://internationalinvestment.biz/en/investments/9395-cyprus-leads-eu-in-housing-investment-as-a-share-of-gdp.html",
+          "he": "https://internationalinvestment.biz/he/investments/9395-kafrisin-movila-baichud-haeropi-behashkaot-badiyur.html",
+          "ka": "https://internationalinvestment.biz/ka/investments/9395-kviprosi-udzrav-konebashi-investitsiebit-evrokavshirshi-liderobs.html"
+        },
+        "excerpt": "# Кипр лидирует в ЕС по инвестициям в жилье\n\n23 декабрь 2026\n\n\n\nКипр занял первое место в ЕС по доле инвестиций в жилье в ВВП за 2025 год. По данным обзора Housing in Europe 2026, опубликованного Eurostat 26 ноября, показатель составил 8,3% против 5,1% в Евросоюзе. Германия и Испания также вошли в число лидеров. Для рынка недвижимости этот показатель характеризует масштаб вложений в жилищный фонд относительно экономики страны.\n\nНа Кипре доля выше общеевропейской на 3,2 процентного пункта. Показатель не измеряет доходность квартиры, долю иностранных покупателей или объем сделок на вторичном рынке. В странах с разным размером экономики высокий относительный показатель может соответствовать существенно разным абсолютным объемам. Eurostat отдельно сообщает, что в 2025 году разрешения на строительство в ЕС охватывали 1,6 млн жилых единиц. Поль"
+      },
+      {
+        "id": "9390",
+        "date": "2026-12-23",
+        "title": "Гостиничный рынок Греции: инвестиции и перспективы на 2027 год",
+        "country": "Греция",
+        "themes": [
+          "Отели и гостиничный бизнес",
+          "Инвестиции"
+        ],
+        "url": "https://internationalinvestment.biz/tourism/9390-gostinichnyj-rynok-grecii-investicii-i-perspektivy-na-2027-god.html",
+        "urls": {
+          "ru": "https://internationalinvestment.biz/tourism/9390-gostinichnyj-rynok-grecii-investicii-i-perspektivy-na-2027-god.html",
+          "en": "https://internationalinvestment.biz/en/tourism/9390-greeces-hotel-market-investment-and-outlook-for-2027.html",
+          "he": "https://internationalinvestment.biz/he/tourism/9390-shuk-hamelonot-shel-yavan-hashkaot-vetachziyot-2027.html",
+          "ka": "https://internationalinvestment.biz/ka/tourism/9390-saberdznetis-sastumroebis-bazari-investiciebi-perspeqtivebi-2027.html"
+        },
+        "excerpt": "# Гостиничный рынок Греции: инвестиции и перспективы на 2027 год\n\n23 декабрь 2026\n\nСolliers\n\nГостиничная недвижимость Греции привлекает крупный капитал, хотя владельцы отелей осторожнее оценивают перспективы расширения бизнеса. Интерес покупателей сосредоточен на курортных комплексах и объектах высокого класса. В 2027 году важным фактором для отрасли станет спрос на размещение за пределами летнего сезона.\n\n## Инвестиции в отели Греции\n\nИнтерес к инвестициям в отели Греции продолжает расти. За январь – сентябрь 2026 года объем сделок с гостиничной недвижимостью превысил 710 млн евро. По оценке Colliers, прирост относительно аналогичного периода 2025-го составил около 40% без учета продажи Four Seasons Astir Palace в Афинах. За предыдущие 10 лет среднегодовой показатель составлял около €500 млн.\n\nЗа последние пять лет общая стоимость продан"
+      },
+      {
+        "id": "9394",
+        "date": "2026-12-22",
+        "title": "Охраняемые территории Грузии посетили более 1,1 млн человек",
+        "country": "Грузия",
+        "themes": [
+          "Туризм"
+        ],
+        "url": "https://internationalinvestment.biz/business/9394-11-62.html",
+        "urls": {
+          "ru": "https://internationalinvestment.biz/business/9394-11-62.html",
+          "en": "https://internationalinvestment.biz/en/business/9394-georgia-protected-areas-over-1-million-visitors.html",
+          "he": "https://internationalinvestment.biz/he/business/9394-mispar-mevakrim-be-shmurot-hateva-shel-georgia-2026.html",
+          "ka": "https://internationalinvestment.biz/ka/business/9394-11-62.html"
+        },
+        "excerpt": "# Охраняемые территории Грузии посетили более 1,1 млн человек\n\n22 декабрь 2026\n\n\n\nВ январе – ноябре 2026 года Агентство охраняемых территорий Грузии зарегистрировало 1 104 666 посетителей, из которых 62% — иностранцы. Наибольшей популярностью пользуются природные достопримечательности Имерети и Самегрело. Для дальнейшего развития экотуризма в регионах расширяют сеть туристических маршрутов и строят новые визит-центры.\n\n## ТОП-5 природных достопримечательности Грузии\n\nЗа 11 месяцев национальные парки, пещеры и каньоны страны посетили 685 074 иностранца и 419 592 местных жителя. На пять самых востребованных объектов пришлось 68% всех посещений.\n\nПервое место в рейтинге заняла пещера Прометея (250 644 человека), второе — каньон Мартвили (208 877), третье — национальный парк Мтирала (129 237). В пятерку лидеров также вошли Сатаплия (91 752) и"
+      },
+      {
+        "id": "9393",
+        "date": "2026-12-22",
+        "title": "Услуги гостиниц и общепита в Грузии подорожали за год на 7,8%",
+        "country": "Грузия",
+        "themes": [
+          "Отели и гостиничный бизнес"
+        ],
+        "url": "https://internationalinvestment.biz/business/9393-78.html",
+        "urls": {
+          "ru": "https://internationalinvestment.biz/business/9393-78.html",
+          "en": "https://internationalinvestment.biz/en/business/9393-georgia-hotel-restaurant-prices-hit-record-high.html",
+          "he": "https://internationalinvestment.biz/he/business/9393-sherutei-hamlonaut-ve-hahasaada-be-georgia-hityakru.html",
+          "ka": "https://internationalinvestment.biz/ka/business/9393-78.html"
+        },
+        "excerpt": "# Услуги гостиниц и общепита в Грузии подорожали за год на 7,8%\n\n22 декабрь 2026\n\n\n\nВ ноябре 2026 года индекс цен производителей в сфере размещения и питания в Грузии вырос на 7,8% за 12 месяцев. По данным Национальной службы статистики (Geostat), после замедления в 2023–2025 годах темпы удорожания вновь ускорились. Наиболее устойчивый рост зафиксирован в сегменте общественного питания.\n\n## Динамика цен с 2020 года\n\nВ 2021 году услуги размещения и питания в Грузии подорожали в среднем на 10,7%. В 2022-м прирост составил еще 14,3%. За два года стоимость увеличилась на 26,5% относительно базового уровня.\n\nВ дальнейшем темпы удорожания замедлились. В 2023 году показатель составил 7,3%, в 2024-м — 6,6%, в 2025-м — 6%. Однако тенденция к увеличению стоимости услуг сохранилась.\n\nВ сентябре 2026 года совокупный индекс достиг 170,0 пункта — макси"
+      },
+      {
+        "id": "9392",
+        "date": "2026-12-22",
+        "title": "Грузия продолжает привлекать состоятельных туристов из стран Персидского залива",
+        "country": "Грузия",
+        "themes": [
+          "Туризм"
+        ],
+        "url": "https://internationalinvestment.biz/tourism/9392-gruziya-prodolzhaet-privlekat-turistov-iz-stran-zaliva.html",
+        "urls": {
+          "ru": "https://internationalinvestment.biz/tourism/9392-gruziya-prodolzhaet-privlekat-turistov-iz-stran-zaliva.html",
+          "en": "https://internationalinvestment.biz/en/tourism/9392-georgia-attracts-affluent-tourists-from-gulf-countries.html",
+          "he": "https://internationalinvestment.biz/he/tourism/9392-georgia-mamshikha-limshokh-tayarim-amiyim-mimdinot-hamifrats.html",
+          "ka": "https://internationalinvestment.biz/ka/tourism/9392-gruziya-prodolzhaet-privlekat-turistov-iz-stran-zaliva.html"
+        },
+        "excerpt": "# Грузия продолжает привлекать состоятельных туристов из стран Персидского залива\n\n22 декабрь 2026\n\n\n\nТуроператоры и инфлюенсеры из стран Персидского залива познакомились с туристическим потенциалом Грузии. Национальная администрация туризма продолжает маркетинговую кампанию с целью привлечения потоков состоятельных туристов из стран Персидского залива.\n\nВ рамках визита, организованного администрацией, зарубежные туроператоры встретились с грузинскими коллегами. Во встрече формата B2B приняли участие около 30 грузинских туристических компаний. Стороны обсудили возможности углубления сотрудничества и продвижения туристических продуктов Грузии. Особое внимание было уделено привлечению туристических групп на зимние курорты.\n\nВ ходе поездки иностранные гости также осмотрели туристическую инфраструктуру, отели и заведения питания в Тбилиси, Ка"
+      },
+      {
+        "id": "9391",
+        "date": "2026-12-22",
+        "title": "Иностранцы купили 48% квартир в Батуми",
+        "country": "Грузия",
+        "themes": [
+          "Недвижимость",
+          "Инвестиции"
+        ],
+        "url": "https://internationalinvestment.biz/real-estate/9391-48.html",
+        "urls": {
+          "ru": "https://internationalinvestment.biz/real-estate/9391-48.html",
+          "en": "https://internationalinvestment.biz/en/real-estate/9391-foreigners-account-for-batumi-apartments-november.html",
+          "he": "https://internationalinvestment.biz/he/real-estate/9391-benovember-arba-im-ushmoneh-ahuz-midirot-batumi-nekne-al-yedei-zarim.html",
+          "ka": "https://internationalinvestment.biz/ka/real-estate/9391-48.html"
+        },
+        "excerpt": "# Иностранцы купили 48% квартир в Батуми\n\n22 декабрь 2026\n\n\n\nВ ноябре 2026 года в Батуми продали 1503 квартиры — на 2% меньше, чем за аналогичный месяц 2025-го. При этом объем рынка в денежном выражении увеличился на 6,9%, до 102 млн долларов США. Доля иностранных покупателей в новых и старых жилых проектах составила 48%.\n\nСредневзвешенная цена жилья в новостройках выросла на 3,2% за 12 месяцев, достигнув $1395 за кв. м. В первичном сегменте показатель снизился на 9,1%, во вторичном — увеличился на 7,7%.\n\nНа динамику стоимости квартир у застройщиков повлияла единовременная регистрация сделок в нескольких жилых комплексах в сопоставимые периоды 2025 и 2026 годов. Без учета этих проектов рост составил 2,6%.\n\nРегистрация договоров на первичном рынке часто происходит с задержкой, из-за чего статистика может не в полной мере отражать актуальны"
+      },
+      {
+        "id": "9387",
+        "date": "2026-12-22",
+        "title": "Инвестиции в отели Казахстана: доходность и риски",
+        "country": "Казахстан",
+        "themes": [
+          "Отели и гостиничный бизнес",
+          "Инвестиции"
+        ],
+        "url": "https://internationalinvestment.biz/tourism/9387-investicii-v-oteli-kazahstana-dohodnost-i-riski.html",
+        "urls": {
+          "ru": "https://internationalinvestment.biz/tourism/9387-investicii-v-oteli-kazahstana-dohodnost-i-riski.html",
+          "en": "https://internationalinvestment.biz/en/tourism/9387-hotel-investment-in-kazakhstan-returns-and-risks.html",
+          "he": "https://internationalinvestment.biz/he/tourism/9387-hashkaot-bemlonot-bekazakhstan-tsua-vesikonim.html",
+          "ka": "https://internationalinvestment.biz/ka/tourism/9387-investiciebi-qazaqetis-sastumroebshi-shemosavlianoba-da-riskebi.html"
+        },
+        "excerpt": "# Инвестиции в отели Казахстана: доходность и риски\n\n22 декабрь 2026\n\nGov.kz\n\nДоходы гостиниц и других мест размещения Казахстана за девять месяцев 2026 года увеличились на 14,5%. Однако развитие отрасли не устраняет дисбаланс в структуре предложения. В Алматы загрузка отелей категории «три звезды» выше, чем в премиальном сегменте, а дорогие кредиты сдерживают строительство новых гостиниц, отмечают эксперты Colliers.\n\n## Туризм в Казахстане\n\nЗа январь – сентябрь 2026 года в гостиницах и других объектах размещения остановились 7,2 млн жителей страны — на 7,5% больше, чем за аналогичный период 2025-го. Число иностранных гостей увеличилось на 5,8%, до 1,15 млн. Доходы отрасли достигли 306,9 млрд тенге ($661,8 млн), по данным Министерства туризма и спорта.\n\nВ стране насчитывается 4842 объекта размещения — на 343 больше, чем в 2025-м. Общая вм"
+      },
+      {
+        "id": "9389",
+        "date": "2026-12-22",
+        "title": "США вводят проверку соцсетей при получении гражданства",
+        "country": "США",
+        "themes": [
+          "ВНЖ и миграция"
+        ],
+        "url": "https://internationalinvestment.biz/migration/9389-ssha-vvodjat-proverku-socsetej-pri-poluchenii-grazhdanstva.html",
+        "urls": {
+          "ru": "https://internationalinvestment.biz/migration/9389-ssha-vvodjat-proverku-socsetej-pri-poluchenii-grazhdanstva.html",
+          "en": "https://internationalinvestment.biz/en/migration/9389-us-introduces-social-media-screening-for-citizenship-applicants.html",
+          "he": "https://internationalinvestment.biz/he/migration/9389-arhab-manhiga-bdikat-reshatot-hevratiyot.html",
+          "ka": "https://internationalinvestment.biz/ka/migration/9389-ashsh-mokalakeobis-mighebisas-sotsialuri-kselebis-shemotsmebas-itskebs.html"
+        },
+        "excerpt": "# США вводят проверку соцсетей при получении гражданства\n\n22 декабрь 2026\n\n\n\nС 19 января 2027 года претендентам на гражданство США предстоит раскрывать сведения обо всех аккаунтах в социальных сетях за пять лет. Власти расширили перечень персональных данных в анкете на натурализацию. Дополнительная информация нужна для выявления мошенничества и потенциальных угроз национальной безопасности.\n\n## Новая анкета на гражданство США\n\nСлужба гражданства и иммиграции США (USCIS) 17 декабря 2026 года представила обновленную анкету на натурализацию. Объем формы N-400, по данным американского сервиса Clearbox, увеличился с 14 до 26 страниц. С 19 января 2027 года ведомство будет отклонять заявления на прежних бланках, если они поданы электронно или отправлены по почте начиная с этой даты.\n\nИностранцам потребуется указать действующие, удаленные и неакт"
+      },
+      {
+        "id": "9388",
+        "date": "2026-12-22",
+        "title": "Италия меняет правила покупки жилья: что нужно знать иностранцам в 2027 году",
+        "country": "Италия",
+        "themes": [
+          "Недвижимость",
+          "Налоги для инвесторов",
+          "Регулирование и правила для иностранных покупателей"
+        ],
+        "url": "https://internationalinvestment.biz/real-estate/9388-italija-menjaet-pravila-pokupki-zhilja-chto-nuzhno-znat-inostrancam-v-2027-godu.html",
+        "urls": {
+          "ru": "https://internationalinvestment.biz/real-estate/9388-italija-menjaet-pravila-pokupki-zhilja-chto-nuzhno-znat-inostrancam-v-2027-godu.html",
+          "en": "https://internationalinvestment.biz/en/real-estate/9388-italy-plans-to-change-home-buying-rules-what-foreign-buyers-need-to-know-in-2027.html",
+          "he": "https://internationalinvestment.biz/he/real-estate/9388-italya-meshana-et-klalei-rekhishat-hadiur-2027.html",
+          "ka": "https://internationalinvestment.biz/ka/real-estate/9388-italia-satskhovreblis-shedzenis-tsesebs-tsvlis-2027.html"
+        },
+        "excerpt": "# Италия меняет правила покупки жилья: что нужно знать иностранцам в 2027 году\n\n22 декабрь 2026\n\nUnsplash\n\n**Италия планирует дать покупателям недвижимости два года вместо 18 месяцев на регистрацию по месту жительства для получения налоговой льготы. Поправка вошла в проект бюджета на 2027 год. Если ее примут, иностранцам будет проще соблюдать установленные законом сроки.**\n\n## Налоговые изменения в 2027 году\n\nПроект бюджета Италии на 2027 год предусматривает смягчение условий получения налоговой льготы при покупке первого жилья (Prima Casa). Одно из основных требований — регистрация в качестве резидента муниципалитета, где находится недвижимость. Законодатели предлагают увеличить отведенный для этого срок с 18 до 24 месяцев.\n\nПраво на Prima Casa также дает работа в муниципалитете, где приобретается квартира или дом. Ограничения действуют "
+      },
+      {
         "id": "9381",
-        "date": "2026-12-21",
-        "title": "В ноябре 2026 года в Тбилиси зарегистрировано 4 353 сделки с квартирами",
+        "date": "2026-12-22",
+        "title": "Продажи квартир в Тбилиси выросли на 17,4% в ноябре 2026 года",
         "country": "Грузия",
         "themes": [
           "Недвижимость",
@@ -15675,386 +17677,98 @@
         "url": "https://internationalinvestment.biz/real-estate/9381-2026-4-353.html",
         "urls": {
           "ru": "https://internationalinvestment.biz/real-estate/9381-2026-4-353.html",
+          "en": "https://internationalinvestment.biz/en/real-estate/9381-tbilisi-records-4353-apartment-deals-november-2026.html",
+          "he": "https://internationalinvestment.biz/he/real-estate/9381-benovember-2026-nirshemu-betbilisi-4353-iskaot-dirot.html",
           "ka": "https://internationalinvestment.biz/ka/real-estate/9381-2026-4-353.html"
-        }
+        },
+        "excerpt": "# Продажи квартир в Тбилиси выросли на 17,4% в ноябре 2026 года\n\n22 декабрь 2026\n\n\n\nВ ноябре 2026 года в Тбилиси зарегистрировали 4353 сделки с квартирами — на 17,4% больше, чем за аналогичный период 2025-го. Объем рынка жилой недвижимости достиг 395 млн долларов, увеличившись за год на 34,4%, сообщает Colliers Georgia.\n\nНовостройки подорожали во всех районах грузинской столицы. По сравнению с ноябрем 2025 года средневзвешенная цена продажи на окраинах повысилась на 13,4%, в расширенном центре — на 16,2%, в центральной части города — на 9,9%.\n\nВ целом по Тбилиси стоимость жилья на первичном рынке увеличилась на 16,7% в годовом выражении, на вторичном — на 7,3%.\n\nЗначительное подорожание квартир в новостройках может быть связано с началом регистрации сделок по нескольким дорогостоящим проектам. Продажи на первичном рынке часто оформляют с "
       },
       {
-        "id": "9378",
-        "date": "2026-12-21",
-        "title": "Агрегаторы оказались дешевле сайтов отелей в 32% сравнений",
-        "country": "Мир",
-        "themes": [
-          "Отели и гостиничный бизнес"
-        ],
-        "url": "https://internationalinvestment.biz/tourism/9378-agregatory-okazalis-deshevle-sajtov-otelej-v-32-sravnenij.html",
-        "urls": {
-          "ru": "https://internationalinvestment.biz/tourism/9378-agregatory-okazalis-deshevle-sajtov-otelej-v-32-sravnenij.html",
-          "en": "https://internationalinvestment.biz/en/tourism/9378-otas-undercut-hotel-websites-in-32-of-black-friday-comparisons.html",
-          "he": "https://internationalinvestment.biz/he/tourism/9378-atrey-hazmanot-zolim-me-atrey-melonot.html",
-          "ka": "https://internationalinvestment.biz/ka/tourism/9378-agregatorebi-sastumroebis-saitebze-iafi-agmochnda.html"
-        }
-      },
-      {
-        "id": "9379",
-        "date": "2026-12-21",
-        "title": "Россияне без загранпаспорта не могут оформить ВНЖ Армении",
-        "country": "Армения",
+        "id": "9386",
+        "date": "2026-12-22",
+        "title": "Израиль планирует принять миллион репатриантов за 10 лет",
+        "country": "Израиль",
         "themes": [
           "ВНЖ и миграция"
         ],
-        "url": "https://internationalinvestment.biz/migration/9379-rossijane-bez-zagranpasporta-ne-mogut-oformit-vnzh-armenii.html",
+        "url": "https://internationalinvestment.biz/migration/9386-izrail-planiruet-prinjat-million-repatriantov-za-10-let.html",
         "urls": {
-          "ru": "https://internationalinvestment.biz/migration/9379-rossijane-bez-zagranpasporta-ne-mogut-oformit-vnzh-armenii.html",
-          "en": "https://internationalinvestment.biz/en/migration/9379-russians-without-international-passports-cannot-obtain-armenian-residence-permits.html",
-          "he": "https://internationalinvestment.biz/he/migration/9379-ezrahei-rusia-lelo-darkon-zar-armenia.html",
-          "ka": "https://internationalinvestment.biz/ka/migration/9379-rusetis-mokalaqeebi-sazgvargaretis-pasportis-gareshe-somkhetis-binadrobis-nebartvas-ver.html"
-        }
+          "ru": "https://internationalinvestment.biz/migration/9386-izrail-planiruet-prinjat-million-repatriantov-za-10-let.html",
+          "en": "https://internationalinvestment.biz/en/migration/9386-israel-plans-to-welcome-one-million-new-immigrants-in-10-years.html",
+          "he": "https://internationalinvestment.biz/he/migration/9386-yisrael-metakhnenet-liklot-milyon-olim-betokh-asor.html",
+          "ka": "https://internationalinvestment.biz/ka/migration/9386-israeli-at-tselitsadshi-milion-repatriants-miighebs.html"
+        },
+        "excerpt": "# Израиль планирует принять миллион репатриантов за 10 лет\n\n22 декабрь 2026\n\nUnsplash\n\nНовое правительство Израиля во главе с Гади Айзенкотом намерено привлечь миллион репатриантов в течение десяти лет. Коалиционное соглашение предусматривает расширение программ поддержки переселенцев и пересмотр размера финансовой помощи. Эти меры особенно актуальны в условиях сокращения репатриации и отрицательного миграционного сальдо.\n\n## Новая программа репатриации\n\n10 декабря 2026 года Кнессет утвердил состав нового правительства. Коалиционное соглашение предусматривает разработку национальной программы переселения и интеграции людей, имеющих право на репатриацию в Израиль. Для достижения заявленной цели потребуется принимать в среднем 100 000 человек ежегодно.\n\nПравительство планирует изменить размер «корзины абсорбции» — финансовой помощи новым ре"
       },
       {
-        "id": "9377",
-        "date": "2026-12-21",
-        "title": "Георгий Романадзе: Аджарии необходимо выходить за рамки туризма и строительства",
-        "country": "Грузия",
-        "themes": [
-          "Недвижимость",
-          "Инвестиции",
-          "Туризм",
-          "Отели и гостиничный бизнес"
-        ],
-        "url": "https://internationalinvestment.biz/real-estate/9377-razvitie-nedvizhimosti-i-ekonomiki-adzharii.html",
-        "urls": {
-          "ru": "https://internationalinvestment.biz/real-estate/9377-razvitie-nedvizhimosti-i-ekonomiki-adzharii.html",
-          "en": "https://internationalinvestment.biz/en/real-estate/9377-adjara-real-estate-investment-romanadze-interview.html",
-          "he": "https://internationalinvestment.biz/he/real-estate/9377-chashuv-lehaarikh-et-haanaf-lo-rak-lefi-habniya.html",
-          "ka": "https://internationalinvestment.biz/ka/real-estate/9377-razvitie-nedvizhimosti-i-ekonomiki-adzharii.html"
-        }
-      },
-      {
-        "id": "9376",
-        "date": "2026-12-21",
-        "title": "Peachtree получила отель Hilton через выкуп долга",
-        "country": "США",
-        "themes": [
-          "Недвижимость",
-          "Инвестиции",
-          "Отели и гостиничный бизнес"
-        ],
-        "url": "https://internationalinvestment.biz/real-estate/9376-peachtree-poluchila-otel-hilton-cherez-vykup-dolga.html",
-        "urls": {
-          "ru": "https://internationalinvestment.biz/real-estate/9376-peachtree-poluchila-otel-hilton-cherez-vykup-dolga.html",
-          "en": "https://internationalinvestment.biz/en/real-estate/9376-peachtree-takes-ownership-of-seattle-hilton-branded-hotel-through-debt.html",
-          "he": "https://internationalinvestment.biz/he/real-estate/9376-peachtree-kibla-baalut-al-malon-hilton.html",
-          "ka": "https://internationalinvestment.biz/ka/real-estate/9376-peachtreem-hiltonis-sastumro-valit-sheidzina.html"
-        }
-      },
-      {
-        "id": "9368",
-        "date": "2026-12-21",
-        "title": "Мальта приняла более 4 млн туристических поездок",
-        "country": "Мальта",
-        "themes": [
-          "Туризм"
-        ],
-        "url": "https://internationalinvestment.biz/tourism/9368-malta-prinjala-bolee-4-mln-turisticheskih-poezdok.html",
-        "urls": {
-          "ru": "https://internationalinvestment.biz/tourism/9368-malta-prinjala-bolee-4-mln-turisticheskih-poezdok.html",
-          "en": "https://internationalinvestment.biz/en/tourism/9368-malta-surpasses-four-million-tourist-trips-in-ten-months.html",
-          "he": "https://internationalinvestment.biz/he/tourism/9368-malta-rashma-yoter-mi-arbaa-milyon-bikurei-tayarim.html",
-          "ka": "https://internationalinvestment.biz/ka/tourism/9368-maltam-4-milionze-meti-turistuli-viziti-miigo.html"
-        }
-      },
-      {
-        "id": "9372",
-        "date": "2026-12-21",
-        "title": "Рождество и Новый год в Бельгии: спрос на аренду жилья и цены",
-        "country": "Бельгия",
-        "themes": [
-          "Недвижимость",
-          "Туризм"
-        ],
-        "url": "https://internationalinvestment.biz/tourism/9372-rozhdestvo-i-novyj-god-v-belgii-spros-na-arendu-zhilja-i-ceny.html",
-        "urls": {
-          "ru": "https://internationalinvestment.biz/tourism/9372-rozhdestvo-i-novyj-god-v-belgii-spros-na-arendu-zhilja-i-ceny.html",
-          "en": "https://internationalinvestment.biz/en/tourism/9372-christmas-and-new-year-in-belgium-rental-demand-and-prices.html",
-          "he": "https://internationalinvestment.biz/he/tourism/9372-hag-hamolad-hashana-hakhadasha-belgiya-mehirim.html",
-          "ka": "https://internationalinvestment.biz/ka/tourism/9372-shoba-da-akhali-tseli-belgiashi-ijaris-fasebi.html"
-        }
-      },
-      {
-        "id": "9375",
-        "date": "2026-12-19",
-        "title": "Рача планирует стать центром зимнего туризма: канатные дороги, горнолыжные трассы и проект на $60 млн",
-        "country": "Грузия",
-        "themes": [
-          "Туризм",
-          "Инвестиции"
-        ],
-        "url": "https://internationalinvestment.biz/business/9375-60.html",
-        "urls": {
-          "ru": "https://internationalinvestment.biz/business/9375-60.html",
-          "en": "https://internationalinvestment.biz/en/business/9375-racha-winter-tourism-hub-ski-resort-60m-project.html",
-          "he": "https://internationalinvestment.biz/he/business/9375-racha-mitkanenet-lehafokh-lemerkaz-tayarut-khoref.html",
-          "ka": "https://internationalinvestment.biz/ka/business/9375-60.html"
-        }
-      },
-      {
-        "id": "9374",
-        "date": "2026-12-19",
-        "title": "В Батуми на месте бывшего кафе «Церодена» планируется строительство нового коммерческого объекта",
-        "country": "Грузия",
-        "themes": [
-          "Недвижимость",
-          "Инвестиции"
-        ],
-        "url": "https://internationalinvestment.biz/business/9374-v-batumi-na-meste-kafe-tserodena-postroyat-komercheskiy-obekt.html",
-        "urls": {
-          "ru": "https://internationalinvestment.biz/business/9374-v-batumi-na-meste-kafe-tserodena-postroyat-komercheskiy-obekt.html",
-          "en": "https://internationalinvestment.biz/en/business/9374-commercial-facility-batumi-tserodena-site.html",
-          "he": "https://internationalinvestment.biz/he/business/9374-bebatumi-metukhnan-mivne-mishari-hadash-bimkom-tserodena.html",
-          "ka": "https://internationalinvestment.biz/ka/business/9374-v-batumi-na-meste-kafe-tserodena-postroyat-komercheskiy-obekt.html"
-        }
-      },
-      {
-        "id": "9382",
-        "date": "2026-12-21",
-        "title": "Европа лидирует в мировом рейтинге потребления алкоголя",
-        "country": "Мир",
-        "themes": [],
-        "url": "https://internationalinvestment.biz/ratings/9382-evropa-lidiruet-v-mirovom-rejtinge-potreblenija-alkogolja.html",
-        "urls": {
-          "ru": "https://internationalinvestment.biz/ratings/9382-evropa-lidiruet-v-mirovom-rejtinge-potreblenija-alkogolja.html",
-          "en": "https://internationalinvestment.biz/en/ratings/9382-europe-leads-the-global-alcohol-consumption-ranking.html"
-        }
-      },
-      {
-        "id": "9373",
-        "date": "2026-12-18",
-        "title": "ЕС ужесточает правила выдачи шенгенских виз россиянам",
-        "country": "ЕС",
-        "themes": [
-          "ВНЖ и миграция"
-        ],
-        "url": "https://internationalinvestment.biz/tourism/9373-es-uzhestochaet-pravila-vydachi-shengenskih-viz-rossijanam.html",
-        "urls": {
-          "ru": "https://internationalinvestment.biz/tourism/9373-es-uzhestochaet-pravila-vydachi-shengenskih-viz-rossijanam.html",
-          "en": "https://internationalinvestment.biz/en/tourism/9373-eu-tightens-schengen-visa-rules-for-russians.html",
-          "he": "https://internationalinvestment.biz/he/tourism/9373-haichud-haeropi-machmir-klalei-ashrot-shengen.html",
-          "ka": "https://internationalinvestment.biz/ka/tourism/9373-evrokavshiri-amkatsrebs-shengens-rusebistvis.html"
-        }
-      },
-      {
-        "id": "9371",
-        "date": "2026-12-18",
-        "title": "«Открой для себя Сванетию — впечатляющее зимнее направление Грузии»: Condé Nast Traveller",
-        "country": "Грузия",
-        "themes": [
-          "Туризм"
-        ],
-        "url": "https://internationalinvestment.biz/tourism/9371-conde-nast-traveller.html",
-        "urls": {
-          "ru": "https://internationalinvestment.biz/tourism/9371-conde-nast-traveller.html",
-          "en": "https://internationalinvestment.biz/en/tourism/9371-discover-svaneti-georgia-winter-destination.html",
-          "he": "https://internationalinvestment.biz/he/tourism/9371-galu-et-svaneti-yaad-khoref-marhiv.html",
-          "ka": "https://internationalinvestment.biz/ka/tourism/9371-conde-nast-traveller.html"
-        }
-      },
-      {
-        "id": "9369",
-        "date": "2026-12-18",
-        "title": "Посол Израиля в Грузии Валид Абу Хайя: отношения грузинского и еврейского народов уникальны",
-        "country": "Грузия",
-        "themes": [
-          "Инвестиции",
-          "Туризм",
-          "Недвижимость"
-        ],
-        "url": "https://internationalinvestment.biz/tourism/9369-posol-izrailja-v-gruzii-valid-abu-hajja-adzharija-i-batumi-stali-odnimi-iz-glavnyh-napravlenij-dlja-izrailskih-turistov-i-investorov.html",
-        "urls": {
-          "ru": "https://internationalinvestment.biz/tourism/9369-posol-izrailja-v-gruzii-valid-abu-hajja-adzharija-i-batumi-stali-odnimi-iz-glavnyh-napravlenij-dlja-izrailskih-turistov-i-investorov.html",
-          "en": "https://internationalinvestment.biz/en/tourism/9369-israeli-ambassador-to-georgia-walid-abu-haya-adjara-and-batumi-have-become-some-of-the-top-destinations-for-israeli-tourists-and-investors.html",
-          "he": "https://internationalinvestment.biz/he/tourism/9369-shagrir-israel-begorgia-adjara-batumi-investors.html",
-          "ka": "https://internationalinvestment.biz/ka/tourism/9369-posol-izrailja-v-gruzii-valid-abu-hajja-adzharija-i-batumi-stali-odnimi-iz-glavnyh-napravlenij-dlja-izrailskih-turistov-i-investorov.html"
-        }
-      },
-      {
-        "id": "9370",
-        "date": "2026-12-18",
-        "title": "Туристические продукты Аджарии на рынке Франции",
-        "country": "Грузия",
-        "themes": [
-          "Инвестиции",
-          "Туризм"
-        ],
-        "url": "https://internationalinvestment.biz/tourism/9370-turisticheskie-produkty-adzharii-na-rynke-francii.html",
-        "urls": {
-          "ru": "https://internationalinvestment.biz/tourism/9370-turisticheskie-produkty-adzharii-na-rynke-francii.html",
-          "en": "https://internationalinvestment.biz/en/tourism/9370-adjara-tourism-products-french-market.html",
-          "he": "https://internationalinvestment.biz/he/tourism/9370-motsarey-hatayarut-shel-adjara-bashuk-hatzarfati.html",
-          "ka": "https://internationalinvestment.biz/ka/tourism/9370-turisticheskie-produkty-adzharii-na-rynke-francii.html"
-        }
-      },
-      {
-        "id": "9367",
-        "date": "2026-12-18",
-        "title": "В Испании изменили налоги на доходы от аренды жилья",
+        "id": "9383",
+        "date": "2026-12-22",
+        "title": "Жилье в Испании дорожает вдвое быстрее зарплат",
         "country": "Испания",
         "themes": [
+          "Недвижимость"
+        ],
+        "url": "https://internationalinvestment.biz/real-estate/9383-zhile-v-ispanii-dorozhaet-vdvoe-bystree-zarplat.html",
+        "urls": {
+          "ru": "https://internationalinvestment.biz/real-estate/9383-zhile-v-ispanii-dorozhaet-vdvoe-bystree-zarplat.html",
+          "en": "https://internationalinvestment.biz/en/real-estate/9383-housing-prices-in-spain-are-rising-twice-as-fast-as-wages.html",
+          "he": "https://internationalinvestment.biz/he/real-estate/9383-mehirei-hadiyur-bisfarad-mezankim-beketzev-kaful.html",
+          "ka": "https://internationalinvestment.biz/ka/real-estate/9383-espanetshi-satskhovrebeli-khelfasebze-ortsjer-swrafad-dzvirdeba.html"
+        },
+        "excerpt": "# Жилье в Испании дорожает вдвое быстрее зарплат\n\n22 декабрь 2026\n\nUnsplash\n\n**С 2018 года до середины 2026 года цены на жилье в Испании выросли на 74%, а номинальные зарплаты — на 32%, подсчитали аналитики Freemarket Corporate Intelligence. Инфляция и рост налоговой нагрузки ограничивают покупательную способность населения. Приобретение собственного жилья становится менее доступным даже для среднего класса.**\n\n## Рост зарплат и инфляция в Испании\n\nС 2018 по 2025 год номинальный ВВП Испании увеличился почти на 40% — с 1,21 до 1,69 трлн евро. Средний заработок в расчете на одного работника вырос с €24 009 в 2018-м до €29 540 в 2024-м (+23%). За этот период потребительские цены повысились на 19,4%.\n\nК 2025 году накопленная инфляция достигла 22,6%, а реальная оплата труда увеличилась лишь на 3,5%, подсчитали аналитики Freemarket Corporate In"
+      },
+      {
+        "id": "9380",
+        "date": "2026-12-22",
+        "title": "Греция начинает масштабную ревизию недвижимости",
+        "country": "Греция",
+        "themes": [
           "Недвижимость",
-          "Инвестиции",
           "Налоги для инвесторов"
         ],
-        "url": "https://internationalinvestment.biz/real-estate/9367-v-ispanii-izmenili-nalogi-na-dohody-ot-arendy-zhilja.html",
+        "url": "https://internationalinvestment.biz/real-estate/9380-grecija-nachinaet-masshtabnuju-reviziju-nedvizhimosti.html",
         "urls": {
-          "ru": "https://internationalinvestment.biz/real-estate/9367-v-ispanii-izmenili-nalogi-na-dohody-ot-arendy-zhilja.html",
-          "en": "https://internationalinvestment.biz/en/real-estate/9367-spain-changes-taxation-of-rental-income-from-housing.html",
-          "he": "https://internationalinvestment.biz/he/real-estate/9367-bisfarad-shinu-et-hamisuy-al-hakhnasot-miskhirot.html",
-          "ka": "https://internationalinvestment.biz/ka/real-estate/9367-espanetshi-sacxovreblis-gaqiravebis-gadasaxadebi-sheicvala.html"
-        }
+          "ru": "https://internationalinvestment.biz/real-estate/9380-grecija-nachinaet-masshtabnuju-reviziju-nedvizhimosti.html",
+          "en": "https://internationalinvestment.biz/en/real-estate/9380-greece-begins-a-sweeping-review-of-property-records.html",
+          "he": "https://internationalinvestment.biz/he/real-estate/9380-yavan-matchila-bebdika-mekifa-shel-nadlan.html",
+          "ka": "https://internationalinvestment.biz/ka/real-estate/9380-saberdzneti-udzravi-konebis-masshtabur-revizias-itskhebs.html"
+        },
+        "excerpt": "# Греция начинает масштабную ревизию недвижимости\n\n22 декабрь 2026\n\nEuro2day\n\nГреция объединяет налоговые, кадастровые и муниципальные данные о недвижимости в едином цифровом реестре. Реформа позволит выявить незадекларированные объекты, неучтенные площади и изменения в назначении помещений. Собственники смогут исправить сведения без штрафов, но задолженность по муниципальным сборам придется погасить.\n\n## Новый реестр недвижимости в Греции\n\nВ декабре 2026 года правительство Греции внесло в парламент законопроект, позволяющий собственникам уточнить площадь и назначение недвижимости без штрафов. Он дополняет налоговую амнистию, утвержденную в ноябре. Обе меры связаны с подготовкой к запуску цифрового реестра собственности и управления недвижимостью (MIDA).\n\nРешение о создании единого реестра недвижимости в Греции приняли в 2025 году. В нем "
       },
       {
-        "id": "9366",
-        "date": "2026-12-18",
-        "title": "RevPAR отелей США вырос на 8,6% за праздничную неделю",
-        "country": "США",
+        "id": "9385",
+        "date": "2026-12-21",
+        "title": "На обновление «Тбилиси Централ» выделят 10 миллионов лари",
+        "country": "Грузия",
         "themes": [
-          "Отели и гостиничный бизнес"
+          "Недвижимость",
+          "Инвестиции"
         ],
-        "url": "https://internationalinvestment.biz/tourism/9366-revpar-otelej-ssha-vyros-na-86-za-prazdnichnuju-nedelju.html",
+        "url": "https://internationalinvestment.biz/business/9385-10-2027.html",
         "urls": {
-          "ru": "https://internationalinvestment.biz/tourism/9366-revpar-otelej-ssha-vyros-na-86-za-prazdnichnuju-nedelju.html",
-          "en": "https://internationalinvestment.biz/en/tourism/9366-us-hotel-revpar-rises-86-in-thanksgiving-week.html",
-          "he": "https://internationalinvestment.biz/he/tourism/9366-revpar-melonot-arhav-ala-bshavua-hag.html",
-          "ka": "https://internationalinvestment.biz/ka/tourism/9366-ashsh-sastumroebis-revpar-sadgesastsaulo-kvirashi-gaizarda.html"
-        }
+          "ru": "https://internationalinvestment.biz/business/9385-10-2027.html",
+          "en": "https://internationalinvestment.biz/en/business/9385-tbilisi-central-renovation-project-2027.html",
+          "he": "https://internationalinvestment.biz/he/business/9385-chidush-tbilisi-central-asara-milyon-lari.html",
+          "ka": "https://internationalinvestment.biz/ka/business/9385-10-2027.html"
+        },
+        "excerpt": "# На обновление «Тбилиси Централ» выделят 10 миллионов лари\n\n21 декабрь 2026\n\n\n\nВ столице Грузии продолжается масштабная реконструкция комплекса «Тбилиси Централ», объединяющего железнодорожный вокзал и торговый центр. Компания инвестирует в проект около 10 млн лари. Полностью завершить работы планируется к концу 2027 года. Модернизация затронет коммерческие площади, пассажирские зоны и железнодорожные платформы.\n\n## **Инвестиции и масштабы реконструкции**\n\nРаботы в «Тбилиси Централ» проходят в несколько этапов. Исполнительный директор компании Леван Каралашвили сообщил, что проект предусматривает обновление 5000 кв. м. Особое внимание уделят организации пространства для пассажиров.\n\n«Мы заявили и распространили информацию о том, что инвестируем около 10 миллионов лари в „Тбилиси Централ“, расширяется площадь в 5000 квадратных метров. То,"
       },
       {
-        "id": "9365",
-        "date": "2026-12-18",
-        "title": "В городах ЕС доступная арендная площадь составляет 57 м²",
-        "country": "ЕС",
+        "id": "9384",
+        "date": "2026-12-21",
+        "title": "Цены на стройматериалы в Грузии достигли исторического максимума",
+        "country": "Грузия",
         "themes": [
           "Недвижимость"
         ],
-        "url": "https://internationalinvestment.biz/real-estate/9365-v-gorodah-es-dostupnaja-arendnaja-ploschad-sostavljaet-57-m.html",
+        "url": "https://internationalinvestment.biz/business/9384-2026.html",
         "urls": {
-          "ru": "https://internationalinvestment.biz/real-estate/9365-v-gorodah-es-dostupnaja-arendnaja-ploschad-sostavljaet-57-m.html",
-          "en": "https://internationalinvestment.biz/en/real-estate/9365-eu-city-households-can-afford-57-m-of-rent-on-average.html",
-          "he": "https://internationalinvestment.biz/he/real-estate/9365-be-arei-ha-ichud-ha-eropi-shetach-sekhirut.html",
-          "ka": "https://internationalinvestment.biz/ka/real-estate/9365-evrokavshiris-kalakebshi-khelmisatsvdomi-saijaro-partobi-57-m2.html"
-        }
-      },
-      {
-        "id": "9364",
-        "date": "2026-12-18",
-        "title": "Около Ботанического сада в Батуми построят 16-этажный жилой комплекс — концепция SENSA by TEMPO",
-        "country": "Грузия",
-        "themes": [
-          "Недвижимость",
-          "Инвестиции"
-        ],
-        "url": "https://internationalinvestment.biz/business/9364-16-sensa-by-tempo.html",
-        "urls": {
-          "ru": "https://internationalinvestment.biz/business/9364-16-sensa-by-tempo.html",
-          "en": "https://internationalinvestment.biz/en/business/9364-sensa-by-tempo-batumi-botanical-garden.html",
-          "he": "https://internationalinvestment.biz/he/business/9364-leyad-hagan-habotani-bebatumi-yibaneh-mitkham.html",
-          "ka": "https://internationalinvestment.biz/ka/business/9364-16-sensa-by-tempo.html"
-        }
-      },
-      {
-        "id": "9363",
-        "date": "2026-12-17",
-        "title": "В Телави открылся первый ресторан McDonald's: инвестиции почти 9,7 млн лари и более 60 рабочих мест",
-        "country": "Грузия",
-        "themes": [
-          "Инвестиции"
-        ],
-        "url": "https://internationalinvestment.biz/business/9363-97-60.html",
-        "urls": {
-          "ru": "https://internationalinvestment.biz/business/9363-97-60.html",
-          "en": "https://internationalinvestment.biz/en/business/9363-first-mcdonalds-opens-in-telavi-georgia.html",
-          "he": "https://internationalinvestment.biz/he/business/9363-niftach-snif-mcdonalds-rishon-betelavi-hashkaa.html",
-          "ka": "https://internationalinvestment.biz/ka/business/9363-97-60.html"
-        }
-      },
-      {
-        "id": "9362",
-        "date": "2026-12-17",
-        "title": "«Я бы предложил партнерам из Китая и США единый маршрут по Кавказу с началом в Тбилиси» — Мамука Бердзенишвили",
-        "country": "Грузия",
-        "themes": [
-          "Туризм",
-          "Отели и гостиничный бизнес"
-        ],
-        "url": "https://internationalinvestment.biz/business/9362-edinyj-marshrut-po-kavkazu-mamuka-berdzenishvili.html",
-        "urls": {
-          "ru": "https://internationalinvestment.biz/business/9362-edinyj-marshrut-po-kavkazu-mamuka-berdzenishvili.html",
-          "en": "https://internationalinvestment.biz/en/business/9362-unified-caucasus-route-mamuka-berdzenishvili.html",
-          "he": "https://internationalinvestment.biz/he/business/9362-maslul-meuhad-bakavkaz-mamuka-berdzenishvili.html",
-          "ka": "https://internationalinvestment.biz/ka/business/9362-edinyj-marshrut-po-kavkazu-mamuka-berdzenishvili.html"
-        }
-      },
-      {
-        "id": "9361",
-        "date": "2026-12-17",
-        "title": "Самые загруженные аэропорты Евросоюза",
-        "country": "ЕС",
-        "themes": [
-          "Туризм"
-        ],
-        "url": "https://internationalinvestment.biz/ratings/9361-samye-zagruzhennye-ajeroporty-evrosojuza.html",
-        "urls": {
-          "ru": "https://internationalinvestment.biz/ratings/9361-samye-zagruzhennye-ajeroporty-evrosojuza.html",
-          "en": "https://internationalinvestment.biz/en/ratings/9361-busiest-eu-airports-top-10-and-air-travel-trends.html",
-          "he": "https://internationalinvestment.biz/he/ratings/9361-namley-hateufa-haamusim-be-haichud-haeropi.html",
-          "ka": "https://internationalinvestment.biz/ka/ratings/9361-evrokavshiris-kvelaze-datvirtuli-aeroportebi.html"
-        }
-      },
-      {
-        "id": "9357",
-        "date": "2026-12-17",
-        "title": "ВНЖ Шри-Ланки за инвестиции от $100 000: условия получения",
-        "country": "Шри-Ланка",
-        "themes": [
-          "Инвестиции",
-          "ВНЖ и миграция"
-        ],
-        "url": "https://internationalinvestment.biz/migration/9357-vnzh-shri-lanki-za-investicii-ot-100-000-uslovija-poluchenija.html",
-        "urls": {
-          "ru": "https://internationalinvestment.biz/migration/9357-vnzh-shri-lanki-za-investicii-ot-100-000-uslovija-poluchenija.html",
-          "en": "https://internationalinvestment.biz/en/migration/9357-sri-lanka-residence-by-investment-from-100000-eligibility-and-requirements.html",
-          "he": "https://internationalinvestment.biz/he/migration/9357-ashrat-shehiya-be-sri-lanka-tmoret-hashkaot.html",
-          "ka": "https://internationalinvestment.biz/ka/migration/9357-shri-lankis-binadrobis-nebartva-investitsiebit.html"
-        }
-      },
-      {
-        "id": "9360",
-        "date": "2026-12-17",
-        "title": "Нацбанк Грузии рассчитывает вернуть инфляцию к целевому уровню в 3%",
-        "country": "Грузия",
-        "themes": [],
-        "url": "https://internationalinvestment.biz/analytics/9360-umerennoe-uzhestochenie-monetarnoj-politiki-tamta-sofromadze.html",
-        "urls": {
-          "ru": "https://internationalinvestment.biz/analytics/9360-umerennoe-uzhestochenie-monetarnoj-politiki-tamta-sofromadze.html",
-          "en": "https://internationalinvestment.biz/en/analytics/9360-moderate-monetary-tightening-anchors-inflation-expectations.html",
-          "he": "https://internationalinvestment.biz/he/analytics/9360-hiduk-maton-shel-hamediniyut-hamonitarit-yavtiah-yatzivut.html",
-          "ka": "https://internationalinvestment.biz/ka/analytics/9360-umerennoe-uzhestochenie-monetarnoj-politiki-tamta-sofromadze.html"
-        }
-      },
-      {
-        "id": "9358",
-        "date": "2026-12-17",
-        "title": "Туристы потратили на Кипре €554 млн за сентябрь",
-        "country": "Кипр",
-        "themes": [
-          "Туризм"
-        ],
-        "url": "https://internationalinvestment.biz/tourism/9358-turisty-potratili-na-kipre-554-mln-za-sentjabr.html",
-        "urls": {
-          "ru": "https://internationalinvestment.biz/tourism/9358-turisty-potratili-na-kipre-554-mln-za-sentjabr.html",
-          "en": "https://internationalinvestment.biz/en/tourism/9358-cyprus-tourism-earned-554-million-in-september.html",
-          "he": "https://internationalinvestment.biz/he/tourism/9358-tayarim-hotziu-be-kafrisin-554-milyon-september.html",
-          "ka": "https://internationalinvestment.biz/ka/tourism/9358-turistebma-kviprosze-seqtembershi-554-mln-dakharjes.html"
-        }
+          "ru": "https://internationalinvestment.biz/business/9384-2026.html",
+          "en": "https://internationalinvestment.biz/en/business/9384-georgia-construction-material-prices-hit-record-high-2026.html",
+          "he": "https://internationalinvestment.biz/he/business/9384-mehirei-homrei-habniya-be-georgia-higiou-lesi.html",
+          "ka": "https://internationalinvestment.biz/ka/business/9384-2026.html"
+        },
+        "excerpt": "# Цены на стройматериалы в Грузии достигли исторического максимума\n\n21 декабрь 2026\n\n\n\nВ ноябре 2026 года цены на стройматериалы в Грузии достигли максимума с 2020 года. По данным Национальной службы статистики, они выросли на 54,15% относительно среднего уровня 2020 года и на 8,83% за 12 месяцев. Наиболее высокие темпы удорожания зафиксированы в сфере инфраструктурного строительства.\n\n## **Динамика цен с 2020 года**\n\nПо данным Сакстата, в 2021 году стройматериалы подорожали в среднем на 22,92% по сравнению с предыдущим годом. В 2022 году рост составил еще 13,90%. За два года цены увеличились на 40,01%.\n\nВ 2023 году стоимость материалов снизилась на 4,70%, но оставалась на 33,43% выше показателя 2020 года. В дальнейшем рост возобновился. В 2024 году он составил 4,35%, в 2025-м — 3,22%.\n\nВ январе – ноябре 2026 года средние цены выросли на "
       }
     ]
   },
@@ -16973,6 +18687,437 @@
       ],
       "source": "Датированная индексированная страница International Investment с содержанием и canonical URL; сверка 08.12.2026. Прямые текущие архивы/CMS недоступны; не независимый фактчек первичного источника.",
       "note": "Адресная сверка: 4 датированных EN-публикации 07.12; обновление #8910 не новое ID. Точные дубли карточек Iceland hotels и Cyprus permits сняты. 08.12 новые публикации не подтверждены поиском; это не доказательство отсутствия публикаций. Полный baseline и прежние сверки сохранены. Не сплошной 90-дневный аудит."
+    },
+    {
+      "checkedAt": "2026-12-21",
+      "window": "2026-12-17/2026-12-21",
+      "archiveBaselineThrough": "2026-11-17",
+      "latestConfirmedDate": "2026-12-21",
+      "articleIds": [
+        "9381",
+        "9378",
+        "9379",
+        "9377",
+        "9376",
+        "9368",
+        "9372",
+        "9375",
+        "9374",
+        "9382",
+        "9373",
+        "9371",
+        "9369",
+        "9370",
+        "9367",
+        "9366",
+        "9365",
+        "9364",
+        "9363",
+        "9362",
+        "9361",
+        "9357",
+        "9360",
+        "9358"
+      ],
+      "articleCount": 24,
+      "newVariants": 92,
+      "source": "Three RU lastnews pages; EN/KA/HE latest archives and EN page 2; 24 full RU article pages checked; language alternate links retained, translations deduplicated by ID.",
+      "note": "Incremental targeted audit; historical 90+ day baseline preserved. No new complete 90-day scan. Multi-country/global items not assigned to country cells. New Sri Lanka country evidence comes from #9357; remaining cells require recheck.",
+      "publications": [
+        {
+          "id": "9381",
+          "date": "2026-12-21",
+          "title": "В ноябре 2026 года в Тбилиси зарегистрировано 4 353 сделки с квартирами",
+          "country": "Грузия",
+          "themes": [
+            "Недвижимость",
+            "Инвестиции"
+          ],
+          "url": "https://internationalinvestment.biz/real-estate/9381-2026-4-353.html",
+          "urls": {
+            "ru": "https://internationalinvestment.biz/real-estate/9381-2026-4-353.html",
+            "ka": "https://internationalinvestment.biz/ka/real-estate/9381-2026-4-353.html"
+          }
+        },
+        {
+          "id": "9378",
+          "date": "2026-12-21",
+          "title": "Агрегаторы оказались дешевле сайтов отелей в 32% сравнений",
+          "country": "Мир",
+          "themes": [
+            "Отели и гостиничный бизнес"
+          ],
+          "url": "https://internationalinvestment.biz/tourism/9378-agregatory-okazalis-deshevle-sajtov-otelej-v-32-sravnenij.html",
+          "urls": {
+            "ru": "https://internationalinvestment.biz/tourism/9378-agregatory-okazalis-deshevle-sajtov-otelej-v-32-sravnenij.html",
+            "en": "https://internationalinvestment.biz/en/tourism/9378-otas-undercut-hotel-websites-in-32-of-black-friday-comparisons.html",
+            "he": "https://internationalinvestment.biz/he/tourism/9378-atrey-hazmanot-zolim-me-atrey-melonot.html",
+            "ka": "https://internationalinvestment.biz/ka/tourism/9378-agregatorebi-sastumroebis-saitebze-iafi-agmochnda.html"
+          }
+        },
+        {
+          "id": "9379",
+          "date": "2026-12-21",
+          "title": "Россияне без загранпаспорта не могут оформить ВНЖ Армении",
+          "country": "Армения",
+          "themes": [
+            "ВНЖ и миграция"
+          ],
+          "url": "https://internationalinvestment.biz/migration/9379-rossijane-bez-zagranpasporta-ne-mogut-oformit-vnzh-armenii.html",
+          "urls": {
+            "ru": "https://internationalinvestment.biz/migration/9379-rossijane-bez-zagranpasporta-ne-mogut-oformit-vnzh-armenii.html",
+            "en": "https://internationalinvestment.biz/en/migration/9379-russians-without-international-passports-cannot-obtain-armenian-residence-permits.html",
+            "he": "https://internationalinvestment.biz/he/migration/9379-ezrahei-rusia-lelo-darkon-zar-armenia.html",
+            "ka": "https://internationalinvestment.biz/ka/migration/9379-rusetis-mokalaqeebi-sazgvargaretis-pasportis-gareshe-somkhetis-binadrobis-nebartvas-ver.html"
+          }
+        },
+        {
+          "id": "9377",
+          "date": "2026-12-21",
+          "title": "Георгий Романадзе: Аджарии необходимо выходить за рамки туризма и строительства",
+          "country": "Грузия",
+          "themes": [
+            "Недвижимость",
+            "Инвестиции",
+            "Туризм",
+            "Отели и гостиничный бизнес"
+          ],
+          "url": "https://internationalinvestment.biz/real-estate/9377-razvitie-nedvizhimosti-i-ekonomiki-adzharii.html",
+          "urls": {
+            "ru": "https://internationalinvestment.biz/real-estate/9377-razvitie-nedvizhimosti-i-ekonomiki-adzharii.html",
+            "en": "https://internationalinvestment.biz/en/real-estate/9377-adjara-real-estate-investment-romanadze-interview.html",
+            "he": "https://internationalinvestment.biz/he/real-estate/9377-chashuv-lehaarikh-et-haanaf-lo-rak-lefi-habniya.html",
+            "ka": "https://internationalinvestment.biz/ka/real-estate/9377-razvitie-nedvizhimosti-i-ekonomiki-adzharii.html"
+          }
+        },
+        {
+          "id": "9376",
+          "date": "2026-12-21",
+          "title": "Peachtree получила отель Hilton через выкуп долга",
+          "country": "США",
+          "themes": [
+            "Недвижимость",
+            "Инвестиции",
+            "Отели и гостиничный бизнес"
+          ],
+          "url": "https://internationalinvestment.biz/real-estate/9376-peachtree-poluchila-otel-hilton-cherez-vykup-dolga.html",
+          "urls": {
+            "ru": "https://internationalinvestment.biz/real-estate/9376-peachtree-poluchila-otel-hilton-cherez-vykup-dolga.html",
+            "en": "https://internationalinvestment.biz/en/real-estate/9376-peachtree-takes-ownership-of-seattle-hilton-branded-hotel-through-debt.html",
+            "he": "https://internationalinvestment.biz/he/real-estate/9376-peachtree-kibla-baalut-al-malon-hilton.html",
+            "ka": "https://internationalinvestment.biz/ka/real-estate/9376-peachtreem-hiltonis-sastumro-valit-sheidzina.html"
+          }
+        },
+        {
+          "id": "9368",
+          "date": "2026-12-21",
+          "title": "Мальта приняла более 4 млн туристических поездок",
+          "country": "Мальта",
+          "themes": [
+            "Туризм"
+          ],
+          "url": "https://internationalinvestment.biz/tourism/9368-malta-prinjala-bolee-4-mln-turisticheskih-poezdok.html",
+          "urls": {
+            "ru": "https://internationalinvestment.biz/tourism/9368-malta-prinjala-bolee-4-mln-turisticheskih-poezdok.html",
+            "en": "https://internationalinvestment.biz/en/tourism/9368-malta-surpasses-four-million-tourist-trips-in-ten-months.html",
+            "he": "https://internationalinvestment.biz/he/tourism/9368-malta-rashma-yoter-mi-arbaa-milyon-bikurei-tayarim.html",
+            "ka": "https://internationalinvestment.biz/ka/tourism/9368-maltam-4-milionze-meti-turistuli-viziti-miigo.html"
+          }
+        },
+        {
+          "id": "9372",
+          "date": "2026-12-21",
+          "title": "Рождество и Новый год в Бельгии: спрос на аренду жилья и цены",
+          "country": "Бельгия",
+          "themes": [
+            "Недвижимость",
+            "Туризм"
+          ],
+          "url": "https://internationalinvestment.biz/tourism/9372-rozhdestvo-i-novyj-god-v-belgii-spros-na-arendu-zhilja-i-ceny.html",
+          "urls": {
+            "ru": "https://internationalinvestment.biz/tourism/9372-rozhdestvo-i-novyj-god-v-belgii-spros-na-arendu-zhilja-i-ceny.html",
+            "en": "https://internationalinvestment.biz/en/tourism/9372-christmas-and-new-year-in-belgium-rental-demand-and-prices.html",
+            "he": "https://internationalinvestment.biz/he/tourism/9372-hag-hamolad-hashana-hakhadasha-belgiya-mehirim.html",
+            "ka": "https://internationalinvestment.biz/ka/tourism/9372-shoba-da-akhali-tseli-belgiashi-ijaris-fasebi.html"
+          }
+        },
+        {
+          "id": "9375",
+          "date": "2026-12-19",
+          "title": "Рача планирует стать центром зимнего туризма: канатные дороги, горнолыжные трассы и проект на $60 млн",
+          "country": "Грузия",
+          "themes": [
+            "Туризм",
+            "Инвестиции"
+          ],
+          "url": "https://internationalinvestment.biz/business/9375-60.html",
+          "urls": {
+            "ru": "https://internationalinvestment.biz/business/9375-60.html",
+            "en": "https://internationalinvestment.biz/en/business/9375-racha-winter-tourism-hub-ski-resort-60m-project.html",
+            "he": "https://internationalinvestment.biz/he/business/9375-racha-mitkanenet-lehafokh-lemerkaz-tayarut-khoref.html",
+            "ka": "https://internationalinvestment.biz/ka/business/9375-60.html"
+          }
+        },
+        {
+          "id": "9374",
+          "date": "2026-12-19",
+          "title": "В Батуми на месте бывшего кафе «Церодена» планируется строительство нового коммерческого объекта",
+          "country": "Грузия",
+          "themes": [
+            "Недвижимость",
+            "Инвестиции"
+          ],
+          "url": "https://internationalinvestment.biz/business/9374-v-batumi-na-meste-kafe-tserodena-postroyat-komercheskiy-obekt.html",
+          "urls": {
+            "ru": "https://internationalinvestment.biz/business/9374-v-batumi-na-meste-kafe-tserodena-postroyat-komercheskiy-obekt.html",
+            "en": "https://internationalinvestment.biz/en/business/9374-commercial-facility-batumi-tserodena-site.html",
+            "he": "https://internationalinvestment.biz/he/business/9374-bebatumi-metukhnan-mivne-mishari-hadash-bimkom-tserodena.html",
+            "ka": "https://internationalinvestment.biz/ka/business/9374-v-batumi-na-meste-kafe-tserodena-postroyat-komercheskiy-obekt.html"
+          }
+        },
+        {
+          "id": "9382",
+          "date": "2026-12-21",
+          "title": "Европа лидирует в мировом рейтинге потребления алкоголя",
+          "country": "Мир",
+          "themes": [],
+          "url": "https://internationalinvestment.biz/ratings/9382-evropa-lidiruet-v-mirovom-rejtinge-potreblenija-alkogolja.html",
+          "urls": {
+            "ru": "https://internationalinvestment.biz/ratings/9382-evropa-lidiruet-v-mirovom-rejtinge-potreblenija-alkogolja.html",
+            "en": "https://internationalinvestment.biz/en/ratings/9382-europe-leads-the-global-alcohol-consumption-ranking.html"
+          }
+        },
+        {
+          "id": "9373",
+          "date": "2026-12-18",
+          "title": "ЕС ужесточает правила выдачи шенгенских виз россиянам",
+          "country": "ЕС",
+          "themes": [
+            "ВНЖ и миграция"
+          ],
+          "url": "https://internationalinvestment.biz/tourism/9373-es-uzhestochaet-pravila-vydachi-shengenskih-viz-rossijanam.html",
+          "urls": {
+            "ru": "https://internationalinvestment.biz/tourism/9373-es-uzhestochaet-pravila-vydachi-shengenskih-viz-rossijanam.html",
+            "en": "https://internationalinvestment.biz/en/tourism/9373-eu-tightens-schengen-visa-rules-for-russians.html",
+            "he": "https://internationalinvestment.biz/he/tourism/9373-haichud-haeropi-machmir-klalei-ashrot-shengen.html",
+            "ka": "https://internationalinvestment.biz/ka/tourism/9373-evrokavshiri-amkatsrebs-shengens-rusebistvis.html"
+          }
+        },
+        {
+          "id": "9371",
+          "date": "2026-12-18",
+          "title": "«Открой для себя Сванетию — впечатляющее зимнее направление Грузии»: Condé Nast Traveller",
+          "country": "Грузия",
+          "themes": [
+            "Туризм"
+          ],
+          "url": "https://internationalinvestment.biz/tourism/9371-conde-nast-traveller.html",
+          "urls": {
+            "ru": "https://internationalinvestment.biz/tourism/9371-conde-nast-traveller.html",
+            "en": "https://internationalinvestment.biz/en/tourism/9371-discover-svaneti-georgia-winter-destination.html",
+            "he": "https://internationalinvestment.biz/he/tourism/9371-galu-et-svaneti-yaad-khoref-marhiv.html",
+            "ka": "https://internationalinvestment.biz/ka/tourism/9371-conde-nast-traveller.html"
+          }
+        },
+        {
+          "id": "9369",
+          "date": "2026-12-18",
+          "title": "Посол Израиля в Грузии Валид Абу Хайя: отношения грузинского и еврейского народов уникальны",
+          "country": "Грузия",
+          "themes": [
+            "Инвестиции",
+            "Туризм",
+            "Недвижимость"
+          ],
+          "url": "https://internationalinvestment.biz/tourism/9369-posol-izrailja-v-gruzii-valid-abu-hajja-adzharija-i-batumi-stali-odnimi-iz-glavnyh-napravlenij-dlja-izrailskih-turistov-i-investorov.html",
+          "urls": {
+            "ru": "https://internationalinvestment.biz/tourism/9369-posol-izrailja-v-gruzii-valid-abu-hajja-adzharija-i-batumi-stali-odnimi-iz-glavnyh-napravlenij-dlja-izrailskih-turistov-i-investorov.html",
+            "en": "https://internationalinvestment.biz/en/tourism/9369-israeli-ambassador-to-georgia-walid-abu-haya-adjara-and-batumi-have-become-some-of-the-top-destinations-for-israeli-tourists-and-investors.html",
+            "he": "https://internationalinvestment.biz/he/tourism/9369-shagrir-israel-begorgia-adjara-batumi-investors.html",
+            "ka": "https://internationalinvestment.biz/ka/tourism/9369-posol-izrailja-v-gruzii-valid-abu-hajja-adzharija-i-batumi-stali-odnimi-iz-glavnyh-napravlenij-dlja-izrailskih-turistov-i-investorov.html"
+          }
+        },
+        {
+          "id": "9370",
+          "date": "2026-12-18",
+          "title": "Туристические продукты Аджарии на рынке Франции",
+          "country": "Грузия",
+          "themes": [
+            "Инвестиции",
+            "Туризм"
+          ],
+          "url": "https://internationalinvestment.biz/tourism/9370-turisticheskie-produkty-adzharii-na-rynke-francii.html",
+          "urls": {
+            "ru": "https://internationalinvestment.biz/tourism/9370-turisticheskie-produkty-adzharii-na-rynke-francii.html",
+            "en": "https://internationalinvestment.biz/en/tourism/9370-adjara-tourism-products-french-market.html",
+            "he": "https://internationalinvestment.biz/he/tourism/9370-motsarey-hatayarut-shel-adjara-bashuk-hatzarfati.html",
+            "ka": "https://internationalinvestment.biz/ka/tourism/9370-turisticheskie-produkty-adzharii-na-rynke-francii.html"
+          }
+        },
+        {
+          "id": "9367",
+          "date": "2026-12-18",
+          "title": "В Испании изменили налоги на доходы от аренды жилья",
+          "country": "Испания",
+          "themes": [
+            "Недвижимость",
+            "Инвестиции",
+            "Налоги для инвесторов"
+          ],
+          "url": "https://internationalinvestment.biz/real-estate/9367-v-ispanii-izmenili-nalogi-na-dohody-ot-arendy-zhilja.html",
+          "urls": {
+            "ru": "https://internationalinvestment.biz/real-estate/9367-v-ispanii-izmenili-nalogi-na-dohody-ot-arendy-zhilja.html",
+            "en": "https://internationalinvestment.biz/en/real-estate/9367-spain-changes-taxation-of-rental-income-from-housing.html",
+            "he": "https://internationalinvestment.biz/he/real-estate/9367-bisfarad-shinu-et-hamisuy-al-hakhnasot-miskhirot.html",
+            "ka": "https://internationalinvestment.biz/ka/real-estate/9367-espanetshi-sacxovreblis-gaqiravebis-gadasaxadebi-sheicvala.html"
+          }
+        },
+        {
+          "id": "9366",
+          "date": "2026-12-18",
+          "title": "RevPAR отелей США вырос на 8,6% за праздничную неделю",
+          "country": "США",
+          "themes": [
+            "Отели и гостиничный бизнес"
+          ],
+          "url": "https://internationalinvestment.biz/tourism/9366-revpar-otelej-ssha-vyros-na-86-za-prazdnichnuju-nedelju.html",
+          "urls": {
+            "ru": "https://internationalinvestment.biz/tourism/9366-revpar-otelej-ssha-vyros-na-86-za-prazdnichnuju-nedelju.html",
+            "en": "https://internationalinvestment.biz/en/tourism/9366-us-hotel-revpar-rises-86-in-thanksgiving-week.html",
+            "he": "https://internationalinvestment.biz/he/tourism/9366-revpar-melonot-arhav-ala-bshavua-hag.html",
+            "ka": "https://internationalinvestment.biz/ka/tourism/9366-ashsh-sastumroebis-revpar-sadgesastsaulo-kvirashi-gaizarda.html"
+          }
+        },
+        {
+          "id": "9365",
+          "date": "2026-12-18",
+          "title": "В городах ЕС доступная арендная площадь составляет 57 м²",
+          "country": "ЕС",
+          "themes": [
+            "Недвижимость"
+          ],
+          "url": "https://internationalinvestment.biz/real-estate/9365-v-gorodah-es-dostupnaja-arendnaja-ploschad-sostavljaet-57-m.html",
+          "urls": {
+            "ru": "https://internationalinvestment.biz/real-estate/9365-v-gorodah-es-dostupnaja-arendnaja-ploschad-sostavljaet-57-m.html",
+            "en": "https://internationalinvestment.biz/en/real-estate/9365-eu-city-households-can-afford-57-m-of-rent-on-average.html",
+            "he": "https://internationalinvestment.biz/he/real-estate/9365-be-arei-ha-ichud-ha-eropi-shetach-sekhirut.html",
+            "ka": "https://internationalinvestment.biz/ka/real-estate/9365-evrokavshiris-kalakebshi-khelmisatsvdomi-saijaro-partobi-57-m2.html"
+          }
+        },
+        {
+          "id": "9364",
+          "date": "2026-12-18",
+          "title": "Около Ботанического сада в Батуми построят 16-этажный жилой комплекс — концепция SENSA by TEMPO",
+          "country": "Грузия",
+          "themes": [
+            "Недвижимость",
+            "Инвестиции"
+          ],
+          "url": "https://internationalinvestment.biz/business/9364-16-sensa-by-tempo.html",
+          "urls": {
+            "ru": "https://internationalinvestment.biz/business/9364-16-sensa-by-tempo.html",
+            "en": "https://internationalinvestment.biz/en/business/9364-sensa-by-tempo-batumi-botanical-garden.html",
+            "he": "https://internationalinvestment.biz/he/business/9364-leyad-hagan-habotani-bebatumi-yibaneh-mitkham.html",
+            "ka": "https://internationalinvestment.biz/ka/business/9364-16-sensa-by-tempo.html"
+          }
+        },
+        {
+          "id": "9363",
+          "date": "2026-12-17",
+          "title": "В Телави открылся первый ресторан McDonald's: инвестиции почти 9,7 млн лари и более 60 рабочих мест",
+          "country": "Грузия",
+          "themes": [
+            "Инвестиции"
+          ],
+          "url": "https://internationalinvestment.biz/business/9363-97-60.html",
+          "urls": {
+            "ru": "https://internationalinvestment.biz/business/9363-97-60.html",
+            "en": "https://internationalinvestment.biz/en/business/9363-first-mcdonalds-opens-in-telavi-georgia.html",
+            "he": "https://internationalinvestment.biz/he/business/9363-niftach-snif-mcdonalds-rishon-betelavi-hashkaa.html",
+            "ka": "https://internationalinvestment.biz/ka/business/9363-97-60.html"
+          }
+        },
+        {
+          "id": "9362",
+          "date": "2026-12-17",
+          "title": "«Я бы предложил партнерам из Китая и США единый маршрут по Кавказу с началом в Тбилиси» — Мамука Бердзенишвили",
+          "country": "Грузия",
+          "themes": [
+            "Туризм",
+            "Отели и гостиничный бизнес"
+          ],
+          "url": "https://internationalinvestment.biz/business/9362-edinyj-marshrut-po-kavkazu-mamuka-berdzenishvili.html",
+          "urls": {
+            "ru": "https://internationalinvestment.biz/business/9362-edinyj-marshrut-po-kavkazu-mamuka-berdzenishvili.html",
+            "en": "https://internationalinvestment.biz/en/business/9362-unified-caucasus-route-mamuka-berdzenishvili.html",
+            "he": "https://internationalinvestment.biz/he/business/9362-maslul-meuhad-bakavkaz-mamuka-berdzenishvili.html",
+            "ka": "https://internationalinvestment.biz/ka/business/9362-edinyj-marshrut-po-kavkazu-mamuka-berdzenishvili.html"
+          }
+        },
+        {
+          "id": "9361",
+          "date": "2026-12-17",
+          "title": "Самые загруженные аэропорты Евросоюза",
+          "country": "ЕС",
+          "themes": [
+            "Туризм"
+          ],
+          "url": "https://internationalinvestment.biz/ratings/9361-samye-zagruzhennye-ajeroporty-evrosojuza.html",
+          "urls": {
+            "ru": "https://internationalinvestment.biz/ratings/9361-samye-zagruzhennye-ajeroporty-evrosojuza.html",
+            "en": "https://internationalinvestment.biz/en/ratings/9361-busiest-eu-airports-top-10-and-air-travel-trends.html",
+            "he": "https://internationalinvestment.biz/he/ratings/9361-namley-hateufa-haamusim-be-haichud-haeropi.html",
+            "ka": "https://internationalinvestment.biz/ka/ratings/9361-evrokavshiris-kvelaze-datvirtuli-aeroportebi.html"
+          }
+        },
+        {
+          "id": "9357",
+          "date": "2026-12-17",
+          "title": "ВНЖ Шри-Ланки за инвестиции от $100 000: условия получения",
+          "country": "Шри-Ланка",
+          "themes": [
+            "Инвестиции",
+            "ВНЖ и миграция"
+          ],
+          "url": "https://internationalinvestment.biz/migration/9357-vnzh-shri-lanki-za-investicii-ot-100-000-uslovija-poluchenija.html",
+          "urls": {
+            "ru": "https://internationalinvestment.biz/migration/9357-vnzh-shri-lanki-za-investicii-ot-100-000-uslovija-poluchenija.html",
+            "en": "https://internationalinvestment.biz/en/migration/9357-sri-lanka-residence-by-investment-from-100000-eligibility-and-requirements.html",
+            "he": "https://internationalinvestment.biz/he/migration/9357-ashrat-shehiya-be-sri-lanka-tmoret-hashkaot.html",
+            "ka": "https://internationalinvestment.biz/ka/migration/9357-shri-lankis-binadrobis-nebartva-investitsiebit.html"
+          }
+        },
+        {
+          "id": "9360",
+          "date": "2026-12-17",
+          "title": "Нацбанк Грузии рассчитывает вернуть инфляцию к целевому уровню в 3%",
+          "country": "Грузия",
+          "themes": [],
+          "url": "https://internationalinvestment.biz/analytics/9360-umerennoe-uzhestochenie-monetarnoj-politiki-tamta-sofromadze.html",
+          "urls": {
+            "ru": "https://internationalinvestment.biz/analytics/9360-umerennoe-uzhestochenie-monetarnoj-politiki-tamta-sofromadze.html",
+            "en": "https://internationalinvestment.biz/en/analytics/9360-moderate-monetary-tightening-anchors-inflation-expectations.html",
+            "he": "https://internationalinvestment.biz/he/analytics/9360-hiduk-maton-shel-hamediniyut-hamonitarit-yavtiah-yatzivut.html",
+            "ka": "https://internationalinvestment.biz/ka/analytics/9360-umerennoe-uzhestochenie-monetarnoj-politiki-tamta-sofromadze.html"
+          }
+        },
+        {
+          "id": "9358",
+          "date": "2026-12-17",
+          "title": "Туристы потратили на Кипре €554 млн за сентябрь",
+          "country": "Кипр",
+          "themes": [
+            "Туризм"
+          ],
+          "url": "https://internationalinvestment.biz/tourism/9358-turisty-potratili-na-kipre-554-mln-za-sentjabr.html",
+          "urls": {
+            "ru": "https://internationalinvestment.biz/tourism/9358-turisty-potratili-na-kipre-554-mln-za-sentjabr.html",
+            "en": "https://internationalinvestment.biz/en/tourism/9358-cyprus-tourism-earned-554-million-in-september.html",
+            "he": "https://internationalinvestment.biz/he/tourism/9358-tayarim-hotziu-be-kafrisin-554-milyon-september.html",
+            "ka": "https://internationalinvestment.biz/ka/tourism/9358-turistebma-kviprosze-seqtembershi-554-mln-dakharjes.html"
+          }
+        }
+      ]
     }
   ]
 }
